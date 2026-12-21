@@ -1,0 +1,37 @@
+/* User 2026-12-07: ordinary page headings20; modal typography stays unchanged. */
+.prototype .screen .review-venue h2{font-size:20px;line-height:24px}
+.prototype .screen .partial-content-error h3{font-size:20px;line-height:24px}
+.prototype .modal-host .category.wide b{font-size:24px;line-height:32px}
+.prototype .modal-host .placeholder-copy h2{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .collection-title h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .map-area-empty h2{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .hero-accordion.expanded>.hero-section-title>b{font-size:24px;line-height:32px}
+.prototype .modal-host .restaurant-detail-name h1{font-size:24px;line-height:32px}
+.prototype .modal-host .notice-header h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .notice-detail h2{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .menu-viewer h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .flow-header h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .flow-empty h2{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .profile-section h2{font:700 24px/28px 'PT Root UI',sans-serif}
+.prototype .modal-host .auth-page[data-step=code] h1{font-size:24px;line-height:32px}
+.prototype .modal-host .booking-success>h2{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .booking-venue-heading h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .auth-preferences-heading h1{font-size:24px;line-height:32px}
+.prototype .modal-host .booking-confirmation-heading h2{font:700 24px/28px 'PT Root UI',sans-serif}
+.prototype .modal-host .recovery-card h2{font-size:24px;line-height:30px}
+.prototype .modal-host .auth-content h1{font-size:24px;line-height:32px}
+.prototype .modal-host .flow-header>h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .flow-header>h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .restaurant-detail-name h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .auth-page[data-step=preferences] .auth-content h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .auth-entry-panel h2{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .booking-flow-page:has(.floor-view)>.flow-header h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host :is(.flow-header,.notice-header)>h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .menu-viewer>header>h1{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .account-page[data-view=reviews] .flow-empty h2{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host .profile-payment-empty>h2{font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .modal-host :is(.filter-sheet,.filter-subpage,.profile-country-picker,.booking-details-sheet)>header>:is(h1,h2){
+  font:var(--aura-type-title-h4-font-weight) var(--aura-type-title-h4-font-size)/var(--aura-type-title-h4-line-height) var(--aura-type-title-h4-font-family),sans-serif
+}
+.prototype .modal-host .catalog-title h2{ font-size:24px}
+.prototype .modal-host .restaurant-scroll-header .restaurant-header-title{font:700 24px/32px 'PT Root UI',sans-serif}

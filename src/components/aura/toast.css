@@ -1,0 +1,14 @@
+.aura-component .aura-toast{box-sizing:border-box;display:flex;align-items:center;gap:12px;width:346px;max-width:100%;min-height:52px;padding:4px 4px 4px 16px;border:0;border-radius:var(--aura-radius-16,16px);background:var(--aura-color-background-primary-invert,#2f3337);color:var(--aura-color-text-primary-invert,#fff);font:500 16px/24px 'PT Root UI',sans-serif;text-align:left;box-shadow:0 2px 4px #0000000a,0 0 8px #0000000a}
+.aura-toast__status,.aura-toast__glyph{display:block;width:24px;height:24px;flex:0 0 24px;background:currentColor}
+.aura-toast__status{color:var(--toast-accent)}
+.aura-component .aura-toast[hidden]{display:none}
+.aura-toast__copy{flex:1;min-width:0;padding:8px 0;overflow-wrap:anywhere}
+.aura-toast .aura-toast__action{box-sizing:border-box;display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;padding:0;border:0;border-radius:12px;background:transparent;color:inherit}
+.prototype .toast{padding:0;min-height:52px;background:transparent;border-radius:16px;font:500 16px/24px 'PT Root UI',sans-serif;box-shadow:none}
+.prototype .toast.visible{pointer-events:auto}
+.prototype .toast[data-toast-link]{top:67px}
+.prototype .toast>.aura-component,.prototype .toast .aura-toast{width:100%}
+.prototype .aura-toast{font:500 16px/24px 'PT Root UI',sans-serif}
+.catalog .aura-component[data-component="955:115"]{width:100%;max-width:346px;min-width:0}
+@media(max-width:640px){.prototype .toast[data-toast-link]{top:8px}}
+.prototype.mobile-mode .toast[data-toast-link]{top:8px}

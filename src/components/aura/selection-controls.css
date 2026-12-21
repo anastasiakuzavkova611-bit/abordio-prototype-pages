@@ -1,0 +1,28 @@
+/* Active choices share the Aura colors of the selected secondary chip. */
+.prototype .calendar-grid button[aria-pressed="true"]:enabled,
+.prototype .hero-time-grid button[aria-pressed="true"]:enabled,
+.prototype .booking-options [data-book-time][aria-pressed="true"]:enabled,
+.prototype .review-compose .review-ratings input:checked + span,
+.prototype .reviews-page .review-filter-chips > button.chosen,
+.prototype .ds-select-options > button[aria-selected="true"],
+.aura-component[data-selected-control] > *,
+.aura-component[data-component="450:1489"] > div > [aria-pressed="true"],
+.aura-component[data-component="381:215"] [class~="bg-[#ff6c53]"] {
+  background-color: var(--aura-color-background-primary-invert, #2f3337);
+  color: var(--aura-color-text-primary-invert, #fff);
+}
+.aura-component[data-selected-control] > * { border-color: var(--aura-color-background-primary-invert, #2f3337); }
+.aura-component[data-selected-control] p,
+.aura-component[data-component="450:1489"] [aria-pressed="true"] p {
+  color: var(--aura-color-text-primary-invert, #fff);
+}
+.aura-component[data-component="10:13353"][data-selected-control] img,
+.prototype .profile-country-chips > button img {
+  filter: brightness(0) invert(1);
+}
+.aura-component[data-component="450:1489"] > div > [aria-pressed="false"] {
+  background-color: var(--aura-color-background-secondary, #f5f7f9);
+}
+.aura-component[data-component="450:1489"] [aria-pressed="false"] p {
+  color: var(--aura-color-text-primary, #2f3337);
+}

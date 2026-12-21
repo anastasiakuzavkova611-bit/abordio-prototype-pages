@@ -1,0 +1,62 @@
+.aura-icon { display:inline-block; vertical-align:middle; flex-shrink:0; object-fit:contain; }
+/* User override: Tab Bar keeps 24px upper corners in the component catalog too. */
+.aura-component[data-component='344:1060']>div {border-top-left-radius:24px;border-top-right-radius:24px;overflow:hidden}
+.aura-action { cursor:pointer; }
+.aura-action[aria-disabled='true'] { cursor:default; }
+.aura-action:focus-visible,.aura-component:has(> .aura-native-check:focus-visible) { outline:2px solid var(--aura-color-accent-blue); outline-offset:3px; border-radius:var(--aura-radius-8); }
+.aura-native-check { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
+.aura-native-check:disabled { cursor:default; }
+.aura-component .aura-native-input { display:block; background:transparent; border:0; padding:0; margin:0; outline:none; width:100%; min-width:0; resize:vertical; }
+.aura-component .aura-native-input::placeholder { color:var(--aura-color-text-secondary); opacity:1; }
+.aura-field:focus-within { outline:1px solid var(--aura-color-accent-blue); border-radius:var(--aura-radius-16); }
+.aura-field[data-component='4:864']:focus-within { outline:none; }
+.aura-field[data-component='4:864']:focus-within:not(:has([aria-invalid='true'])) > :first-child { border-color:var(--aura-color-accent-blue); }
+.aura-field[data-component='4:864'] .aura-native-input { caret-color:var(--aura-color-accent-blue); }
+.prototype textarea.aura-text-area:is(:hover, :focus) { border-color:var(--aura-color-accent-blue); outline:none; caret-color:var(--aura-color-accent-blue); }
+.aura-calendar-row { display:flex; width:100%; }
+.aura-calendar-cell { flex:1; min-width:0; }
+.aura-calendar-cell > .aura-component,.aura-calendar-cell > .aura-component > div { width:100%; min-width:0; }
+/* Mobile Segment control, booking reference 135:10207. */
+.aura-component[data-component="10:13244"][data-variant="10:13245"] > [role="tablist"] {
+
+  box-sizing:border-box;
+  min-height:52px;
+  padding:4px;
+  gap:0;
+  border-radius:16px;
+  background:white;
+}
+.aura-component[data-component="10:13244"][data-variant="10:13245"] > [role="tablist"] > [role="tab"] {
+
+  box-sizing:border-box;
+  flex:1 1 0;
+  justify-content:center;
+  min-height:44px;
+  padding:10px 0;
+  border-radius:12px;
+}
+.aura-component[data-component="10:13244"][data-variant="10:13245"] [role="tab"] p {
+  font:500 16px/24px 'PT Root UI',sans-serif;
+}
+.aura-component[data-component="10:13244"][data-variant="10:13245"] [role="tab"][aria-selected="false"] p {
+  color:#000106 !important;
+}
+
+/* Aura Mobile/3 (10:13248) has its own compact geometry. */
+.aura-component[data-variant="10:13248"] > div {
+  box-sizing:border-box;
+  min-height:44px;
+  padding:2px;
+  border-radius:14px;
+}
+.aura-component[data-variant="10:13248"] [data-name="Segment text"] {
+  box-sizing:border-box;
+  min-height:40px;
+  padding-block:8px;
+  padding-inline:0;
+  border-radius:8px;
+}
+.aura-component[data-variant="10:13248"] [data-name="Segment text"]:is([aria-selected="true"],:first-child:not([aria-selected])) {
+  border-radius:12px;
+}
+

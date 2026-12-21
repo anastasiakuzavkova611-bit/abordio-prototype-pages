@@ -1,0 +1,337 @@
+.prototype .booking-checkout {
+  gap: var(--aura-spacing-8);
+  padding: 0;
+  background: var(--aura-color-background-secondary);
+}
+.prototype .standard-sheet.payment-expired-sheet > h2 {
+  font:700 20px/24px 'PT Root UI',sans-serif;
+}
+.prototype .payment-expired-sheet > p {
+  margin:12px 0 24px;
+}
+.prototype .payment-expired-sheet .notice-actions,
+.prototype .payment-expired-sheet .aura-bottom-bar__actions {
+  flex-direction:row;
+  gap:8px;
+  padding-inline:0;
+}
+.prototype .payment-expired-sheet [data-expired-home] {order:-1;}
+.prototype .booking-checkout > .booking-contact { gap: var(--aura-spacing-8); }
+.prototype .flow-header > .booking-hold-timer { flex:none; margin-left:var(--aura-spacing-8); }
+.prototype .booking-hold-timer p { margin:0; font:inherit; white-space:nowrap; }
+.prototype .booking-checkout-section {
+  display: grid;
+  gap: var(--aura-spacing-16);
+  min-width: 0;
+  padding: var(--aura-spacing-16);
+  border-radius: var(--aura-radius-16);
+  background: var(--aura-color-background-primary);
+}
+.prototype .booking-checkout-section > h2 {
+  margin: 0;
+  color: var(--aura-color-text-primary);
+  font: var(--aura-type-title-h4-font-weight) var(--aura-type-title-h4-font-size)/var(--aura-type-title-h4-line-height) var(--aura-type-title-h4-font-family), sans-serif;
+}
+.prototype .booking-checkout-row {
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+}
+.prototype .booking-checkout-row .app-list-item { display: block; width: 100%; }
+.prototype .booking-checkout-row .app-list-item > div { width: 100%; height: auto; min-height: 44px; }
+.prototype .booking-checkout-row [data-list-instance="booking-checkout-contact"] [data-name="Content"] {
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+}
+.prototype .booking-checkout-row .list-item-media { overflow: visible; }
+.prototype .booking-checkout-photo { position: relative; display: block; width: 100%; height: 100%; }
+.prototype .booking-checkout-photo > img:first-child {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--aura-radius-16);
+  object-fit: cover;
+}
+.prototype .booking-checkout-discount { position: absolute; right: -4px; bottom: -4px; width: 20px; height: 20px; }
+.prototype .booking-checkout-row .list-item-caption { overflow-wrap: anywhere; }
+.prototype .booking-checkout-fields { display: grid; gap: var(--aura-spacing-12); }
+.prototype .booking-contact-sheet .booking-contact-body { padding-inline: 0; }
+.prototype .booking-contact-sheet .aura-bottom-bar__actions > button {
+  width: 100%;
+  height: 52px;
+  min-height: 52px;
+  border-radius: var(--aura-radius-16);
+}
+.prototype .booking-checkout-sheet .booking-checkout-row { margin-top: var(--aura-spacing-12); }
+.prototype .booking-checkout-wishes {
+  display: grid;
+  gap: var(--aura-spacing-8);
+}
+.prototype .booking-checkout-wishes textarea {
+  display: block;
+  width: 100%;
+  min-height: 98px;
+  padding: var(--aura-spacing-12);
+  border: 1px solid var(--aura-color-border-primary);
+  border-radius: var(--aura-radius-16);
+  background: var(--aura-color-background-primary);
+  color: var(--aura-color-text-primary);
+  font: inherit;
+  resize: none;
+}
+.prototype .booking-checkout-wishes textarea::placeholder { color: var(--aura-color-text-secondary); }
+.prototype .booking-checkout-wish-chips { display: flex; flex-wrap: wrap; gap: var(--aura-spacing-4); }
+.prototype .booking-checkout-methods {
+  display: flex;
+  gap: var(--aura-spacing-8);
+  overflow: auto hidden;
+  scrollbar-width: none;
+}
+.prototype .booking-wish-chip { flex: none; max-width: 90%; padding: 0; border: 0; background: transparent; }
+.prototype .booking-wish-chip .aura-component { max-width: 100%; }
+.prototype .booking-wish-chip p { overflow: hidden; text-overflow: ellipsis; }
+.prototype .booking-wish-chip[aria-pressed="true"] .aura-component > div { background: var(--aura-color-text-primary); }
+.prototype .booking-wish-chip[aria-pressed="true"] p { color: var(--aura-color-background-primary); }
+.booking-wish-icon{display:block;width:16px;height:16px;flex:0 0 16px;background:currentColor;mask:var(--booking-wish-icon) center/contain no-repeat}
+.prototype .booking-wish-chip[aria-pressed="true"] .booking-wish-icon{color:var(--aura-color-background-primary)}
+.prototype .booking-wish-chip .booking-wish-cross{display:none;flex:none}
+.prototype .booking-wish-chip[aria-pressed="true"] .booking-wish-cross{display:block;color:var(--aura-color-background-primary)}
+.prototype .booking-checkout-methods { margin-inline: calc(-1 * var(--aura-spacing-16)); padding-inline: var(--aura-spacing-16); }
+.prototype .booking-payment-choices { display: flex; flex: none; gap: inherit; }
+.prototype .booking-payment-option {
+  position: relative;
+  display: flex;
+  flex: 0 0 120px;
+  min-height: 88px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--aura-spacing-12);
+  padding: var(--aura-spacing-12) var(--aura-spacing-12) var(--aura-spacing-8);
+  border-radius: var(--aura-radius-20);
+  box-shadow: inset 0 0 0 1px var(--aura-color-border-primary);
+  font: 500 14px/20px 'PT Root UI', sans-serif;
+  color: var(--aura-color-text-primary);
+  cursor: pointer;
+}
+.prototype .booking-payment-add { align-items: flex-start; border: 0; background: var(--aura-color-background-primary); text-align: left; }
+.prototype .booking-payment-option:is(:has(input:checked), [data-payment-needed]) { box-shadow: inset 0 0 0 2px var(--aura-color-text-primary); }
+.prototype .booking-payment-option:is(:has(input:focus-visible), :focus-visible) { outline: 2px solid var(--aura-color-text-primary); outline-offset: -4px; }
+.prototype .booking-payment-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.prototype .booking-payment-option-icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: var(--aura-radius-8);
+  background: var(--aura-color-background-secondary);
+  color: var(--aura-color-text-secondary);
+}
+.prototype .booking-payment-option-icon img { width: 24px; height: 24px; object-fit: contain; }
+.prototype .booking-payment-brand-logo { overflow: hidden; }
+.prototype .booking-payment-brand-logo img {
+  width: 100%;
+  height: 100%;
+}
+.prototype .booking-checkout-deposit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--aura-spacing-8) var(--aura-spacing-16) 0;
+  font: 700 20px/24px 'PT Root UI', sans-serif;
+}
+.prototype .booking-checkout-deposit button {
+  display: inline-flex;
+  gap: var(--aura-spacing-4);
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.prototype .booking-checkout-deposit img { width: 24px; height: 24px; }
+.prototype .booking-checkout-footer:has(.booking-checkout-deposit) .aura-bottom-bar__actions { padding-top: var(--aura-spacing-8); }
+
+
+/* User: the checkout action surface meets the scroll area without a gray strip. */
+
+
+/* User correction: Apple Pay artwork has no separate tile behind its logo. */
+.prototype .booking-payment-option-icon.booking-payment-apple-icon { background: transparent; }
+
+.prototype .booking-restaurant-phone {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.prototype .booking-flow-page:has(> .booking-outcome-scroll) {
+  background: var(--aura-color-background-secondary);
+}
+.prototype .booking-flow-page:has(> .booking-outcome-scroll) > .status {
+  background: var(--aura-color-background-primary) !important;
+}
+.prototype .booking-outcome-scroll {
+  gap: var(--aura-spacing-8);
+  padding: 0 0 var(--aura-spacing-4);
+}
+.prototype .booking-outcome-scroll:last-child {
+  padding-bottom: calc(var(--system-bottom, 34px) + var(--aura-spacing-4));
+}
+.prototype :is(.booking-outcome-status, .booking-outcome-details) {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  padding: var(--aura-spacing-16);
+  border-radius: var(--aura-radius-24);
+  background: var(--aura-color-background-primary);
+}
+.prototype .booking-outcome-status {
+  position: relative;
+  justify-items: center;
+  gap: var(--aura-spacing-8);
+  border-radius: 0 0 var(--aura-radius-24) var(--aura-radius-24);
+  text-align: center;
+}
+.prototype .booking-outcome-close {
+  position: absolute;
+  inset: var(--aura-spacing-8) var(--aura-spacing-16) auto auto;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+.prototype .booking-outcome-close::before {
+  content: '';
+  width: 24px;
+  height: 24px;
+  background: var(--aura-color-icon-secondary);
+  mask: var(--booking-outcome-close-icon) center / contain no-repeat;
+}
+.prototype .booking-outcome-status h1 {
+  margin: 0;
+  color: var(--aura-color-text-primary);
+}
+.prototype .booking-outcome-status[data-booking-outcome="declined"] h1 {
+  color: var(--aura-color-text-error);
+}
+.prototype .booking-outcome-status p {
+  margin: 0;
+  color: var(--aura-color-text-secondary);
+  font: 500 14px/20px 'PT Root UI', sans-serif;
+}
+.prototype .booking-outcome-mark {
+  display: grid;
+  width: var(--aura-spacing-56);
+  height: var(--aura-spacing-56);
+  place-items: center;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--booking-outcome-accent) 12%, var(--aura-color-background-primary));
+}
+.prototype .booking-outcome-mark::before {
+  content: '';
+  width: var(--aura-spacing-40);
+  height: var(--aura-spacing-40);
+  background: var(--booking-outcome-accent);
+  mask: var(--booking-outcome-icon) center / contain no-repeat;
+}
+.prototype .booking-outcome-timer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--aura-spacing-4) var(--aura-spacing-8);
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--aura-color-text-primary);
+  font: 500 14px/20px 'PT Root UI', sans-serif;
+}
+.prototype .booking-outcome-timer strong {
+  font-variant-numeric: tabular-nums;
+}
+.prototype .booking-payment-elapsed {
+  padding: var(--aura-spacing-4) var(--aura-spacing-8);
+  border-radius: var(--aura-radius-8);
+  background: var(--aura-color-background-secondary);
+  color: var(--aura-color-text-primary);
+  font: 500 14px/20px 'PT Root UI', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.prototype .booking-outcome-details { gap: var(--aura-spacing-16); }
+.prototype .booking-confirmation-venue {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--aura-spacing-12);
+}
+.prototype .booking-confirmation-venue h2 {
+  margin: 0;
+  font: 700 16px/24px 'PT Root UI', sans-serif;
+}
+.prototype .booking-confirmation-venue p {
+  margin: 0;
+  color: var(--aura-color-text-secondary);
+  font: 500 14px/20px 'PT Root UI', sans-serif;
+}
+.prototype .booking-confirmation-actions {
+  display: flex;
+  gap: var(--aura-spacing-8);
+}
+.prototype .booking-confirmation-action {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--aura-radius-12);
+  background: var(--aura-color-background-secondary);
+  color: var(--aura-color-icon-secondary);
+}
+.prototype .booking-confirmation-action > span {
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: var(--booking-contact-icon) center / contain no-repeat;
+}
+.prototype .booking-confirmation-facts {
+  display: grid;
+  gap: var(--aura-spacing-8);
+  margin: 0;
+}
+.prototype .booking-confirmation-facts > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--aura-spacing-12);
+}
+.prototype .booking-confirmation-facts dt {
+  color: var(--aura-color-text-secondary);
+  font: 500 14px/20px 'PT Root UI', sans-serif;
+}
+.prototype .booking-confirmation-facts dd {
+  min-width: 0;
+  margin: 0;
+  text-align: right;
+  color: var(--aura-color-text-primary);
+  font: 700 14px/20px 'PT Root UI', sans-serif;
+}
+.prototype .booking-confirmation-deposit {
+  padding-top: var(--aura-spacing-16);
+  border-top: 1px solid var(--aura-color-background-tertiary);
+}
+
+.prototype .account-content.booking-details-content{display:flex;flex-direction:column;gap:8px;padding:0}
+.prototype .booking-details-content .booking-detail-extra{display:flex;flex-direction:column;gap:16px}

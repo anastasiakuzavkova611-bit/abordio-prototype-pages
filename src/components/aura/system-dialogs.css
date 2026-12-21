@@ -1,0 +1,123 @@
+.prototype .android-permission {
+  font-family: Roboto, system-ui, sans-serif;
+}
+
+.prototype .android-permission {
+  width: min(328px, calc(100% - 48px));
+  max-height: calc(100% - 48px);
+  margin: auto;
+  padding: 24px 20px 16px;
+  overflow: auto;
+  border-radius: 28px;
+  background: #f0f3fa;
+  color: #191c20;
+  text-align: center;
+}
+
+.prototype .android-location-icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin: 0 auto 12px;
+  background: #1d5ca8;
+  mask: url('../../assets/icons/location_map_outline_24--8-2152.svg') center / contain no-repeat;
+}
+
+.prototype .android-permission h2 {
+  margin: 0;
+  font: 400 16px/24px Roboto, system-ui, sans-serif;
+}
+
+.prototype .android-permission h2 strong {
+  font-weight: 600;
+}
+
+.prototype .android-location-accuracy {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+  padding: 0;
+  border: 0;
+}
+
+.prototype .android-location-accuracy label {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  font-size: 13px;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.prototype .android-location-accuracy label:has(input:checked) {
+  border-color: #1d5ca8;
+  background: #d7e5fd;
+  color: #163f73;
+  font-weight: 600;
+}
+
+.prototype .android-location-accuracy input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+}
+
+.prototype .android-accuracy-map {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(70px, 85%);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  background:
+    linear-gradient(24deg, transparent 44%, #fff 45% 51%, transparent 52%),
+    linear-gradient(116deg, transparent 57%, #fff 58% 64%, transparent 65%),
+    linear-gradient(158deg, #dfe9dc 48%, #e8ebec 49%);
+}
+
+.prototype .android-accuracy-map::after {
+  content: '';
+  display: block;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #1d5ca8;
+}
+
+.prototype .android-accuracy-map.approximate::after {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #527fbc;
+  background: #75a6e78c;
+}
+
+.prototype .android-location-actions {
+  display: grid;
+}
+
+.prototype .android-location-actions button {
+  min-height: 48px;
+  padding: 8px 12px;
+  border-radius: 24px;
+  color: #1d5ca8;
+  font: 500 14px/20px Roboto, system-ui, sans-serif;
+}
+
+.prototype .android-location-actions button:hover {
+  background: #dce8f8;
+}
+
+.prototype .android-location-accuracy label:has(input:focus-visible),
+.prototype .android-location-actions button:focus-visible {
+  outline: 2px solid #1d5ca8;
+  outline-offset: 2px;
+}

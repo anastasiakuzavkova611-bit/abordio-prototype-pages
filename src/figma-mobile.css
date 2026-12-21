@@ -1,0 +1,16 @@
+@import './figma-mobile/reference.css';
+.fm-studio{position:fixed;inset:0;z-index:90;display:flex;justify-content:center;align-items:center;background:#e9ecf0;font-family:'PT Root UI',sans-serif;color:#2f3337}
+.fm-studio[hidden],.fm-legacy[hidden]{display:none}
+.fm-device{width:393px;height:830px;padding:9px;border-radius:52px;background:#232426;box-shadow:0 24px 80px #18213426;overflow:hidden}
+.fm-viewport{width:100%;height:100%;overflow:hidden;position:relative;border-radius:43px;background:#f5f7f9}
+.fm-canvas{position:absolute;left:0;top:0;width:375px;height:812px;transform-origin:top left;overflow:hidden;font-family:'PT Root UI',sans-serif;font-size:16px;line-height:24px;color:#2f3337;text-align:left}
+.fm-canvas *{box-sizing:border-box;border-width:0;border-style:solid}
+.fm-canvas p,.fm-canvas h1,.fm-canvas h2,.fm-canvas h3,.fm-canvas ul{margin:0;padding:0}
+.fm-canvas img{display:block}
+.fm-canvas [data-fm-action]{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.fm-canvas [data-fm-action]:focus-visible{outline:2px solid #536aff;outline-offset:2px}
+.fm-canvas .fm-field{font:inherit;color:inherit;min-width:0}
+.fm-canvas .fm-editable::placeholder{color:inherit;opacity:1}
+.fm-mobile .fm-device{width:100%;height:100dvh;padding:0;border-radius:0;box-shadow:none;background:#f5f7f9}
+.fm-mobile .fm-viewport{border-radius:0}
+@media(max-width:640px){.fm-device{width:100%;height:100dvh;padding:0;border-radius:0;box-shadow:none;background:#f5f7f9}.fm-viewport{border-radius:0}}

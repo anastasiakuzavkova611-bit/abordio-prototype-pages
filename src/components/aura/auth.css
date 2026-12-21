@@ -1,0 +1,129 @@
+/* Registration_mobile Work 2:38. Shared by every entry to the account flow. */
+.prototype .auth-page {padding-bottom:0;overflow-y:auto;background:var(--aura-color-background-secondary)}
+.prototype .auth-page .flow-header h1 {margin:0;text-align:left;font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .auth-page:not([data-step=entry]) .auth-content {display:flex;flex-direction:column;flex:1;padding:0 16px 16px;min-height:0;gap:0}
+.prototype .auth-page .auth-ds-input {height:52px;min-height:52px;box-sizing:border-box;flex-shrink:0}
+.prototype .auth-page .auth-ds-input input {padding:0;height:24px;min-width:0;line-height:24px}
+.prototype .auth-page .auth-ds-input:has(input:not(:placeholder-shown)) input,.prototype .auth-page .auth-ds-input:focus-within input {padding-top:16px}
+.prototype .auth-page .auth-ds-input:focus-within {border-color:var(--aura-color-accent-blue)}
+.prototype .auth-page .auth-ds-input [data-clear-email] {width:24px;height:24px;flex:none;display:grid;place-items:center}
+.prototype .auth-page .auth-ds-input [data-clear-email][hidden] {display:none}
+.prototype .auth-page .auth-ds-input [data-clear-email]>img,.prototype .auth-error-icon {width:24px;height:24px;flex:none}
+.prototype .auth-page .auth-ds-input .account-field-label {top:5px}
+.prototype .auth-page [data-email-form].has-auth-error .auth-ds-input {border-color:var(--aura-color-text-error)}
+.prototype .auth-page [data-email-form] .flow-error:not(:empty) {margin:-12px 0 0;font:500 12px/16px 'PT Root UI',sans-serif;color:var(--aura-color-text-error)}
+.prototype .auth-page .auth-content .auth-divider {color:var(--aura-color-text-secondary)}
+.prototype .auth-page .auth-legal-footer {padding-top:24px}
+.prototype .auth-page .auth-social .auth-provider-icon[data-provider=Apple] img,.prototype .auth-entry-social-icon:has(img[src$='aebd1.png']) img {width:18px;height:21px;object-fit:cover}
+.prototype .auth-page .auth-social .auth-provider-icon[data-provider=Google] img,.prototype .auth-entry-social-icon:has(img[src$='10355.png']) img {width:18px;height:18px;object-fit:cover}
+.prototype .auth-page .auth-social .auth-provider-icon[data-provider=Facebook] img,.prototype .auth-entry-social-icon:has(img[src$='42436.png']) img {width:20px;height:20px;object-fit:cover}
+.prototype .auth-page[data-step=entry] .auth-entry-hero {position:relative;z-index:0;display:block;width:100%;height:auto;flex:0 0 auto;aspect-ratio:375/351;padding:0;margin-top:calc(-1 * var(--system-top,52px));margin-bottom:-24px}
+.prototype .auth-page[data-step=entry] .auth-entry-hero>img {display:block;width:100%;max-width:none;height:auto}
+.prototype .auth-page[data-step=entry]>.status,.prototype .auth-page[data-step=entry]>.aura-top-bar-status {position:relative;z-index:1}
+.prototype .auth-page[data-step=entry] .auth-entry-panel {flex-shrink:0}
+.prototype .auth-page[data-step=code] .auth-content [data-code-form] {margin-top:12px;gap:0}
+.prototype .auth-page[data-step=code] .auth-content .flow-error:not(:empty) {margin:12px 0 0;font:500 14px/20px 'PT Root UI',sans-serif;color:var(--aura-color-text-error)}
+.prototype .auth-page[data-step=code][data-code-error] .otp-fields input {border-bottom-color:var(--aura-color-text-error)}
+.prototype .auth-page[data-step=code] .auth-content .auth-verify {display:block;margin-top:32px}
+.prototype .auth-page[data-step=code] .auth-content .auth-verify[hidden],.prototype .auth-page[data-step=code] .auth-content .auth-resend[hidden] {display:none}
+.prototype .auth-page[data-step=code] .auth-content .auth-resend {background:var(--aura-color-brand-primary)!important;color:var(--aura-color-text-primary-invert)!important;font:700 16px/24px 'PT Root UI',sans-serif}
+.prototype .auth-page[data-step=code] .auth-content .auth-resend:disabled {background:var(--aura-color-background-tertiary)!important;color:var(--aura-color-text-tertiary)!important}
+.prototype .auth-page[data-step=name] .auth-content {padding-bottom:0}
+.prototype .auth-page[data-step=name] .auth-name-action {position:sticky;bottom:0}
+.prototype .auth-page[data-step=name] [data-name-form] {min-height:100%;flex-shrink:0}
+
+.prototype .auth-page[data-step=entry] {background:var(--aura-color-background-primary,#fff)}
+.prototype .auth-page[data-step=entry] .auth-entry-panel {background:var(--aura-color-background-primary,#fff)}
+.prototype .auth-page .auth-entry-options>button {display:block;width:100%;height:auto;min-height:44px;padding:0;border:0;border-radius:var(--aura-radius-16);background:transparent;text-align:left;font:inherit}
+.prototype .auth-page[data-step=entry] .auth-entry-panel {padding-bottom:calc(16px + var(--system-bottom))}
+.prototype .auth-page:not([data-step=entry]):not(:has(.page-floating-actions)) .auth-content {padding-bottom:calc(16px + var(--system-bottom))}
+
+.prototype .auth-page .auth-provider-icon {position:relative;display:block;width:24px;height:24px;flex:none;overflow:hidden}
+.prototype .auth-page .auth-provider-icon>span {position:absolute;width:18px;height:21px;left:3px;top:1.5px;overflow:hidden}
+.prototype .auth-page .auth-provider-icon img {position:absolute!important;width:117.65%!important;max-width:none!important;height:100%!important;max-height:none!important;left:-8.82%;top:0}
+.prototype .auth-page .auth-provider-icon[data-provider=Google]>span {width:18px;height:18px;left:2.5px;top:3px}
+.prototype .auth-page .auth-provider-icon[data-provider=Facebook]>span {width:20px;height:20px;left:1.5px;top:2px}
+.prototype .auth-page .auth-provider-icon:not([data-provider=Apple]) img {left:0;width:100%!important;object-fit:cover}
+
+.prototype .auth-page .auth-resend {box-shadow:none!important}
+
+.prototype .auth-page .auth-ds-input input {padding:0!important;height:24px!important}
+.prototype .auth-page .auth-ds-input:has(input:not(:placeholder-shown)) input,.prototype .auth-page .auth-ds-input:focus-within input {padding:0!important;position:relative;top:8px}
+.prototype .auth-page .auth-ds-input [data-clear-email] {position:static!important}
+.prototype .auth-page [data-email-form] .flow-error:not(:empty) {min-height:0}
+
+/* Auth retains the selected Figma surface; shared Top bar still owns Back and type. */
+.prototype .auth-page>.flow-header.aura-top-bar__row {min-height:60px!important;height:60px!important;padding-bottom:16px!important;margin-bottom:0!important;background:transparent;border-radius:0}
+.prototype .auth-page[data-step=entry]>.flow-header.aura-top-bar__row {min-height:44px!important;height:44px!important;padding-block:0!important;margin-bottom:-44px!important}
+.prototype .auth-page[data-step=entry]>.flow-header.page-bar-docked img {filter:none}
+.prototype .auth-page:is([data-step=name],[data-step=preferences])>.flow-header.aura-top-bar__row {margin-bottom:0!important}
+.prototype .auth-page>.aura-top-bar-status {background:transparent!important}
+.prototype .auth-page>.flow-header.page-bar-docked {background:white;border-radius:0 0 24px 24px}
+.prototype .auth-page:has(>.page-bar-docked)>.aura-top-bar-status {background:white!important}
+
+.prototype .auth-page>.flow-header:not(.page-bar-docked)::before {opacity:0;background:transparent}
+
+.prototype .auth-page[data-step=entry] .auth-entry-panel h2 {font:700 20px/24px "PT Root UI",sans-serif}
+
+/* Registration sections129:8889 /143:25549: retain Figma copy and success toast. */
+.prototype .auth-page .auth-error-signup {font:inherit;color:inherit;display:inline;text-align:left}
+
+/* Keep form-owned signup actions at the bottom, without stretching input cards. */
+.prototype .auth-page:is([data-step=name],[data-step=preferences]) .auth-content>form {min-height:100%;margin-block:0}
+.prototype .auth-page:is([data-step=name],[data-step=preferences]) .page-floating-actions {margin-block-start:auto!important}
+
+/* User 2026-12-08: common field values share the label's 12px inset. */
+.prototype .auth-ds-input{position:relative;box-sizing:border-box;height:52px;min-height:52px;padding:5px 12px}
+.prototype .auth-ds-input input,.prototype .auth-page .auth-ds-input input{box-sizing:border-box!important;position:absolute!important;left:12px;right:12px;top:13px!important;bottom:auto;width:calc(100% - 24px);height:24px!important;padding:0!important;margin:0!important;transform:none!important;text-indent:0}
+.prototype .auth-ds-input.has-value input,.prototype .auth-ds-input:has(input:not(:placeholder-shown)) input,.prototype .auth-ds-input:focus-within input,.prototype .auth-page .auth-ds-input:has(input:not(:placeholder-shown)) input,.prototype .auth-page .auth-ds-input:focus-within input{top:22px!important}
+.prototype .auth-ds-input>.account-field-label,.prototype .auth-page .auth-ds-input>.account-field-label{left:12px;top:5px;line-height:16px}
+.prototype .auth-ds-input:has([data-clear-email]) input{width:calc(100% - 60px);right:48px}
+.prototype .auth-ds-input [data-clear-email]{position:absolute;right:12px;top:13px}
+
+.prototype .auth-page .auth-provider-options {flex-direction:column}
+.prototype .auth-page .auth-provider-options>button {display:flex;flex:none}
+
+/* Keep the email clear action above the shared absolute input in every auth entry. */
+.prototype .auth-page .auth-ds-input [data-clear-email]{position:absolute!important;right:12px;top:13px;z-index:1}
+.prototype .auth-page [data-email-form].has-auth-error [data-clear-email]{right:48px}
+.prototype .auth-page [data-email-form].has-auth-error input{width:calc(100% - 96px);right:84px}
+.prototype .auth-page [data-email-form] .auth-error-icon{position:absolute;right:12px;top:13px;pointer-events:none}
+/* Use the email clear artwork in the other editable Aura fields. */
+.prototype .auth-ds-input:has(>[data-input-clear]:not([hidden])):focus-within>input{width:calc(100% - 60px);right:48px}
+.prototype .auth-ds-input>.aura-input-clear{position:absolute;top:13px;right:12px;width:24px;height:24px;min-height:0;padding:0;border:0;background:transparent;z-index:1;display:none}
+.prototype .auth-ds-input:focus-within>.aura-input-clear:not([hidden]){display:grid;place-items:center}
+.prototype .auth-ds-input>.aura-input-clear>img{width:24px;height:24px}
+
+/* Keep one edge-to-edge surface for each email and verification step. */
+.prototype .auth-page:not([data-step=entry])>.flow-header.aura-top-bar__row {
+  background:var(--aura-color-background-primary);
+  border-radius:0 0 var(--aura-radius-24) var(--aura-radius-24);
+}
+.prototype .auth-page:not([data-step=entry])>.aura-top-bar-status {
+  background:var(--aura-color-background-primary)!important;
+}
+.prototype .auth-page .auth-stage-main,
+.prototype .auth-page .auth-name-fields,
+.prototype .auth-page[data-step=entry] .auth-entry-panel>.auth-entry-options {
+  margin-inline:calc(-1 * var(--aura-spacing-16));
+}
+.prototype .auth-page .auth-stage-main,
+.prototype .auth-page .auth-name-fields {
+  padding:var(--aura-spacing-16);
+  border-radius:var(--aura-radius-24);
+  background:var(--aura-color-background-primary);
+}
+.prototype .auth-page:is([data-step=email],[data-step=code]) .auth-stage-main>.auth-divider {
+  margin-block:var(--aura-spacing-16);
+}
+.prototype .auth-page[data-step=entry] .auth-entry-panel>.auth-entry-options>button {
+  padding-inline:var(--aura-spacing-16);
+  border-radius:var(--aura-radius-24);
+}
+
+.prototype .auth-page .auth-form-card {display:flex;flex-direction:column}
+.prototype .auth-page .auth-name-fields {gap:var(--aura-spacing-12)}
+.prototype .auth-page .auth-entry-options>button:has(>[data-list-instance=auth-choice]) {
+  padding-inline:0;
+  background:var(--aura-color-background-primary);
+}

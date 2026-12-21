@@ -1,0 +1,25 @@
+/* User 2026-12-17: plain lists have no separators. Lists with selection
+   controls keep the separators between visible rows, including filtered results. */
+.prototype :is(.booking-radio-list,.filter-choice-list,.profile-language-options,.profile-country-results,.filter-switches)>label:not([hidden]):not(.filter-choice-search){
+  border-top:0;
+  border-bottom:0;
+}
+.prototype :is(.booking-radio-list,.filter-choice-list,.profile-language-options,.profile-country-results,.filter-switches)>label:not([hidden]):not(.filter-choice-search):has(~label:not([hidden]):not(.filter-choice-search)){
+  border-bottom:1px solid #ebebeb;
+}
+.prototype .city-list>.city-row{border:0}
+/* Preserve the existing 16px spacing inside both neighbouring rows.
+   Filtered lists use the first/last visible row rather than DOM endpoints. */
+.prototype :is(.profile-country-results>label,.city-list>.city-row){
+  margin-bottom:0;
+  padding-block:var(--aura-spacing-8,8px);
+}
+.prototype .city-list>.city-row{height:auto;flex:none}
+.prototype .profile-country-results>label:nth-child(1 of label:not([hidden])),
+.prototype .city-list>.city-row:nth-child(1 of .city-row:not([hidden])){
+  padding-block-start:0;
+}
+.prototype .profile-country-results>label:not([hidden]):not(:has(~label:not([hidden]))),
+.prototype .city-list>.city-row:not([hidden]):not(:has(~.city-row:not([hidden]))){
+  padding-block-end:0;
+}

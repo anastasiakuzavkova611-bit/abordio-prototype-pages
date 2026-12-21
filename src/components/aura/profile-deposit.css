@@ -1,0 +1,29 @@
+/* Approved lower tab: inset 16, overlap 18, visible height 36. */
+.prototype .profile-deposit-group{position:relative;flex:none;padding:0 0 36px;background:transparent}
+.prototype .profile-deposit-group.aura-top-bar-slot.top-bar-slot-last{padding:0 0 36px!important;background:transparent;border-radius:0}
+.prototype .profile-deposit-group>.profile-intro{position:relative;z-index:1}
+.prototype .profile-deposit-tab{box-sizing:border-box;position:absolute;inset:auto 16px 0;display:flex;align-items:center;justify-content:center;gap:8px;height:54px;padding:18px 16px 0;margin:0;border:0;border-radius:0 0 16px 16px;background:var(--aura-color-brand-primary);color:var(--aura-color-text-primary-invert);font:500 14px/20px 'PT Root UI',sans-serif;box-shadow:none}
+.prototype .profile-deposit-tab img{display:block;width:16px;height:16px;flex:none;filter:brightness(0) invert(1)}
+.prototype .profile-deposit-explanation{display:flex;flex-direction:column;gap:24px;padding-bottom:4px}
+.prototype .profile-deposit-info>h2{text-align:left;margin-bottom:24px}
+.prototype .profile-deposit-explanation p{margin:0;color:var(--aura-color-text-primary);font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-deposit-info-rows{display:flex;flex-direction:column;gap:20px}
+.prototype .profile-deposit-info-row{display:flex;align-items:flex-start;gap:12px}
+.prototype .profile-deposit-info-row>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.prototype .profile-deposit-info-icon,.prototype .profile-deposit-visit-check{display:block;width:24px;height:24px;flex:none;background:currentColor;mask:var(--deposit-icon) center/contain no-repeat;-webkit-mask:var(--deposit-icon) center/contain no-repeat}
+.prototype .profile-deposit-icon-tile{width:40px;height:40px;border-radius:12px;background:var(--aura-color-background-secondary);display:grid;place-items:center;flex:none;color:var(--aura-color-icon-primary)}
+.prototype .profile-deposit-info-row p{color:var(--aura-color-text-secondary);font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .profile-deposit-explanation h3{margin:0;color:var(--aura-color-text-primary);font:700 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-deposit-progress-card{padding:0 0 24px;border-bottom:1px solid var(--aura-color-background-tertiary)}
+.prototype .profile-deposit-progress{display:flex;margin:0}
+.prototype .profile-deposit-visit{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:8px}
+.prototype .profile-deposit-visit:not(:last-child)::after{content:'';position:absolute;top:15px;left:calc(50% + 20px);width:calc(100% - 40px);height:2px;background:var(--aura-color-background-tertiary)}
+.prototype .profile-deposit-visit.is-complete::after{background:var(--aura-color-brand-primary)}
+.prototype .profile-deposit-visit-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;color:var(--aura-color-text-tertiary)}
+.prototype .profile-deposit-visit-check{width:32px;height:32px}
+.prototype .profile-deposit-visit-label{color:var(--aura-color-text-secondary);font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .profile-deposit-visit.is-complete .profile-deposit-visit-mark{background:var(--aura-color-brand-primary);color:var(--aura-color-text-primary-invert)}
+.prototype .profile-deposit-visit.is-complete .profile-deposit-visit-check{width:24px;height:24px}
+.prototype .profile-deposit-visit.is-booked .profile-deposit-visit-mark{color:var(--aura-color-brand-primary)}
+.prototype .profile-deposit-visit.is-complete .profile-deposit-visit-label,.prototype .profile-deposit-visit.is-booked .profile-deposit-visit-label{color:var(--aura-color-text-primary)}
+.prototype .profile-deposit-footer{position:sticky;bottom:0;margin:0 -16px;background:var(--aura-color-background-primary)}

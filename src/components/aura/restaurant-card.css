@@ -1,0 +1,72 @@
+.aura-restaurant-card {
+  width:100%;
+  max-width:361px;
+  border-radius:24px;
+  overflow:hidden;
+  background:white;
+}
+.catalog .aura-restaurant-card {width:361px}
+.aura-restaurant-card.restaurant {max-width:none;height:auto;padding-bottom:0}
+.prototype {--restaurant-list-gap:var(--aura-spacing-32,32px)}
+.prototype :is(.collection,.collection-results,.map-result-list)>.aura-restaurant-card.restaurant:not(:last-child){margin-bottom:var(--restaurant-list-gap)}
+.prototype .collection-list .collection-results:has(>.restaurant){gap:var(--restaurant-list-gap)}
+.prototype .collection-list .collection-results>.aura-restaurant-card.restaurant{margin-bottom:0}
+.aura-restaurant-card .restaurant-photo,
+.prototype .aura-restaurant-card.restaurant .restaurant-photo {
+  position:relative;
+  height:197px;
+  border-radius:24px;
+  overflow:hidden;
+}
+.aura-restaurant-card .restaurant-photo > img {width:100%;height:100%;object-fit:cover}
+.aura-restaurant-card .heart,
+.prototype .aura-restaurant-card.restaurant .heart {
+  position:absolute;top:12px;right:12px;width:44px;height:44px;
+  display:grid;place-items:center;border-radius:16px;background:rgb(0 0 0 / 30%) !important;
+}
+.aura-restaurant-card .heart img {width:24px;height:24px}
+.aura-restaurant-card .restaurant-info,
+.prototype .aura-restaurant-card.restaurant .restaurant-info {
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  margin-top:0;
+  padding:12px 8px 0;
+  border-radius:24px;
+  background:white;
+}
+.aura-restaurant-card[data-text-layout="plain"] .restaurant-info,
+.prototype .aura-restaurant-card.restaurant[data-text-layout="plain"] .restaurant-info {padding-inline:0}
+.aura-restaurant-card .restaurant-card-title {
+  display:flex;align-items:flex-start;justify-content:space-between;gap:8px;
+  min-height:32px;
+}
+.aura-restaurant-card .restaurant-card-title strong {
+  min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  color:#2f3337;font:700 16px/24px 'PT Root UI',sans-serif;
+}
+.aura-restaurant-card .restaurant-card-rating {flex:none}
+.aura-restaurant-card .restaurant-card-meta,
+.prototype .aura-restaurant-card .restaurant-card-meta {
+  margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  color:#686a6b;font:500 14px/20px 'PT Root UI',sans-serif;
+}
+.aura-restaurant-card .restaurant-card-meta + .restaurant-card-meta {margin-top:4px}
+.aura-restaurant-card .times,
+.prototype .aura-restaurant-card .restaurant-info .times {
+  display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;margin:12px 0 0;
+}
+.aura-restaurant-card .times:empty,
+.prototype .aura-restaurant-card .restaurant-info .times:empty {display:none}
+.aura-restaurant-card .restaurant-card-sample-time,
+.prototype .aura-restaurant-card .times button {
+  flex:none;min-width:56px;height:32px;padding:4px 8px;white-space:nowrap;
+}
+.prototype .aura-restaurant-card .feed-photo-pagination {bottom:12px}
+.prototype .restaurant-time-chip > button {
+  flex:none;min-width:56px;height:32px;padding:4px 8px;white-space:nowrap;
+  border-radius:var(--aura-radius-10,10px);
+  background:var(--aura-color-background-brand);color:var(--aura-color-text-link);
+  font:500 16px/24px 'PT Root UI',sans-serif;
+}
+.prototype .restaurant-time-chip p {font:inherit;color:inherit;}

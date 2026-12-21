@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Checkbox_item">
+<path d="M0 4C0 1.79086 1.79086 0 4 0H16C18.2091 0 20 1.79086 20 4V16C20 18.2091 18.2091 20 16 20H4C1.79086 20 0 18.2091 0 16V4Z" fill="#EBEBEB"/>
+<path id="Arrors / Check (Stroke)" d="M16.2485 5.35128C16.7172 5.81991 16.7172 6.5797 16.2485 7.04833L9.04853 14.2483C8.5799 14.717 7.8201 14.717 7.35147 14.2483L4.35147 11.2483C3.88284 10.7797 3.88284 10.0199 4.35147 9.55128C4.8201 9.08265 5.5799 9.08265 6.04853 9.55128L8.2 11.7027L14.5515 5.35128C15.0201 4.88265 15.7799 4.88265 16.2485 5.35128Z" fill-rule="evenodd" clip-rule="evenodd" fill="#7D7E7F"/>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+/* User reference 2026-12-07: one shared surface, topic inbox, time over count. */
+.prototype .notice-scroll>.notice-group-list{display:flex;flex-direction:column;gap:0;padding:0;background:var(--aura-color-background-primary,#fff);border-radius:var(--aura-radius-16,16px);overflow:hidden}
+.prototype .notice-group-list .notice-row{height:auto;min-height:80px;background:transparent;border-radius:0;margin:0}
+.prototype .notice-group-list .notice-open{height:auto;min-height:80px;padding:0!important;background:transparent;border-radius:0}
+.prototype .notice-open>.app-list-item{height:auto;min-height:80px}
+.prototype .notice-open>.app-list-item>div{height:auto!important;min-height:80px;border-radius:0!important;align-items:center!important;padding:16px!important}
+.prototype .notice-open .list-item-media{flex:none}
+.prototype .notice-open [data-name="Layout"]{min-width:0;white-space:normal!important}
+.prototype .notice-open .list-item-title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prototype .notice-open .list-item-caption{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal!important;overflow:hidden;line-height:16px}
+.prototype .notice-open .notification-meta{height:44px;min-height:44px;align-self:center}
+.prototype .notice-group-list .notice-mark{width:44px;height:40px;inset:auto 4px 4px auto}
+.prototype .notice-group-list .notice-topic .notice-open{width:100%;text-align:left}
+.prototype .notice-scroll:has(>.notice-group-list){padding-inline:0}
+
+.prototype .notice-read-all .notice-icon{color:var(--aura-color-icon-secondary,#7d7e7f)}
+.prototype .notice-read-all[data-unread="true"] .notice-icon{color:var(--aura-color-icon-primary,#2f3337)}

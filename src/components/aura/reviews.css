@@ -1,0 +1,124 @@
+/* Aura 490:1613 / 491:1656. Shared text styles for live cards and the catalog. */
+.prototype .review-entry{display:block;width:100%;padding:0!important;background:transparent;color:var(--aura-color-text-primary,#2f3337)}
+.prototype .review-entry>.aura-component{width:100%}
+.prototype .reviews-summary.has-review-action{display:block}
+.prototype .review-summary__row{display:flex;align-items:flex-start;gap:var(--aura-spacing-20)}
+.prototype .reviews-summary>.review-entry{margin-top:var(--aura-spacing-16,16px)}
+.prototype .unified-review .review-copy,
+.aura-component:is([data-component="490:1613"],[data-component="491:1656"]) [data-node-id$="490:1611"] {
+ font:500 14px/20px 'PT Root UI',sans-serif;
+ color:var(--aura-color-text-secondary,#7d7e7f);
+}
+.prototype .unified-review .review-author b,
+.aura-component:is([data-component="490:1613"],[data-component="491:1656"]) [data-node-id$="490:1610"] {
+ font:700 14px/20px 'PT Root UI',sans-serif;
+ color:var(--aura-color-text-primary,#2f3337);
+}
+.prototype .unified-review>header>b,
+.aura-component:is([data-component="490:1613"],[data-component="491:1656"]) [data-node-id$="490:1608"] {
+ font:700 16px/24px 'PT Root UI',sans-serif;
+ color:var(--aura-color-text-primary,#2f3337);
+}
+.prototype .unified-review .rating {
+ font:500 12px/16px 'PT Root UI',sans-serif;
+}
+.prototype .detail-reviews>header h2,
+.aura-component[data-component="491:1656"] [data-node-id="488:1402"] {
+ font:700 20px/24px 'PT Root UI',sans-serif;
+}
+.prototype .detail-reviews>header small,
+.aura-component[data-component="491:1656"] [data-node-id="488:1403"] {
+ font:500 12px/16px 'PT Root UI',sans-serif;
+ color:var(--aura-color-accent-green,#29c646);
+}
+.prototype .review-card[data-review-front],
+.prototype .own-review-card,
+.prototype .review-owner-menu,
+.prototype [data-review-booking] {cursor:pointer}
+.prototype [data-review-front]:focus-visible,
+.prototype .review-owner-menu:focus-visible,
+.prototype [data-review-booking]:focus-visible {
+ outline:2px solid var(--aura-color-accent-blue);
+ outline-offset:-2px;
+}
+/* Figma 328:1625. Extend the 12 px row gap at the boundaries between groups. */
+.prototype .unified-review {
+ gap:var(--aura-spacing-12);
+ padding:var(--aura-spacing-16);
+}
+.prototype .unified-review > .review-moderation {
+ align-self:flex-start;
+ margin-block-end:var(--aura-spacing-4);
+}
+.prototype .unified-review > .review-content,
+.aura-component :is([data-node-id="490:1613"],[data-node-id="490:1622"]) > [data-node-id$="490:1609"] {
+ margin-block-start:var(--aura-spacing-4);
+}
+.aura-component :is([data-node-id="490:1613"],[data-node-id="490:1622"]) {
+ gap:var(--aura-spacing-12);
+ padding:var(--aura-spacing-16);
+}
+.aura-component :is([data-node-id="490:1613"],[data-node-id="490:1622"]) > [data-name="Headline+badge"] {
+ gap:var(--aura-spacing-8);
+}
+.prototype .review-owner-actions {
+ display:flex;
+ align-items:center;
+ gap:var(--aura-spacing-8);
+}
+.prototype .review-owner-actions>.review-entry {flex:1;min-width:0}
+.prototype .review-detail-scroll {
+ padding:var(--aura-spacing-8) 0;
+ gap:var(--aura-spacing-8);
+}
+.prototype .own-review-card {
+ display:flex;
+ flex-direction:column;
+ border-radius:var(--aura-radius-16);
+ background:var(--aura-color-background-primary);
+}
+.prototype .own-review-card>.booking-checkout-row {
+ padding:var(--aura-spacing-16) var(--aura-spacing-16) 0;
+}
+.prototype .review-owner-menu {
+ display:grid;
+ place-items:center;
+ flex:none;
+ width:44px;
+ height:44px;
+ border-radius:var(--aura-radius-12);
+ background:var(--aura-color-background-primary);
+ box-shadow:var(--aura-shadow-forbtn);
+ color:var(--aura-color-icon-primary);
+ font:700 16px/1 var(--font-sans);
+ letter-spacing:1px;
+}
+.prototype .review-action-list {
+ display:grid;
+ gap:var(--aura-spacing-8);
+ list-style:none;
+ margin:var(--aura-spacing-16) 0;
+ padding:0;
+}
+.prototype .review-action-list>li>button {
+ display:block;
+ width:100%;
+ min-height:44px;
+ text-align:left;
+ cursor:pointer;
+}
+.prototype [data-list-instance="review-delete-action"] .list-item-title {
+ color:var(--aura-color-text-error);
+}
+.prototype [data-list-instance="review-delete-action"] .list-item-media {
+ display:grid;
+ place-items:center;
+ background:var(--aura-color-background-secondary);
+}
+.prototype .review-delete-icon {
+ width:24px;
+ height:24px;
+ color:var(--aura-color-icon-error);
+ background:currentColor;
+ mask:url('../../assets/icons/delete_outline_24--8-1968.svg') center/contain no-repeat;
+}

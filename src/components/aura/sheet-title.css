@@ -1,0 +1,6 @@
+.prototype .modal-host .standard-sheet .aura-sheet-title{text-align:center;align-self:stretch}
+.prototype .modal-host .standard-sheet .aura-sheet-title-row{display:grid;grid-template-columns:minmax(44px,1fr) minmax(0,auto) minmax(44px,1fr);align-items:center;gap:8px}
+.prototype .modal-host .standard-sheet .aura-sheet-title-row>.aura-sheet-title{grid-column:2;grid-row:1;justify-self:center;max-width:100%;margin-left:0;margin-right:0}
+.prototype .modal-host .standard-sheet .aura-sheet-title-row>button{grid-column:3;grid-row:1;justify-self:end}
+.prototype .map-sheet .map-list-heading .restaurant-list-heading{flex:1;min-width:0;width:100%;text-align:left}
+.prototype .map-sheet .map-list-toggle{justify-content:flex-start;text-align:left;width:100%}

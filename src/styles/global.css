@@ -1,0 +1,32 @@
+@import '../design-system/tokens.css';
+
+* { box-sizing: border-box; }
+
+html { color-scheme: light; }
+
+html:has([data-theme='dark']) { color-scheme: dark; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--aura-type-body-reg16-font-size);
+  font-weight: var(--aura-type-body-reg16-font-weight);
+  line-height: var(--aura-type-body-reg16-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, textarea, select { font: inherit; }
+strong { font-weight: var(--aura-type-body-med16-font-weight); }
+
+button { cursor: pointer; }
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+#root { min-height: 100vh; }

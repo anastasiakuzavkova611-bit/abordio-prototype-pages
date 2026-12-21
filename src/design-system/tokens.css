@@ -1,0 +1,58 @@
+@import './aura-tokens.css';
+
+/* Bundled unmodified PT Root UI webfonts; license in src/assets/fonts/OFL.txt. */
+@font-face {
+  font-family: 'PT Root UI';
+  src: url('../assets/fonts/PT-Root-UI_Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PT Root UI';
+  src: url('../assets/fonts/PT-Root-UI_Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Prototype aliases; canonical Figma tokens are in aura-tokens.css. */
+:root {
+  --color-bg: var(--aura-color-background-secondary);
+  --color-surface: var(--aura-color-background-primary);
+  --color-surface-muted: var(--aura-color-background-secondary);
+  --color-text: var(--aura-color-text-primary);
+  --color-text-muted: var(--aura-color-text-secondary);
+  --color-on-brand: var(--aura-color-text-primary-invert);
+  --color-brand: var(--aura-color-brand-primary);
+  --color-brand-hover: var(--aura-color-brand-secondary);
+  --color-border: var(--aura-color-border-primary);
+  --color-focus: var(--aura-color-border-tertiary);
+  --font-sans: var(--aura-type-body-reg16-font-family);
+  --text-xs: var(--aura-type-caption-reg-font-size);
+  --text-sm: var(--aura-type-body-reg14-font-size);
+  --text-md: var(--aura-type-body-reg16-font-size);
+  --text-lg: var(--aura-type-title-h4-font-size);
+  --text-xl: var(--aura-type-headline-h1-font-size);
+  --space-1: var(--aura-spacing-4);
+  --space-2: var(--aura-spacing-8);
+  --space-3: var(--aura-spacing-12);
+  --space-4: var(--aura-spacing-16);
+  --space-6: var(--aura-spacing-24);
+  --space-8: var(--aura-spacing-32);
+  --space-12: var(--aura-spacing-48);
+  --radius-sm: var(--aura-radius-8);
+  --radius-md: var(--aura-radius-16);
+  --radius-lg: var(--aura-radius-24);
+  --shadow-card: var(--aura-shadow-l);
+}
+
+/* Studio-only preview mapping; Aura has no local dark variable mode. */
+[data-theme='dark'] {
+  --color-bg: var(--aura-color-background-primary-invert);
+  --color-surface: var(--aura-color-background-primary-invert);
+  --color-surface-muted: var(--aura-color-background-primary-invert);
+  --color-text: var(--aura-color-text-primary-invert);
+  --color-text-muted: var(--aura-color-text-tertiary);
+  --color-border: var(--aura-color-border-extragrey);
+}

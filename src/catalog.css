@@ -1,0 +1,57 @@
+@import './components/aura/components.css';
+@import './components/aura/interaction.css';
+@import './components/aura/restaurant-card.css';
+@import './components/aura/booking-recovery-card.css';
+.catalog { max-width:1600px; margin:auto; padding:var(--aura-spacing-32); }
+.catalog-header { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.catalog-kicker { color:var(--color-brand); font-size:12px; letter-spacing:.08em; }
+.catalog h1 { font-size:40px; line-height:1; margin:8px 0; }
+.catalog-back { color:var(--color-text); font-size:14px; }
+.catalog-summary { color:var(--color-text-muted); margin:20px 0; }
+.catalog-tabs { display:flex; gap:8px; margin-bottom:16px; }
+.catalog-tabs button,.catalog-group { border:0; border-radius:12px; background:transparent; color:var(--color-text); padding:12px 16px; text-align:left; }
+.catalog-tabs button[aria-pressed=true] { background:var(--color-brand); color:var(--color-on-brand); }
+.catalog-search { width:100%; background:var(--color-surface); border:1px solid var(--color-border); border-radius:16px; padding:16px; margin-bottom:24px; }
+.catalog-layout { display:grid; grid-template-columns:240px minmax(0,1fr); gap:24px; }
+.catalog-sidebar { display:flex; flex-direction:column; max-height:75vh; overflow:auto; gap:4px; }
+.catalog-group { display:flex; flex-direction:column; gap:4px; }
+.catalog-group small { color:var(--color-text-muted); font-size:11px; }
+.catalog-group[aria-pressed=true] { background:var(--aura-color-background-brand); }
+.catalog-main { min-width:0; }
+.catalog-title h2 { margin:0; font-size:20px; }
+.catalog-title p { color:var(--color-text-muted); margin:4px 0 20px; }
+.catalog-settings { display:flex; flex-wrap:wrap; gap:16px; align-items:center; font-size:14px; margin-bottom:16px; }
+.catalog-settings > label:first-child { display:grid; gap:8px; max-width:100%; }
+.catalog-settings select { max-width:100%; padding:10px; border:1px solid var(--color-border); border-radius:8px; background:var(--color-surface); color:var(--color-text); }
+.catalog-check { display:flex; align-items:center; gap:8px; }
+.catalog-canvas { background:var(--aura-color-background-tertiary); border:1px solid var(--color-border); border-radius:24px; padding:32px; min-height:200px; overflow:auto; }
+.catalog-feedback { color:var(--color-text-muted); font-size:14px; }
+.catalog-code { border-radius:12px; background:var(--aura-color-background-primary-invert); color:var(--aura-color-text-primary-invert); padding:16px; font-size:12px; overflow:auto; }
+.catalog-variants { margin-top:32px; }
+.catalog-variants summary { cursor:pointer; padding:12px 0; }
+.variant-grid { display:grid; gap:16px; }
+.variant-card { background:var(--color-surface); border:1px solid var(--color-border); border-radius:16px; padding:16px; overflow:hidden; }
+.variant-card h3 { font-size:12px; margin:0 0 16px; font-weight:500; }
+.variant-card small { display:block; color:var(--color-text-muted); margin-top:12px; }
+.variant-stage { overflow:auto; padding:12px; background:var(--aura-color-background-secondary); }
+.icon-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; }
+.icon-card { display:flex; flex-direction:column; align-items:center; gap:16px; padding:24px 12px; background:var(--color-surface); border:1px solid var(--color-border); border-radius:16px; color:var(--color-text); }
+.icon-card span:not(.aura-icon) { font-size:11px; overflow-wrap:anywhere; }
+.icon-card small { color:var(--color-text-muted); font-size:10px; }
+.catalog .catalog-review-stage.prototype {
+ align-items:flex-start;
+ min-height:0;
+ overflow:visible;
+ margin:0;
+ padding:var(--aura-spacing-8);
+ border-radius:var(--aura-radius-16);
+ background:var(--aura-color-background-tertiary);
+}
+.catalog .catalog-review-stage > .unified-review {
+ width:min(343px,100%);
+}
+.catalog .catalog-review-stage.detail-review-strip > .unified-review {
+ flex-basis:min(304px,100%);
+ background:var(--aura-color-background-secondary);
+}
+@media(max-width:800px) { .catalog { padding:16px; }.catalog-layout { grid-template-columns:1fr; }.catalog-sidebar { flex-direction:row; max-height:none; }.catalog-group { flex:0 0 160px; }.catalog-canvas { padding:20px; }.catalog-header { align-items:flex-start; } }

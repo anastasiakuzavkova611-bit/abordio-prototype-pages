@@ -1,0 +1,7011 @@
+[
+  {
+    "pageId": "316:3",
+    "pageName": "✅ Card",
+    "children": [
+      {
+        "id": "769:1212",
+        "name": "Booking recovery card",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "817:1504",
+        "name": "Rest card",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "769:1212",
+        "name": "Booking recovery card",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 758,
+        "height": 128,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Incomplete",
+            "variantOptions": [
+              "Incomplete",
+              "Awaiting payment"
+            ]
+          },
+          "Time remaining#769:6": {
+            "type": "TEXT",
+            "defaultValue": "12:48"
+          }
+        }
+      },
+      {
+        "id": "769:1213",
+        "name": "State=Incomplete",
+        "type": "COMPONENT",
+        "parentId": "769:1212",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 72,
+        "variants": {
+          "State": "Incomplete"
+        },
+        "properties": null
+      },
+      {
+        "id": "769:1236",
+        "name": "State=Awaiting payment",
+        "type": "COMPONENT",
+        "parentId": "769:1212",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 72,
+        "variants": {
+          "State": "Awaiting payment"
+        },
+        "properties": null
+      },
+      {
+        "id": "790:1315",
+        "name": "Restaurant map pin / Content",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 320,
+        "height": 200,
+        "variants": null,
+        "properties": {
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "32",
+            "variantOptions": [
+              "44",
+              "32",
+              "52"
+            ]
+          },
+          "Stacked": {
+            "type": "VARIANT",
+            "defaultValue": "Off",
+            "variantOptions": [
+              "Off",
+              "On"
+            ]
+          }
+        }
+      },
+      {
+        "id": "790:1316",
+        "name": "Size=44, Stacked=Off",
+        "type": "COMPONENT",
+        "parentId": "790:1315",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Size": "44",
+          "Stacked": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "606:84",
+        "name": "Size=32, Stacked=Off",
+        "type": "COMPONENT",
+        "parentId": "790:1315",
+        "parentType": "COMPONENT_SET",
+        "width": 32,
+        "height": 32,
+        "variants": {
+          "Size": "32",
+          "Stacked": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "606:85",
+        "name": "Size=52, Stacked=Off",
+        "type": "COMPONENT",
+        "parentId": "790:1315",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "Size": "52",
+          "Stacked": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "610:95",
+        "name": "Size=32, Stacked=On",
+        "type": "COMPONENT",
+        "parentId": "790:1315",
+        "parentType": "COMPONENT_SET",
+        "width": 32,
+        "height": 32,
+        "variants": {
+          "Size": "32",
+          "Stacked": "On"
+        },
+        "properties": null
+      },
+      {
+        "id": "610:100",
+        "name": "Size=44, Stacked=On",
+        "type": "COMPONENT",
+        "parentId": "790:1315",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Size": "44",
+          "Stacked": "On"
+        },
+        "properties": null
+      },
+      {
+        "id": "808:5",
+        "name": "Photo pagination",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "width": 90,
+        "height": 116,
+        "properties": {
+          "Position": {
+            "type": "VARIANT",
+            "defaultValue": "Start",
+            "variantOptions": [
+              "Start",
+              "Middle",
+              "End"
+            ]
+          }
+        },
+        "page": "Card",
+        "pageId": "316:3"
+      },
+      {
+        "id": "808:6",
+        "name": "Position=Start",
+        "type": "COMPONENT",
+        "parentId": "808:5",
+        "parentType": "COMPONENT_SET",
+        "width": 50,
+        "height": 6,
+        "variants": {
+          "Position": "Start"
+        },
+        "properties": null,
+        "page": "Card",
+        "pageId": "316:3"
+      },
+      {
+        "id": "808:9",
+        "name": "Position=Middle",
+        "type": "COMPONENT",
+        "parentId": "808:5",
+        "parentType": "COMPONENT_SET",
+        "width": 50,
+        "height": 6,
+        "variants": {
+          "Position": "Middle"
+        },
+        "properties": null,
+        "page": "Card",
+        "pageId": "316:3"
+      },
+      {
+        "id": "808:12",
+        "name": "Position=End",
+        "type": "COMPONENT",
+        "parentId": "808:5",
+        "parentType": "COMPONENT_SET",
+        "width": 50,
+        "height": 6,
+        "variants": {
+          "Position": "End"
+        },
+        "properties": null,
+        "page": "Card",
+        "pageId": "316:3"
+      },
+      {
+        "id": "808:15",
+        "name": "Restaurant photo card",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 375,
+        "height": 420,
+        "properties": {
+          "Show pagination#808:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          }
+        },
+        "page": "Card",
+        "pageId": "316:3"
+      },
+      {
+        "id": "817:1504",
+        "name": "Rest card",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 401,
+        "height": 708
+      },
+      {
+        "id": "813:1249",
+        "name": "Property 1=Compact",
+        "type": "COMPONENT",
+        "parentId": "817:1504",
+        "parentType": "COMPONENT_SET",
+        "width": 361,
+        "height": 329
+      },
+      {
+        "id": "817:1505",
+        "name": "Property 1=Plain",
+        "type": "COMPONENT",
+        "parentId": "817:1504",
+        "parentType": "COMPONENT_SET",
+        "width": 361,
+        "height": 329
+      }
+    ]
+  },
+  {
+    "pageId": "317:478",
+    "pageName": "✅ Badge",
+    "children": [
+      {
+        "id": "339:2",
+        "name": "Badge",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "339:2",
+        "name": "Badge",
+        "type": "COMPONENT_SET",
+        "parentId": "317:478",
+        "parentType": "PAGE",
+        "width": 296,
+        "height": 130,
+        "variants": null,
+        "properties": {
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Rate",
+            "variantOptions": [
+              "Rate",
+              "Info",
+              "Booking status"
+            ]
+          },
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "M",
+            "variantOptions": [
+              "M",
+              "S"
+            ]
+          },
+          "Color": {
+            "type": "VARIANT",
+            "defaultValue": "Green",
+            "variantOptions": [
+              "Green",
+              "Orange",
+              "Red",
+              "Blue",
+              "Confirmed",
+              "No-show",
+              "Cancelled",
+              "Completed"
+            ]
+          }
+        }
+      },
+      {
+        "id": "318:482",
+        "name": "Type=Rate, Size=M, Color=Green",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 37,
+        "height": 24,
+        "variants": {
+          "Type": "Rate",
+          "Size": "M",
+          "Color": "Green"
+        },
+        "properties": null
+      },
+      {
+        "id": "481:849",
+        "name": "Type=Rate, Size=M, Color=Orange",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 37,
+        "height": 24,
+        "variants": {
+          "Type": "Rate",
+          "Size": "M",
+          "Color": "Orange"
+        },
+        "properties": null
+      },
+      {
+        "id": "481:853",
+        "name": "Type=Rate, Size=M, Color=Orange",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 30,
+        "height": 20,
+        "variants": {
+          "Type": "Rate",
+          "Size": "M",
+          "Color": "Orange"
+        },
+        "properties": null
+      },
+      {
+        "id": "481:851",
+        "name": "Type=Rate, Size=M, Color=Red",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 37,
+        "height": 24,
+        "variants": {
+          "Type": "Rate",
+          "Size": "M",
+          "Color": "Red"
+        },
+        "properties": null
+      },
+      {
+        "id": "481:855",
+        "name": "Type=Rate, Size=M, Color=Red",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 30,
+        "height": 20,
+        "variants": {
+          "Type": "Rate",
+          "Size": "M",
+          "Color": "Red"
+        },
+        "properties": null
+      },
+      {
+        "id": "481:673",
+        "name": "Type=Rate, Size=S, Color=Green",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 30,
+        "height": 20,
+        "variants": {
+          "Type": "Rate",
+          "Size": "S",
+          "Color": "Green"
+        },
+        "properties": null
+      },
+      {
+        "id": "737:2620",
+        "name": "Type=Booking status, Size=S, Color=Confirmed",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 69,
+        "height": 20,
+        "variants": {
+          "Type": "Booking status",
+          "Size": "S",
+          "Color": "Confirmed"
+        },
+        "properties": null
+      },
+      {
+        "id": "737:2626",
+        "name": "Type=Booking status, Size=S, Color=No-show",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 62,
+        "height": 20,
+        "variants": {
+          "Type": "Booking status",
+          "Size": "S",
+          "Color": "No-show"
+        },
+        "properties": null
+      },
+      {
+        "id": "737:2628",
+        "name": "Type=Booking status, Size=S, Color=Cancelled",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 67,
+        "height": 20,
+        "variants": {
+          "Type": "Booking status",
+          "Size": "S",
+          "Color": "Cancelled"
+        },
+        "properties": null
+      },
+      {
+        "id": "737:2630",
+        "name": "Type=Booking status, Size=S, Color=Completed",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 72,
+        "height": 20,
+        "variants": {
+          "Type": "Booking status",
+          "Size": "S",
+          "Color": "Completed"
+        },
+        "properties": null
+      },
+      {
+        "id": "339:3",
+        "name": "Type=Info, Size=M, Color=Blue",
+        "type": "COMPONENT",
+        "parentId": "339:2",
+        "parentType": "COMPONENT_SET",
+        "width": 37,
+        "height": 24,
+        "variants": {
+          "Type": "Info",
+          "Size": "M",
+          "Color": "Blue"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:13300",
+    "pageName": "✅ Bread crumbs",
+    "children": [
+      {
+        "id": "10:13303",
+        "name": "Bread crumbs",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:13303",
+        "name": "Bread crumbs",
+        "type": "COMPONENT_SET",
+        "parentId": "10:13300",
+        "parentType": "PAGE",
+        "width": 236,
+        "height": 192,
+        "variants": null,
+        "properties": {
+          "Quantity": {
+            "type": "VARIANT",
+            "defaultValue": "1",
+            "variantOptions": [
+              "4",
+              "2",
+              "3",
+              "1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "10:13304",
+        "name": "Quantity=2",
+        "type": "COMPONENT",
+        "parentId": "10:13303",
+        "parentType": "COMPONENT_SET",
+        "width": 86,
+        "height": 24,
+        "variants": {
+          "Quantity": "2"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13308",
+        "name": "Quantity=1",
+        "type": "COMPONENT",
+        "parentId": "10:13303",
+        "parentType": "COMPONENT_SET",
+        "width": 59,
+        "height": 24,
+        "variants": {
+          "Quantity": "1"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13311",
+        "name": "Quantity=3",
+        "type": "COMPONENT",
+        "parentId": "10:13303",
+        "parentType": "COMPONENT_SET",
+        "width": 141,
+        "height": 24,
+        "variants": {
+          "Quantity": "3"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13317",
+        "name": "Quantity=4",
+        "type": "COMPONENT",
+        "parentId": "10:13303",
+        "parentType": "COMPONENT_SET",
+        "width": 196,
+        "height": 24,
+        "variants": {
+          "Quantity": "4"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "0:1",
+    "pageName": "✅ Button",
+    "children": [
+      {
+        "id": "2:90",
+        "name": "Buttons",
+        "type": "FRAME"
+      }
+    ],
+    "components": [
+      {
+        "id": "2:115",
+        "name": "Buttons",
+        "type": "COMPONENT_SET",
+        "parentId": "2:90",
+        "parentType": "FRAME",
+        "width": 926,
+        "height": 1169,
+        "variants": null,
+        "properties": {
+          "Icon left#2175:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Icon right#2175:61": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Hover",
+              "Press/Active",
+              "Disabled",
+              "Icon/Loading"
+            ]
+          },
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "L",
+            "variantOptions": [
+              "S",
+              "L",
+              "M"
+            ]
+          },
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Primary",
+            "variantOptions": [
+              "Primary",
+              "Text",
+              "Line",
+              "Secondary"
+            ]
+          }
+        }
+      },
+      {
+        "id": "2:116",
+        "name": "State=Default, Size=L, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Default",
+          "Size": "L",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:120",
+        "name": "State=Default, Size=M, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Default",
+          "Size": "M",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:124",
+        "name": "State=Default, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Default",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:128",
+        "name": "State=Icon/Loading, Size=L, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "L",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:130",
+        "name": "State=Icon/Loading, Size=M, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "M",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:132",
+        "name": "State=Icon/Loading, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 32,
+        "height": 32,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:134",
+        "name": "State=Icon/Loading, Size=L, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "L",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:136",
+        "name": "State=Icon/Loading, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:138",
+        "name": "State=Icon/Loading, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 32,
+        "height": 32,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:140",
+        "name": "State=Icon/Loading, Size=L, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "L",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:142",
+        "name": "State=Icon/Loading, Size=M, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "M",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:144",
+        "name": "State=Icon/Loading, Size=S, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 32,
+        "height": 32,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "S",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:146",
+        "name": "State=Icon/Loading, Size=L, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "L",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:148",
+        "name": "State=Icon/Loading, Size=M, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "M",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:150",
+        "name": "State=Icon/Loading, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 32,
+        "height": 32,
+        "variants": {
+          "State": "Icon/Loading",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:152",
+        "name": "State=Hover, Size=L, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Hover",
+          "Size": "L",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:156",
+        "name": "State=Hover, Size=M, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Hover",
+          "Size": "M",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:160",
+        "name": "State=Hover, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Hover",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:164",
+        "name": "State=Press/Active, Size=L, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "L",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:168",
+        "name": "State=Press/Active, Size=M, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "M",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:172",
+        "name": "State=Press/Active, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:176",
+        "name": "State=Disabled, Size=L, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Disabled",
+          "Size": "L",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:180",
+        "name": "State=Disabled, Size=M, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Disabled",
+          "Size": "M",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:184",
+        "name": "State=Disabled, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Disabled",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:188",
+        "name": "State=Default, Size=L, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Default",
+          "Size": "L",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:192",
+        "name": "State=Default, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Default",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:196",
+        "name": "State=Default, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Default",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:200",
+        "name": "State=Default, Size=L, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Default",
+          "Size": "L",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:204",
+        "name": "State=Default, Size=M, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Default",
+          "Size": "M",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:208",
+        "name": "State=Default, Size=S, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Default",
+          "Size": "S",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:212",
+        "name": "State=Default, Size=L, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Default",
+          "Size": "L",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:216",
+        "name": "State=Default, Size=M, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Default",
+          "Size": "M",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:220",
+        "name": "State=Default, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Default",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:224",
+        "name": "State=Hover, Size=L, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Hover",
+          "Size": "L",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:228",
+        "name": "State=Hover, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Hover",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:232",
+        "name": "State=Hover, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Hover",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:236",
+        "name": "State=Hover, Size=L, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Hover",
+          "Size": "L",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:240",
+        "name": "State=Hover, Size=M, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Hover",
+          "Size": "M",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:244",
+        "name": "State=Hover, Size=S, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Hover",
+          "Size": "S",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:248",
+        "name": "State=Hover, Size=L, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Hover",
+          "Size": "L",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:252",
+        "name": "State=Hover, Size=M, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Hover",
+          "Size": "M",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:256",
+        "name": "State=Hover, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Hover",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:260",
+        "name": "State=Press/Active, Size=L, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "L",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:264",
+        "name": "State=Press/Active, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:268",
+        "name": "State=Press/Active, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:272",
+        "name": "State=Press/Active, Size=L, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "L",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:276",
+        "name": "State=Press/Active, Size=M, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "M",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:280",
+        "name": "State=Press/Active, Size=S, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "S",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:284",
+        "name": "State=Press/Active, Size=L, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "L",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:288",
+        "name": "State=Press/Active, Size=M, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "M",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:292",
+        "name": "State=Press/Active, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Press/Active",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:296",
+        "name": "State=Disabled, Size=L, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Disabled",
+          "Size": "L",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:300",
+        "name": "State=Disabled, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Disabled",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:304",
+        "name": "State=Disabled, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Disabled",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:308",
+        "name": "State=Disabled, Size=L, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Disabled",
+          "Size": "L",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:312",
+        "name": "State=Disabled, Size=M, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Disabled",
+          "Size": "M",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:316",
+        "name": "State=Disabled, Size=S, Type=Line",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Disabled",
+          "Size": "S",
+          "Type": "Line"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:320",
+        "name": "State=Disabled, Size=L, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 52,
+        "variants": {
+          "State": "Disabled",
+          "Size": "L",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:324",
+        "name": "State=Disabled, Size=M, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 166,
+        "height": 44,
+        "variants": {
+          "State": "Disabled",
+          "Size": "M",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "2:328",
+        "name": "State=Disabled, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "2:115",
+        "parentType": "COMPONENT_SET",
+        "width": 133,
+        "height": 32,
+        "variants": {
+          "State": "Disabled",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "316:3",
+    "pageName": "✅ Card",
+    "children": [
+      {
+        "id": "407:1389",
+        "name": "❖ Rest card",
+        "type": "FRAME"
+      },
+      {
+        "id": "347:1469",
+        "name": "Favourites",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "350:1809",
+        "name": "❖ Set card",
+        "type": "FRAME"
+      },
+      {
+        "id": "353:2574",
+        "name": "Collection list ",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "491:1659",
+        "name": "Card opening hours",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "607:891",
+        "name": "Card menu",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "491:1656",
+        "name": "Card reviews",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "490:1613",
+        "name": "Card reviews",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "491:1660",
+        "name": "Card basic info",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "490:1604",
+        "name": "Card  restaurant features",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "490:1603",
+        "name": "Card description",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "491:1843",
+        "name": "List restaurant description",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "607:885",
+        "name": "Content",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "726:1583",
+        "name": "Content",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "612:1124",
+        "name": "Restaurant map pin",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "640:3530",
+        "name": "Restaurant map pin / Nearby",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "723:1138",
+        "name": "Restaurant reservation card",
+        "type": "COMPONENT"
+      }
+    ],
+    "components": [
+      {
+        "id": "341:129",
+        "name": "Rest card",
+        "type": "COMPONENT_SET",
+        "parentId": "407:1389",
+        "parentType": "FRAME",
+        "width": 707,
+        "height": 784,
+        "variants": null,
+        "properties": {
+          "Platform": {
+            "type": "VARIANT",
+            "defaultValue": "Modile",
+            "variantOptions": [
+              "Desktop",
+              "Modile"
+            ]
+          },
+          "Style": {
+            "type": "VARIANT",
+            "defaultValue": "Outlined",
+            "variantOptions": [
+              "Outlined",
+              "Plain"
+            ]
+          }
+        }
+      },
+      {
+        "id": "341:128",
+        "name": "Platform=Modile, Style=Outlined",
+        "type": "COMPONENT",
+        "parentId": "341:129",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 344,
+        "variants": {
+          "Platform": "Modile",
+          "Style": "Outlined"
+        },
+        "properties": null
+      },
+      {
+        "id": "407:1257",
+        "name": "Platform=Modile, Style=Plain",
+        "type": "COMPONENT",
+        "parentId": "341:129",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 344,
+        "variants": {
+          "Platform": "Modile",
+          "Style": "Plain"
+        },
+        "properties": null
+      },
+      {
+        "id": "341:127",
+        "name": "Platform=Desktop, Style=Plain",
+        "type": "COMPONENT",
+        "parentId": "341:129",
+        "parentType": "COMPONENT_SET",
+        "width": 268,
+        "height": 322,
+        "variants": {
+          "Platform": "Desktop",
+          "Style": "Plain"
+        },
+        "properties": null
+      },
+      {
+        "id": "347:1469",
+        "name": "Favourites",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 141,
+        "height": 84,
+        "variants": null,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Active"
+            ]
+          }
+        }
+      },
+      {
+        "id": "347:1468",
+        "name": "State=Default",
+        "type": "COMPONENT",
+        "parentId": "347:1469",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "347:1467",
+        "name": "State=Active",
+        "type": "COMPONENT",
+        "parentId": "347:1469",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "State": "Active"
+        },
+        "properties": null
+      },
+      {
+        "id": "350:1805",
+        "name": "Set card",
+        "type": "COMPONENT_SET",
+        "parentId": "350:1809",
+        "parentType": "FRAME",
+        "width": 811,
+        "height": 644,
+        "variants": null,
+        "properties": {
+          "Platform": {
+            "type": "VARIANT",
+            "defaultValue": "Mobile",
+            "variantOptions": [
+              "Mobile",
+              "Desktop"
+            ]
+          },
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "M",
+            "variantOptions": [
+              "M",
+              "S"
+            ]
+          }
+        }
+      },
+      {
+        "id": "350:1804",
+        "name": "Platform=Mobile, Size=M",
+        "type": "COMPONENT",
+        "parentId": "350:1805",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 172,
+        "variants": {
+          "Platform": "Mobile",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "350:1803",
+        "name": "Platform=Desktop, Size=M",
+        "type": "COMPONENT",
+        "parentId": "350:1805",
+        "parentType": "COMPONENT_SET",
+        "width": 372,
+        "height": 368,
+        "variants": {
+          "Platform": "Desktop",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "350:1802",
+        "name": "Platform=Desktop, Size=S",
+        "type": "COMPONENT",
+        "parentId": "350:1805",
+        "parentType": "COMPONENT_SET",
+        "width": 184,
+        "height": 180,
+        "variants": {
+          "Platform": "Desktop",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "350:1801",
+        "name": "Platform=Mobile, Size=S",
+        "type": "COMPONENT",
+        "parentId": "350:1805",
+        "parentType": "COMPONENT_SET",
+        "width": 168,
+        "height": 168,
+        "variants": {
+          "Platform": "Mobile",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "353:2574",
+        "name": "Collection list ",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 375,
+        "height": 1560,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "491:1659",
+        "name": "Card opening hours",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 369,
+        "height": 130,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "607:891",
+        "name": "Card menu",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 361,
+        "height": 220,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "491:1656",
+        "name": "Card reviews",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 375,
+        "height": 388,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "490:1613",
+        "name": "Card reviews",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 304,
+        "height": 368,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "491:1660",
+        "name": "Card basic info",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 375,
+        "height": 265,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "490:1604",
+        "name": "Card  restaurant features",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 346,
+        "height": 262,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "490:1603",
+        "name": "Card description",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 810,
+        "height": 328,
+        "variants": null,
+        "properties": {
+          "Button#491:1": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Open": {
+            "type": "VARIANT",
+            "defaultValue": "Off",
+            "variantOptions": [
+              "On",
+              "Off"
+            ]
+          }
+        }
+      },
+      {
+        "id": "490:1602",
+        "name": "Open=Off",
+        "type": "COMPONENT",
+        "parentId": "490:1603",
+        "parentType": "COMPONENT_SET",
+        "width": 375,
+        "height": 168,
+        "variants": {
+          "Open": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "490:1601",
+        "name": "Open=On",
+        "type": "COMPONENT",
+        "parentId": "490:1603",
+        "parentType": "COMPONENT_SET",
+        "width": 375,
+        "height": 288,
+        "variants": {
+          "Open": "On"
+        },
+        "properties": null
+      },
+      {
+        "id": "491:1843",
+        "name": "List restaurant description",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 375,
+        "height": 1473,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "607:885",
+        "name": "Content",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 346,
+        "height": 194,
+        "variants": null,
+        "properties": {
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Photo",
+            "variantOptions": [
+              "Text",
+              "Photo"
+            ]
+          }
+        }
+      },
+      {
+        "id": "607:884",
+        "name": "Type=Text",
+        "type": "COMPONENT",
+        "parentId": "607:885",
+        "parentType": "COMPONENT_SET",
+        "width": 148,
+        "height": 156,
+        "variants": {
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "607:883",
+        "name": "Type=Photo",
+        "type": "COMPONENT",
+        "parentId": "607:885",
+        "parentType": "COMPONENT_SET",
+        "width": 148,
+        "height": 156,
+        "variants": {
+          "Type": "Photo"
+        },
+        "properties": null
+      },
+      {
+        "id": "726:1583",
+        "name": "Content",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 180,
+        "height": 97,
+        "variants": null,
+        "properties": {
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Photo",
+            "variantOptions": [
+              "Text",
+              "Photo"
+            ]
+          }
+        }
+      },
+      {
+        "id": "726:1584",
+        "name": "Type=Text",
+        "type": "COMPONENT",
+        "parentId": "726:1583",
+        "parentType": "COMPONENT_SET",
+        "width": 64,
+        "height": 64,
+        "variants": {
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "726:1586",
+        "name": "Type=Photo",
+        "type": "COMPONENT",
+        "parentId": "726:1583",
+        "parentType": "COMPONENT_SET",
+        "width": 64,
+        "height": 64,
+        "variants": {
+          "Type": "Photo"
+        },
+        "properties": null
+      },
+      {
+        "id": "612:1124",
+        "name": "Restaurant map pin",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 448,
+        "height": 260,
+        "variants": null,
+        "properties": {
+          "Numbers#614:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Name#614:4": {
+            "type": "TEXT",
+            "defaultValue": "Nordic Table Amsterdam"
+          },
+          "Number#614:8": {
+            "type": "TEXT",
+            "defaultValue": "+4"
+          },
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "32",
+            "variantOptions": [
+              "32",
+              "44",
+              "52"
+            ]
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Selected"
+            ]
+          }
+        }
+      },
+      {
+        "id": "612:1125",
+        "name": "Size=32, State=Default",
+        "type": "COMPONENT",
+        "parentId": "612:1124",
+        "parentType": "COMPONENT_SET",
+        "width": 88,
+        "height": 72,
+        "variants": {
+          "Size": "32",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "612:1130",
+        "name": "Size=44, State=Default",
+        "type": "COMPONENT",
+        "parentId": "612:1124",
+        "parentType": "COMPONENT_SET",
+        "width": 88,
+        "height": 84,
+        "variants": {
+          "Size": "44",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "612:1135",
+        "name": "Size=52, State=Default",
+        "type": "COMPONENT",
+        "parentId": "612:1124",
+        "parentType": "COMPONENT_SET",
+        "width": 88,
+        "height": 76,
+        "variants": {
+          "Size": "52",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:619",
+        "name": "Size=32, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "612:1124",
+        "parentType": "COMPONENT_SET",
+        "width": 88,
+        "height": 72,
+        "variants": {
+          "Size": "32",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:628",
+        "name": "Size=44, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "612:1124",
+        "parentType": "COMPONENT_SET",
+        "width": 88,
+        "height": 84,
+        "variants": {
+          "Size": "44",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:637",
+        "name": "Size=52, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "612:1124",
+        "parentType": "COMPONENT_SET",
+        "width": 88,
+        "height": 76,
+        "variants": {
+          "Size": "52",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:3530",
+        "name": "Restaurant map pin / Nearby",
+        "type": "COMPONENT_SET",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 528,
+        "height": 3584,
+        "variants": null,
+        "properties": {
+          "#2#640:10": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "#3#640:11": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "#4#640:12": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "#5#640:13": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "#6#640:14": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "#7#640:15": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "#8#640:16": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "#9#640:17": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "#10#640:18": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Count": {
+            "type": "VARIANT",
+            "defaultValue": "1",
+            "variantOptions": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Selected"
+            ]
+          }
+        }
+      },
+      {
+        "id": "640:2260",
+        "name": "Count=1, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 76,
+        "variants": {
+          "Count": "1",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2321",
+        "name": "Count=1, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 76,
+        "variants": {
+          "Count": "1",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2387",
+        "name": "Count=2, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 76,
+        "variants": {
+          "Count": "2",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2448",
+        "name": "Count=2, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 76,
+        "variants": {
+          "Count": "2",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2514",
+        "name": "Count=3, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 76,
+        "variants": {
+          "Count": "3",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2575",
+        "name": "Count=3, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 76,
+        "variants": {
+          "Count": "3",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2641",
+        "name": "Count=4, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 160,
+        "variants": {
+          "Count": "4",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2702",
+        "name": "Count=4, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 160,
+        "variants": {
+          "Count": "4",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2768",
+        "name": "Count=5, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 160,
+        "variants": {
+          "Count": "5",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2829",
+        "name": "Count=5, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 160,
+        "variants": {
+          "Count": "5",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2895",
+        "name": "Count=6, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 160,
+        "variants": {
+          "Count": "6",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:2956",
+        "name": "Count=6, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 160,
+        "variants": {
+          "Count": "6",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:3022",
+        "name": "Count=7, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 244,
+        "variants": {
+          "Count": "7",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:3083",
+        "name": "Count=7, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 244,
+        "variants": {
+          "Count": "7",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:3149",
+        "name": "Count=8, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 244,
+        "variants": {
+          "Count": "8",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:3210",
+        "name": "Count=8, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 244,
+        "variants": {
+          "Count": "8",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:3276",
+        "name": "Count=9, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 244,
+        "variants": {
+          "Count": "9",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:3337",
+        "name": "Count=9, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 244,
+        "variants": {
+          "Count": "9",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "640:3464",
+        "name": "Count=10, State=Selected",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 328,
+        "variants": {
+          "Count": "10",
+          "State": "Selected"
+        },
+        "properties": null
+      },
+      {
+        "id": "619:736",
+        "name": "Count=10, State=Default",
+        "type": "COMPONENT",
+        "parentId": "640:3530",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 328,
+        "variants": {
+          "Count": "10",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "723:1138",
+        "name": "Restaurant reservation card",
+        "type": "COMPONENT",
+        "parentId": "316:3",
+        "parentType": "PAGE",
+        "width": 374,
+        "height": 108,
+        "variants": null,
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:13351",
+    "pageName": "✅ Chips",
+    "children": [
+      {
+        "id": "10:13352",
+        "name": "Chips",
+        "type": "FRAME"
+      },
+      {
+        "id": "10:13394",
+        "name": ".ds-documentation-label",
+        "type": "INSTANCE"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:13353",
+        "name": "Chips",
+        "type": "COMPONENT_SET",
+        "parentId": "10:13352",
+        "parentType": "FRAME",
+        "width": 672,
+        "height": 383,
+        "variants": null,
+        "properties": {
+          "Text#318:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Icon left#2215:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Icon right#2215:9": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Disable",
+              "Default",
+              "Active",
+              "Hover",
+              "Text"
+            ]
+          },
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "S",
+            "variantOptions": [
+              "M",
+              "S"
+            ]
+          },
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Primary",
+            "variantOptions": [
+              "Primary",
+              "Secondary",
+              "Text"
+            ]
+          }
+        }
+      },
+      {
+        "id": "10:13354",
+        "name": "State=Default, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 158,
+        "height": 44,
+        "variants": {
+          "State": "Default",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13358",
+        "name": "State=Text, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 134,
+        "height": 44,
+        "variants": {
+          "State": "Text",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13362",
+        "name": "State=Disable, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 158,
+        "height": 44,
+        "variants": {
+          "State": "Disable",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13366",
+        "name": "State=Active, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 158,
+        "height": 44,
+        "variants": {
+          "State": "Active",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13370",
+        "name": "State=Hover, Size=M, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 158,
+        "height": 44,
+        "variants": {
+          "State": "Hover",
+          "Size": "M",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13374",
+        "name": "State=Active, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 107,
+        "height": 32,
+        "variants": {
+          "State": "Active",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13378",
+        "name": "State=Hover, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 107,
+        "height": 32,
+        "variants": {
+          "State": "Hover",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13382",
+        "name": "State=Disable, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 107,
+        "height": 32,
+        "variants": {
+          "State": "Disable",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13386",
+        "name": "State=Default, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 107,
+        "height": 32,
+        "variants": {
+          "State": "Default",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      },
+      {
+        "id": "318:604",
+        "name": "State=Default, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 115,
+        "height": 32,
+        "variants": {
+          "State": "Default",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "386:1688",
+        "name": "State=Default, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 68,
+        "height": 32,
+        "variants": {
+          "State": "Default",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "386:1704",
+        "name": "State=Disable, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 68,
+        "height": 32,
+        "variants": {
+          "State": "Disable",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "386:1698",
+        "name": "State=Hover, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 68,
+        "height": 32,
+        "variants": {
+          "State": "Hover",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "386:1702",
+        "name": "State=Active, Size=S, Type=Text",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 68,
+        "height": 32,
+        "variants": {
+          "State": "Active",
+          "Size": "S",
+          "Type": "Text"
+        },
+        "properties": null
+      },
+      {
+        "id": "318:1091",
+        "name": "State=Active, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 115,
+        "height": 32,
+        "variants": {
+          "State": "Active",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "318:1111",
+        "name": "State=Hover, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 115,
+        "height": 32,
+        "variants": {
+          "State": "Hover",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "318:1131",
+        "name": "State=Disable, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 115,
+        "height": 32,
+        "variants": {
+          "State": "Disable",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "318:1151",
+        "name": "State=Text, Size=S, Type=Primary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 115,
+        "height": 32,
+        "variants": {
+          "State": "Text",
+          "Size": "S",
+          "Type": "Primary"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13390",
+        "name": "State=Text, Size=S, Type=Secondary",
+        "type": "COMPONENT",
+        "parentId": "10:13353",
+        "parentType": "COMPONENT_SET",
+        "width": 128,
+        "height": 32,
+        "variants": {
+          "State": "Text",
+          "Size": "S",
+          "Type": "Secondary"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "94:47",
+    "pageName": "✅ Checkbox",
+    "children": [
+      {
+        "id": "94:53",
+        "name": "Checkbox_item",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "94:53",
+        "name": "Checkbox_item",
+        "type": "COMPONENT_SET",
+        "parentId": "94:47",
+        "parentType": "PAGE",
+        "width": 60,
+        "height": 206,
+        "variants": null,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "off",
+            "variantOptions": [
+              "off",
+              "on",
+              "disabled on",
+              "disabled",
+              "Only check"
+            ]
+          }
+        }
+      },
+      {
+        "id": "94:54",
+        "name": "State=on",
+        "type": "COMPONENT",
+        "parentId": "94:53",
+        "parentType": "COMPONENT_SET",
+        "width": 20,
+        "height": 20,
+        "variants": {
+          "State": "on"
+        },
+        "properties": null
+      },
+      {
+        "id": "94:56",
+        "name": "State=Only check",
+        "type": "COMPONENT",
+        "parentId": "94:53",
+        "parentType": "COMPONENT_SET",
+        "width": 20,
+        "height": 20,
+        "variants": {
+          "State": "Only check"
+        },
+        "properties": null
+      },
+      {
+        "id": "94:58",
+        "name": "State=off",
+        "type": "COMPONENT",
+        "parentId": "94:53",
+        "parentType": "COMPONENT_SET",
+        "width": 20,
+        "height": 20,
+        "variants": {
+          "State": "off"
+        },
+        "properties": null
+      },
+      {
+        "id": "94:59",
+        "name": "State=disabled on",
+        "type": "COMPONENT",
+        "parentId": "94:53",
+        "parentType": "COMPONENT_SET",
+        "width": 20,
+        "height": 20,
+        "variants": {
+          "State": "disabled on"
+        },
+        "properties": null
+      },
+      {
+        "id": "94:61",
+        "name": "State=disabled",
+        "type": "COMPONENT",
+        "parentId": "94:53",
+        "parentType": "COMPONENT_SET",
+        "width": 20,
+        "height": 20,
+        "variants": {
+          "State": "disabled"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "365:563",
+    "pageName": "✅ Date&Time picker",
+    "children": [
+      {
+        "id": "366:763",
+        "name": "Day Cells",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "381:215",
+        "name": "Date picker",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "402:1115",
+        "name": "Row",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "450:1489",
+        "name": "Time slot picker",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "451:1683",
+        "name": "Time picker",
+        "type": "COMPONENT"
+      }
+    ],
+    "components": [
+      {
+        "id": "366:763",
+        "name": "Day Cells",
+        "type": "COMPONENT_SET",
+        "parentId": "365:563",
+        "parentType": "PAGE",
+        "width": 447,
+        "height": 154,
+        "variants": null,
+        "properties": {
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Today",
+            "variantOptions": [
+              "Past",
+              "Today",
+              "Empty",
+              "Weekday",
+              "Basic"
+            ]
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Hover",
+              "Focused",
+              "Active",
+              "Disabled"
+            ]
+          }
+        }
+      },
+      {
+        "id": "366:762",
+        "name": "Type=Basic, State=Default",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Basic",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "366:759",
+        "name": "Type=Weekday, State=Default",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Weekday",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "366:761",
+        "name": "Type=Today, State=Default",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Today",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "366:760",
+        "name": "Type=Past, State=Default",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Past",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "366:758",
+        "name": "Type=Basic, State=Hover",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Basic",
+          "State": "Hover"
+        },
+        "properties": null
+      },
+      {
+        "id": "366:757",
+        "name": "Type=Basic, State=Focused",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Basic",
+          "State": "Focused"
+        },
+        "properties": null
+      },
+      {
+        "id": "366:756",
+        "name": "Type=Basic, State=Disabled",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Basic",
+          "State": "Disabled"
+        },
+        "properties": null
+      },
+      {
+        "id": "366:764",
+        "name": "Type=Empty, State=Default",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Empty",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "366:754",
+        "name": "Type=Basic, State=Active",
+        "type": "COMPONENT",
+        "parentId": "366:763",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Basic",
+          "State": "Active"
+        },
+        "properties": null
+      },
+      {
+        "id": "381:215",
+        "name": "Date picker",
+        "type": "COMPONENT",
+        "parentId": "365:563",
+        "parentType": "PAGE",
+        "width": 291,
+        "height": 316,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "402:1115",
+        "name": "Row",
+        "type": "COMPONENT_SET",
+        "parentId": "365:563",
+        "parentType": "PAGE",
+        "width": 349,
+        "height": 161,
+        "variants": null,
+        "properties": {
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Month",
+            "variantOptions": [
+              "Week",
+              "Month"
+            ]
+          }
+        }
+      },
+      {
+        "id": "379:46",
+        "name": "Type=Week",
+        "type": "COMPONENT",
+        "parentId": "402:1115",
+        "parentType": "COMPONENT_SET",
+        "width": 308,
+        "height": 44,
+        "variants": {
+          "Type": "Week"
+        },
+        "properties": null
+      },
+      {
+        "id": "379:145",
+        "name": "Type=Month",
+        "type": "COMPONENT",
+        "parentId": "402:1115",
+        "parentType": "COMPONENT_SET",
+        "width": 296,
+        "height": 44,
+        "variants": {
+          "Type": "Month"
+        },
+        "properties": null
+      },
+      {
+        "id": "450:1489",
+        "name": "Time slot picker",
+        "type": "COMPONENT",
+        "parentId": "365:563",
+        "parentType": "PAGE",
+        "width": 308,
+        "height": 156,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "451:1683",
+        "name": "Time picker",
+        "type": "COMPONENT",
+        "parentId": "365:563",
+        "parentType": "PAGE",
+        "width": 179,
+        "height": 188,
+        "variants": null,
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:13296",
+    "pageName": "✅ Divider",
+    "children": [
+      {
+        "id": "10:13297",
+        "name": "Divider",
+        "type": "COMPONENT"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:13297",
+        "name": "Divider",
+        "type": "COMPONENT",
+        "parentId": "10:13296",
+        "parentType": "PAGE",
+        "width": 1400,
+        "height": 0,
+        "variants": null,
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "13:955",
+    "pageName": "Footer",
+    "children": [
+      {
+        "id": "13:1001",
+        "name": "Footer",
+        "type": "COMPONENT"
+      }
+    ],
+    "components": [
+      {
+        "id": "13:1001",
+        "name": "Footer",
+        "type": "COMPONENT",
+        "parentId": "13:955",
+        "parentType": "PAGE",
+        "width": 1440,
+        "height": 444,
+        "variants": null,
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:12690",
+    "pageName": "Header",
+    "children": [
+      {
+        "id": "10:13168",
+        "name": "Headers",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:13168",
+        "name": "Headers",
+        "type": "COMPONENT_SET",
+        "parentId": "10:12690",
+        "parentType": "PAGE",
+        "width": 1480,
+        "height": 336,
+        "variants": null,
+        "properties": {
+          "Property 1": {
+            "type": "VARIANT",
+            "defaultValue": "Rest Manager Header",
+            "variantOptions": [
+              "Headers",
+              "Rest Manager Header"
+            ]
+          }
+        }
+      },
+      {
+        "id": "10:13167",
+        "name": "Property 1=Headers",
+        "type": "COMPONENT",
+        "parentId": "10:13168",
+        "parentType": "COMPONENT_SET",
+        "width": 1440,
+        "height": 84,
+        "variants": {
+          "Property 1": "Headers"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13166",
+        "name": "Property 1=Headers",
+        "type": "COMPONENT",
+        "parentId": "10:13168",
+        "parentType": "COMPONENT_SET",
+        "width": 375,
+        "height": 48,
+        "variants": {
+          "Property 1": "Headers"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13165",
+        "name": "Property 1=Rest Manager Header",
+        "type": "COMPONENT",
+        "parentId": "10:13168",
+        "parentType": "COMPONENT_SET",
+        "width": 1440,
+        "height": 84,
+        "variants": {
+          "Property 1": "Rest Manager Header"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "4:554",
+    "pageName": "✅ Input",
+    "children": [
+      {
+        "id": "4:608",
+        "name": "Input",
+        "type": "FRAME"
+      }
+    ],
+    "components": [
+      {
+        "id": "4:609",
+        "name": "Input",
+        "type": "COMPONENT_SET",
+        "parentId": "4:608",
+        "parentType": "FRAME",
+        "width": 400,
+        "height": 992,
+        "variants": null,
+        "properties": {
+          "Icon left#2149:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Icon right#2493:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Hover",
+              "Focused Empty",
+              "Focused Filled",
+              "Filled",
+              "Error Empty",
+              "Disabled Empty",
+              "Disabled Filled",
+              "Skeleton",
+              "Error Filled"
+            ]
+          }
+        }
+      },
+      {
+        "id": "4:610",
+        "name": "State=Default",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:614",
+        "name": "State=Hover",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Hover"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:618",
+        "name": "State=Focused Empty",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Focused Empty"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:625",
+        "name": "State=Focused Filled",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Focused Filled"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:635",
+        "name": "State=Filled",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Filled"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:642",
+        "name": "State=Error Empty",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 72,
+        "variants": {
+          "State": "Error Empty"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:648",
+        "name": "State=Error Filled",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 72,
+        "variants": {
+          "State": "Error Filled"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:657",
+        "name": "State=Disabled Empty",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Disabled Empty"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:662",
+        "name": "State=Disabled Filled",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Disabled Filled"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:670",
+        "name": "State=Skeleton",
+        "type": "COMPONENT",
+        "parentId": "4:609",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Skeleton"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "76:794",
+    "pageName": "✅ Input number",
+    "children": [
+      {
+        "id": "76:828",
+        "name": "Input number",
+        "type": "FRAME"
+      }
+    ],
+    "components": [
+      {
+        "id": "76:813",
+        "name": "Input number",
+        "type": "COMPONENT_SET",
+        "parentId": "137:990",
+        "parentType": "FRAME",
+        "width": 700,
+        "height": 100,
+        "variants": null,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Hover",
+              "Focus",
+              "Filled",
+              "Error",
+              "Disabled",
+              "Skeleton"
+            ]
+          }
+        }
+      },
+      {
+        "id": "76:814",
+        "name": "State=Default",
+        "type": "COMPONENT",
+        "parentId": "76:813",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "76:816",
+        "name": "State=Hover",
+        "type": "COMPONENT",
+        "parentId": "76:813",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Hover"
+        },
+        "properties": null
+      },
+      {
+        "id": "76:818",
+        "name": "State=Focus",
+        "type": "COMPONENT",
+        "parentId": "76:813",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Focus"
+        },
+        "properties": null
+      },
+      {
+        "id": "76:820",
+        "name": "State=Filled",
+        "type": "COMPONENT",
+        "parentId": "76:813",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Filled"
+        },
+        "properties": null
+      },
+      {
+        "id": "76:822",
+        "name": "State=Error",
+        "type": "COMPONENT",
+        "parentId": "76:813",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Error"
+        },
+        "properties": null
+      },
+      {
+        "id": "76:824",
+        "name": "State=Disabled",
+        "type": "COMPONENT",
+        "parentId": "76:813",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Disabled"
+        },
+        "properties": null
+      },
+      {
+        "id": "137:986",
+        "name": "State=Skeleton",
+        "type": "COMPONENT",
+        "parentId": "76:813",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 52,
+        "variants": {
+          "State": "Skeleton"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "365:488",
+    "pageName": "✅ Input search",
+    "children": [
+      {
+        "id": "365:557",
+        "name": "Input search",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "365:557",
+        "name": "Input search",
+        "type": "COMPONENT_SET",
+        "parentId": "365:488",
+        "parentType": "PAGE",
+        "width": 1478,
+        "height": 806,
+        "variants": null,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Focused",
+              "Active",
+              "Filled",
+              "Disabled",
+              "Skeleton"
+            ]
+          },
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Search",
+            "variantOptions": [
+              "Search",
+              "Time",
+              "Date",
+              "Stepper"
+            ]
+          }
+        }
+      },
+      {
+        "id": "365:552",
+        "name": "State=Active, Type=Search",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 332,
+        "height": 132,
+        "variants": {
+          "State": "Active",
+          "Type": "Search"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:262",
+        "name": "State=Active, Type=Time",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 334,
+        "height": 236,
+        "variants": {
+          "State": "Active",
+          "Type": "Time"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:346",
+        "name": "State=Active, Type=Stepper",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 136,
+        "variants": {
+          "State": "Active",
+          "Type": "Stepper"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:376",
+        "name": "State=Active, Type=Date",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 335,
+        "height": 380,
+        "variants": {
+          "State": "Active",
+          "Type": "Date"
+        },
+        "properties": null
+      },
+      {
+        "id": "365:556",
+        "name": "State=Filled, Type=Search",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Filled",
+          "Type": "Search"
+        },
+        "properties": null
+      },
+      {
+        "id": "365:555",
+        "name": "State=Default, Type=Search",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Default",
+          "Type": "Search"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:388",
+        "name": "State=Default, Type=Time",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Default",
+          "Type": "Time"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:408",
+        "name": "State=Default, Type=Date",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Default",
+          "Type": "Date"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:427",
+        "name": "State=Default, Type=Stepper",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Default",
+          "Type": "Stepper"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:431",
+        "name": "State=Focused, Type=Stepper",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Focused",
+          "Type": "Stepper"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:435",
+        "name": "State=Filled, Type=Stepper",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Filled",
+          "Type": "Stepper"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:439",
+        "name": "State=Disabled, Type=Stepper",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Disabled",
+          "Type": "Stepper"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:412",
+        "name": "State=Focused, Type=Date",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Focused",
+          "Type": "Date"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:416",
+        "name": "State=Filled, Type=Date",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Filled",
+          "Type": "Date"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:420",
+        "name": "State=Disabled, Type=Date",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Disabled",
+          "Type": "Date"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:393",
+        "name": "State=Focused, Type=Time",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Focused",
+          "Type": "Time"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:397",
+        "name": "State=Filled, Type=Time",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Filled",
+          "Type": "Time"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:401",
+        "name": "State=Disabled, Type=Time",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Disabled",
+          "Type": "Time"
+        },
+        "properties": null
+      },
+      {
+        "id": "365:554",
+        "name": "State=Disabled, Type=Search",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Disabled",
+          "Type": "Search"
+        },
+        "properties": null
+      },
+      {
+        "id": "365:553",
+        "name": "State=Skeleton, Type=Search",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Skeleton",
+          "Type": "Search"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:405",
+        "name": "State=Skeleton, Type=Time",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Skeleton",
+          "Type": "Time"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:424",
+        "name": "State=Skeleton, Type=Date",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Skeleton",
+          "Type": "Date"
+        },
+        "properties": null
+      },
+      {
+        "id": "399:446",
+        "name": "State=Skeleton, Type=Stepper",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Skeleton",
+          "Type": "Stepper"
+        },
+        "properties": null
+      },
+      {
+        "id": "365:551",
+        "name": "State=Focused, Type=Search",
+        "type": "COMPONENT",
+        "parentId": "365:557",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "State": "Focused",
+          "Type": "Search"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "354:2575",
+    "pageName": "✅ List",
+    "children": [
+      {
+        "id": "402:1209",
+        "name": "Content",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "475:2235",
+        "name": "List item",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "475:2235",
+        "name": "List item",
+        "type": "COMPONENT_SET",
+        "parentId": "354:2575",
+        "parentType": "PAGE",
+        "width": 828,
+        "height": 365,
+        "variants": null,
+        "properties": {
+          "Caption#475:6": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Icon#705:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Disabled",
+              "Active",
+              "Hover",
+              "Default",
+              "Skeleton",
+              "Notification read",
+              "Notification unread"
+            ]
+          },
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "M",
+            "variantOptions": [
+              "S",
+              "M"
+            ]
+          },
+          "Notification title#803:26": {
+            "type": "TEXT",
+            "defaultValue": "Your table is ready in 30 min"
+          },
+          "Notification caption#803:39": {
+            "type": "TEXT",
+            "defaultValue": "Maison Amber · 16:58"
+          }
+        }
+      },
+      {
+        "id": "475:2234",
+        "name": "State=Skeleton, Size=S",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 26,
+        "variants": {
+          "State": "Skeleton",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2232",
+        "name": "State=Disabled, Size=S",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 26,
+        "variants": {
+          "State": "Disabled",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2233",
+        "name": "State=Active, Size=S",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 26,
+        "variants": {
+          "State": "Active",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2229",
+        "name": "State=Hover, Size=S",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 26,
+        "variants": {
+          "State": "Hover",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2231",
+        "name": "State=Default, Size=S",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 26,
+        "variants": {
+          "State": "Default",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2227",
+        "name": "State=Skeleton, Size=M",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 44,
+        "variants": {
+          "State": "Skeleton",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2226",
+        "name": "State=Disabled, Size=M",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 44,
+        "variants": {
+          "State": "Disabled",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2230",
+        "name": "State=Active, Size=M",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 44,
+        "variants": {
+          "State": "Active",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2225",
+        "name": "State=Hover, Size=M",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 44,
+        "variants": {
+          "State": "Hover",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:2228",
+        "name": "State=Default, Size=M",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 345,
+        "height": 44,
+        "variants": {
+          "State": "Default",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "402:1209",
+        "name": "Content",
+        "type": "COMPONENT_SET",
+        "parentId": "354:2575",
+        "parentType": "PAGE",
+        "width": 280,
+        "height": 160,
+        "variants": null,
+        "properties": {
+          "Icon#652:0": {
+            "type": "INSTANCE_SWAP",
+            "defaultValue": "128:835",
+            "preferredValues": []
+          },
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Icon",
+            "variantOptions": [
+              "Image",
+              "Icon"
+            ]
+          },
+          "Background": {
+            "type": "VARIANT",
+            "defaultValue": "On",
+            "variantOptions": [
+              "On",
+              "Off",
+              "None"
+            ]
+          },
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "44",
+            "variantOptions": [
+              "44",
+              "16",
+              "32"
+            ]
+          }
+        }
+      },
+      {
+        "id": "402:1208",
+        "name": "Type=Icon, Background=On, Size=44",
+        "type": "COMPONENT",
+        "parentId": "402:1209",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Icon",
+          "Background": "On",
+          "Size": "44"
+        },
+        "properties": null
+      },
+      {
+        "id": "625:1013",
+        "name": "Type=Icon, Background=On, Size=32",
+        "type": "COMPONENT",
+        "parentId": "402:1209",
+        "parentType": "COMPONENT_SET",
+        "width": 32,
+        "height": 32,
+        "variants": {
+          "Type": "Icon",
+          "Background": "On",
+          "Size": "32"
+        },
+        "properties": null
+      },
+      {
+        "id": "475:1398",
+        "name": "Type=Icon, Background=Off, Size=16",
+        "type": "COMPONENT",
+        "parentId": "402:1209",
+        "parentType": "COMPONENT_SET",
+        "width": 16,
+        "height": 16,
+        "variants": {
+          "Type": "Icon",
+          "Background": "Off",
+          "Size": "16"
+        },
+        "properties": null
+      },
+      {
+        "id": "402:1207",
+        "name": "Type=Image, Background=None, Size=44",
+        "type": "COMPONENT",
+        "parentId": "402:1209",
+        "parentType": "COMPONENT_SET",
+        "width": 44,
+        "height": 44,
+        "variants": {
+          "Type": "Image",
+          "Background": "None",
+          "Size": "44"
+        },
+        "properties": null
+      },
+      {
+        "id": "802:98",
+        "name": "State=Notification unread, Size=M",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 80,
+        "variants": {
+          "State": "Notification unread",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "802:107",
+        "name": "State=Notification read, Size=M",
+        "type": "COMPONENT",
+        "parentId": "475:2235",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 80,
+        "variants": {
+          "State": "Notification read",
+          "Size": "M"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "582:84",
+    "pageName": "Placeholder",
+    "children": [
+      {
+        "id": "582:161",
+        "name": "Placeholder",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "586:183",
+        "name": "Icon ",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "582:161",
+        "name": "Placeholder",
+        "type": "COMPONENT",
+        "parentId": "582:84",
+        "parentType": "PAGE",
+        "width": 375,
+        "height": 384,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "586:183",
+        "name": "Icon ",
+        "type": "COMPONENT_SET",
+        "parentId": "582:84",
+        "parentType": "PAGE",
+        "width": 825,
+        "height": 184,
+        "variants": null,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "No results found",
+            "variantOptions": [
+              "Something went wrong",
+              "Sign in required",
+              "Empty",
+              "No internet connection",
+              "No results found"
+            ]
+          }
+        }
+      },
+      {
+        "id": "586:182",
+        "name": "State=Something went wrong",
+        "type": "COMPONENT",
+        "parentId": "586:183",
+        "parentType": "COMPONENT_SET",
+        "width": 144,
+        "height": 144,
+        "variants": {
+          "State": "Something went wrong"
+        },
+        "properties": null
+      },
+      {
+        "id": "586:181",
+        "name": "State=Sign in required",
+        "type": "COMPONENT",
+        "parentId": "586:183",
+        "parentType": "COMPONENT_SET",
+        "width": 144,
+        "height": 144,
+        "variants": {
+          "State": "Sign in required"
+        },
+        "properties": null
+      },
+      {
+        "id": "586:180",
+        "name": "State=Empty",
+        "type": "COMPONENT",
+        "parentId": "586:183",
+        "parentType": "COMPONENT_SET",
+        "width": 144,
+        "height": 144,
+        "variants": {
+          "State": "Empty"
+        },
+        "properties": null
+      },
+      {
+        "id": "586:179",
+        "name": "State=No internet connection",
+        "type": "COMPONENT",
+        "parentId": "586:183",
+        "parentType": "COMPONENT_SET",
+        "width": 144,
+        "height": 144,
+        "variants": {
+          "State": "No internet connection"
+        },
+        "properties": null
+      },
+      {
+        "id": "586:178",
+        "name": "State=No results found",
+        "type": "COMPONENT",
+        "parentId": "586:183",
+        "parentType": "COMPONENT_SET",
+        "width": 144,
+        "height": 144,
+        "variants": {
+          "State": "No results found"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:13505",
+    "pageName": "✅ Radio buttons ",
+    "children": [
+      {
+        "id": "10:13545",
+        "name": "Component",
+        "type": "FRAME"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:13558",
+        "name": "Radio Buttons ",
+        "type": "COMPONENT_SET",
+        "parentId": "10:13553",
+        "parentType": "FRAME",
+        "width": 240,
+        "height": 416,
+        "variants": null,
+        "properties": {
+          "Status": {
+            "type": "VARIANT",
+            "defaultValue": "False",
+            "variantOptions": [
+              "False",
+              "True"
+            ]
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Hovered",
+              "Pressed",
+              "Disabled"
+            ]
+          }
+        }
+      },
+      {
+        "id": "10:13559",
+        "name": "Status=False, State=Default",
+        "type": "COMPONENT",
+        "parentId": "10:13558",
+        "parentType": "COMPONENT_SET",
+        "width": 24,
+        "height": 24,
+        "variants": {
+          "Status": "False",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13561",
+        "name": "Status=True, State=Default",
+        "type": "COMPONENT",
+        "parentId": "10:13558",
+        "parentType": "COMPONENT_SET",
+        "width": 24,
+        "height": 24,
+        "variants": {
+          "Status": "True",
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13564",
+        "name": "Status=False, State=Hovered",
+        "type": "COMPONENT",
+        "parentId": "10:13558",
+        "parentType": "COMPONENT_SET",
+        "width": 24,
+        "height": 24,
+        "variants": {
+          "Status": "False",
+          "State": "Hovered"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13567",
+        "name": "Status=True, State=Hovered",
+        "type": "COMPONENT",
+        "parentId": "10:13558",
+        "parentType": "COMPONENT_SET",
+        "width": 24,
+        "height": 24,
+        "variants": {
+          "Status": "True",
+          "State": "Hovered"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13571",
+        "name": "Status=False, State=Pressed",
+        "type": "COMPONENT",
+        "parentId": "10:13558",
+        "parentType": "COMPONENT_SET",
+        "width": 24,
+        "height": 24,
+        "variants": {
+          "Status": "False",
+          "State": "Pressed"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13574",
+        "name": "Status=True, State=Pressed",
+        "type": "COMPONENT",
+        "parentId": "10:13558",
+        "parentType": "COMPONENT_SET",
+        "width": 24,
+        "height": 24,
+        "variants": {
+          "Status": "True",
+          "State": "Pressed"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13578",
+        "name": "Status=False, State=Disabled",
+        "type": "COMPONENT",
+        "parentId": "10:13558",
+        "parentType": "COMPONENT_SET",
+        "width": 24,
+        "height": 24,
+        "variants": {
+          "Status": "False",
+          "State": "Disabled"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13580",
+        "name": "Status=True, State=Disabled",
+        "type": "COMPONENT",
+        "parentId": "10:13558",
+        "parentType": "COMPONENT_SET",
+        "width": 24,
+        "height": 24,
+        "variants": {
+          "Status": "True",
+          "State": "Disabled"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:13225",
+    "pageName": "✅ Segment control",
+    "children": [
+      {
+        "id": "10:13244",
+        "name": "Segment control",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:13244",
+        "name": "Segment control",
+        "type": "COMPONENT_SET",
+        "parentId": "10:13225",
+        "parentType": "PAGE",
+        "width": 805,
+        "height": 180,
+        "variants": null,
+        "properties": {
+          "Badge#339:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Platform": {
+            "type": "VARIANT",
+            "defaultValue": "Desktop",
+            "variantOptions": [
+              "Desktop",
+              "Mobile"
+            ]
+          },
+          "Number": {
+            "type": "VARIANT",
+            "defaultValue": "2",
+            "variantOptions": [
+              "2",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "id": "10:13245",
+        "name": "Platform=Mobile, Number=2",
+        "type": "COMPONENT",
+        "parentId": "10:13244",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 44,
+        "variants": {
+          "Platform": "Mobile",
+          "Number": "2"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13248",
+        "name": "Platform=Mobile, Number=3",
+        "type": "COMPONENT",
+        "parentId": "10:13244",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 44,
+        "variants": {
+          "Platform": "Mobile",
+          "Number": "3"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13252",
+        "name": "Platform=Desktop, Number=2",
+        "type": "COMPONENT",
+        "parentId": "10:13244",
+        "parentType": "COMPONENT_SET",
+        "width": 216,
+        "height": 52,
+        "variants": {
+          "Platform": "Desktop",
+          "Number": "2"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13255",
+        "name": "Platform=Desktop, Number=3",
+        "type": "COMPONENT",
+        "parentId": "10:13244",
+        "parentType": "COMPONENT_SET",
+        "width": 320,
+        "height": 52,
+        "variants": {
+          "Platform": "Desktop",
+          "Number": "3"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:13270",
+    "pageName": "✅ Segment text",
+    "children": [
+      {
+        "id": "10:13271",
+        "name": "Segment text",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:13271",
+        "name": "Segment text",
+        "type": "COMPONENT_SET",
+        "parentId": "10:13270",
+        "parentType": "PAGE",
+        "width": 274,
+        "height": 298,
+        "variants": null,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Disable",
+              "Active",
+              "Hover"
+            ]
+          },
+          "Platform": {
+            "type": "VARIANT",
+            "defaultValue": "Desktop",
+            "variantOptions": [
+              "Desktop",
+              "Mobile"
+            ]
+          }
+        }
+      },
+      {
+        "id": "10:13272",
+        "name": "State=Default, Platform=Mobile",
+        "type": "COMPONENT",
+        "parentId": "10:13271",
+        "parentType": "COMPONENT_SET",
+        "width": 64,
+        "height": 36,
+        "variants": {
+          "State": "Default",
+          "Platform": "Mobile"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13274",
+        "name": "State=Active, Platform=Mobile",
+        "type": "COMPONENT",
+        "parentId": "10:13271",
+        "parentType": "COMPONENT_SET",
+        "width": 64,
+        "height": 36,
+        "variants": {
+          "State": "Active",
+          "Platform": "Mobile"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13276",
+        "name": "State=Hover, Platform=Mobile",
+        "type": "COMPONENT",
+        "parentId": "10:13271",
+        "parentType": "COMPONENT_SET",
+        "width": 64,
+        "height": 36,
+        "variants": {
+          "State": "Hover",
+          "Platform": "Mobile"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13278",
+        "name": "State=Disable, Platform=Mobile",
+        "type": "COMPONENT",
+        "parentId": "10:13271",
+        "parentType": "COMPONENT_SET",
+        "width": 64,
+        "height": 36,
+        "variants": {
+          "State": "Disable",
+          "Platform": "Mobile"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13280",
+        "name": "State=Active, Platform=Desktop",
+        "type": "COMPONENT",
+        "parentId": "10:13271",
+        "parentType": "COMPONENT_SET",
+        "width": 104,
+        "height": 52,
+        "variants": {
+          "State": "Active",
+          "Platform": "Desktop"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13282",
+        "name": "State=Hover, Platform=Desktop",
+        "type": "COMPONENT",
+        "parentId": "10:13271",
+        "parentType": "COMPONENT_SET",
+        "width": 104,
+        "height": 52,
+        "variants": {
+          "State": "Hover",
+          "Platform": "Desktop"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13284",
+        "name": "State=Disable, Platform=Desktop",
+        "type": "COMPONENT",
+        "parentId": "10:13271",
+        "parentType": "COMPONENT_SET",
+        "width": 104,
+        "height": 52,
+        "variants": {
+          "State": "Disable",
+          "Platform": "Desktop"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13286",
+        "name": "State=Default, Platform=Desktop",
+        "type": "COMPONENT",
+        "parentId": "10:13271",
+        "parentType": "COMPONENT_SET",
+        "width": 104,
+        "height": 52,
+        "variants": {
+          "State": "Default",
+          "Platform": "Desktop"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "459:406",
+    "pageName": "✅ Select",
+    "children": [
+      {
+        "id": "464:1333",
+        "name": "Select",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "464:1333",
+        "name": "Select",
+        "type": "COMPONENT_SET",
+        "parentId": "459:406",
+        "parentType": "PAGE",
+        "width": 1511,
+        "height": 1651,
+        "variants": null,
+        "properties": {
+          "Helper text#464:0": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Data",
+            "variantOptions": [
+              "Data",
+              "Time",
+              "Number",
+              "List"
+            ]
+          },
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Default",
+              "Filled",
+              "Error"
+            ]
+          },
+          "Hover": {
+            "type": "VARIANT",
+            "defaultValue": "Off",
+            "variantOptions": [
+              "Off",
+              "On"
+            ]
+          },
+          "Disabled": {
+            "type": "VARIANT",
+            "defaultValue": "Off",
+            "variantOptions": [
+              "Off",
+              "On"
+            ]
+          },
+          "Open": {
+            "type": "VARIANT",
+            "defaultValue": "Off",
+            "variantOptions": [
+              "Off",
+              "On"
+            ]
+          },
+          "Scroll": {
+            "type": "VARIANT",
+            "defaultValue": "Off",
+            "variantOptions": [
+              "Off"
+            ]
+          }
+        }
+      },
+      {
+        "id": "464:1332",
+        "name": "Type=Data, State=Default, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Data",
+          "State": "Default",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1340",
+        "name": "Type=Time, State=Default, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Time",
+          "State": "Default",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1633",
+        "name": "Type=Number, State=Default, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Number",
+          "State": "Default",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1173",
+        "name": "Type=List, State=Default, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "List",
+          "State": "Default",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1331",
+        "name": "Type=Data, State=Error, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 76,
+        "variants": {
+          "Type": "Data",
+          "State": "Error",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1623",
+        "name": "Type=Time, State=Error, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 76,
+        "variants": {
+          "Type": "Time",
+          "State": "Error",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1783",
+        "name": "Type=Number, State=Error, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 76,
+        "variants": {
+          "Type": "Number",
+          "State": "Error",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1311",
+        "name": "Type=List, State=Error, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 76,
+        "variants": {
+          "Type": "List",
+          "State": "Error",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1330",
+        "name": "Type=Data, State=Filled, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Data",
+          "State": "Filled",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1346",
+        "name": "Type=Time, State=Filled, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Time",
+          "State": "Filled",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1639",
+        "name": "Type=Number, State=Filled, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Number",
+          "State": "Filled",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1179",
+        "name": "Type=List, State=Filled, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "List",
+          "State": "Filled",
+          "Hover": "Off",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1328",
+        "name": "Type=Data, State=Default, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Data",
+          "State": "Default",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1352",
+        "name": "Type=Time, State=Default, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Time",
+          "State": "Default",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1645",
+        "name": "Type=Number, State=Default, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Number",
+          "State": "Default",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1191",
+        "name": "Type=List, State=Default, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "List",
+          "State": "Default",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1326",
+        "name": "Type=Data, State=Filled, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Data",
+          "State": "Filled",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1358",
+        "name": "Type=Time, State=Filled, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Time",
+          "State": "Filled",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1651",
+        "name": "Type=Number, State=Filled, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Number",
+          "State": "Filled",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1197",
+        "name": "Type=List, State=Filled, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "List",
+          "State": "Filled",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1325",
+        "name": "Type=Data, State=Default, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Data",
+          "State": "Default",
+          "Hover": "Off",
+          "Disabled": "On",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1611",
+        "name": "Type=Time, State=Default, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Time",
+          "State": "Default",
+          "Hover": "Off",
+          "Disabled": "On",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1771",
+        "name": "Type=Number, State=Default, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Number",
+          "State": "Default",
+          "Hover": "Off",
+          "Disabled": "On",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1299",
+        "name": "Type=List, State=Default, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "List",
+          "State": "Default",
+          "Hover": "Off",
+          "Disabled": "On",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1334",
+        "name": "Type=Data, State=Filled, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Data",
+          "State": "Filled",
+          "Hover": "Off",
+          "Disabled": "On",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1617",
+        "name": "Type=Time, State=Filled, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Time",
+          "State": "Filled",
+          "Hover": "Off",
+          "Disabled": "On",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1777",
+        "name": "Type=Number, State=Filled, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "Number",
+          "State": "Filled",
+          "Hover": "Off",
+          "Disabled": "On",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1305",
+        "name": "Type=List, State=Filled, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 56,
+        "variants": {
+          "Type": "List",
+          "State": "Filled",
+          "Hover": "Off",
+          "Disabled": "On",
+          "Open": "Off",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1329",
+        "name": "Type=Data, State=Default, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 376,
+        "variants": {
+          "Type": "Data",
+          "State": "Default",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "On",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1364",
+        "name": "Type=Time, State=Default, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 232,
+        "variants": {
+          "Type": "Time",
+          "State": "Default",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "On",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1657",
+        "name": "Type=Number, State=Default, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 132,
+        "variants": {
+          "Type": "Number",
+          "State": "Default",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "On",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1221",
+        "name": "Type=List, State=Default, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 246,
+        "variants": {
+          "Type": "List",
+          "State": "Default",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "On",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1554",
+        "name": "Type=Time, State=Filled, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 232,
+        "variants": {
+          "Type": "Time",
+          "State": "Filled",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "On",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1714",
+        "name": "Type=Number, State=Filled, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 132,
+        "variants": {
+          "Type": "Number",
+          "State": "Filled",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "On",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "639:1281",
+        "name": "Type=List, State=Filled, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 246,
+        "variants": {
+          "Type": "List",
+          "State": "Filled",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "On",
+          "Scroll": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "464:1324",
+        "name": "Type=Data, State=Filled, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "type": "COMPONENT",
+        "parentId": "464:1333",
+        "parentType": "COMPONENT_SET",
+        "width": 343,
+        "height": 376,
+        "variants": {
+          "Type": "Data",
+          "State": "Filled",
+          "Hover": "On",
+          "Disabled": "Off",
+          "Open": "On",
+          "Scroll": "Off"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "344:1197",
+    "pageName": "✅ Status bar",
+    "children": [
+      {
+        "id": "344:1303",
+        "name": "Status bar",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "882:619",
+        "name": "Top bar",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "344:1303",
+        "name": "Status bar",
+        "type": "COMPONENT",
+        "parentId": "344:1197",
+        "parentType": "PAGE",
+        "width": 375,
+        "height": 52,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "882:619",
+        "name": "Top bar",
+        "type": "COMPONENT_SET",
+        "parentId": "344:1197",
+        "width": 825,
+        "height": 344,
+        "properties": {
+          "navigation": {
+            "type": "VARIANT",
+            "defaultValue": "Root",
+            "variantOptions": [
+              "Root",
+              "Back"
+            ]
+          },
+          "rounded": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "background": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "shadow": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "statusBar": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "navigationRow": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "showTitle": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "customHeader": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "additionalContent": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "title": {
+            "type": "TEXT",
+            "defaultValue": "Favorites"
+          },
+          "action1": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "action2": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "actionLabel": {
+            "type": "TEXT",
+            "defaultValue": "Clear"
+          }
+        }
+      },
+      {
+        "id": "882:620",
+        "name": "Navigation=Root, Rounded=On",
+        "type": "COMPONENT",
+        "parentId": "882:619",
+        "width": 375,
+        "height": 112,
+        "variants": {
+          "Navigation": "Root",
+          "Rounded": "On"
+        }
+      },
+      {
+        "id": "882:662",
+        "name": "Navigation=Root, Rounded=Off",
+        "type": "COMPONENT",
+        "parentId": "882:619",
+        "width": 375,
+        "height": 112,
+        "variants": {
+          "Navigation": "Root",
+          "Rounded": "Off"
+        }
+      },
+      {
+        "id": "882:704",
+        "name": "Navigation=Back, Rounded=On",
+        "type": "COMPONENT",
+        "parentId": "882:619",
+        "width": 375,
+        "height": 112,
+        "variants": {
+          "Navigation": "Back",
+          "Rounded": "On"
+        }
+      },
+      {
+        "id": "882:746",
+        "name": "Navigation=Back, Rounded=Off",
+        "type": "COMPONENT",
+        "parentId": "882:619",
+        "width": 375,
+        "height": 112,
+        "variants": {
+          "Navigation": "Back",
+          "Rounded": "Off"
+        }
+      }
+    ]
+  },
+  {
+    "pageId": "384:552",
+    "pageName": "✅ Stepper",
+    "children": [
+      {
+        "id": "384:1104",
+        "name": "Button",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "384:1135",
+        "name": "Stepper",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "384:1104",
+        "name": "Button",
+        "type": "COMPONENT_SET",
+        "parentId": "384:552",
+        "parentType": "PAGE",
+        "width": 297,
+        "height": 96,
+        "variants": null,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Defauilt",
+            "variantOptions": [
+              "Defauilt",
+              "Hover",
+              "Pressed",
+              "Disabled"
+            ]
+          }
+        }
+      },
+      {
+        "id": "384:1103",
+        "name": "State=Defauilt",
+        "type": "COMPONENT",
+        "parentId": "384:1104",
+        "parentType": "COMPONENT_SET",
+        "width": 56,
+        "height": 56,
+        "variants": {
+          "State": "Defauilt"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1102",
+        "name": "State=Hover",
+        "type": "COMPONENT",
+        "parentId": "384:1104",
+        "parentType": "COMPONENT_SET",
+        "width": 56,
+        "height": 56,
+        "variants": {
+          "State": "Hover"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1101",
+        "name": "State=Pressed",
+        "type": "COMPONENT",
+        "parentId": "384:1104",
+        "parentType": "COMPONENT_SET",
+        "width": 56,
+        "height": 56,
+        "variants": {
+          "State": "Pressed"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1100",
+        "name": "State=Disabled",
+        "type": "COMPONENT",
+        "parentId": "384:1104",
+        "parentType": "COMPONENT_SET",
+        "width": 56,
+        "height": 56,
+        "variants": {
+          "State": "Disabled"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1135",
+        "name": "Stepper",
+        "type": "COMPONENT_SET",
+        "parentId": "384:552",
+        "parentType": "PAGE",
+        "width": 351,
+        "height": 663,
+        "variants": null,
+        "properties": {
+          "Hover": {
+            "type": "VARIANT",
+            "defaultValue": "None",
+            "variantOptions": [
+              "Right",
+              "None",
+              "Left"
+            ]
+          },
+          "Pressed": {
+            "type": "VARIANT",
+            "defaultValue": "None",
+            "variantOptions": [
+              "None",
+              "Right",
+              "Left"
+            ]
+          },
+          "Disabled": {
+            "type": "VARIANT",
+            "defaultValue": "None",
+            "variantOptions": [
+              "Left",
+              "Right",
+              "All",
+              "None"
+            ]
+          }
+        }
+      },
+      {
+        "id": "384:1134",
+        "name": "Hover=None, Pressed=None, Disabled=None",
+        "type": "COMPONENT",
+        "parentId": "384:1135",
+        "parentType": "COMPONENT_SET",
+        "width": 311,
+        "height": 56,
+        "variants": {
+          "Hover": "None",
+          "Pressed": "None",
+          "Disabled": "None"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1133",
+        "name": "Hover=Right, Pressed=None, Disabled=None",
+        "type": "COMPONENT",
+        "parentId": "384:1135",
+        "parentType": "COMPONENT_SET",
+        "width": 311,
+        "height": 56,
+        "variants": {
+          "Hover": "Right",
+          "Pressed": "None",
+          "Disabled": "None"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1146",
+        "name": "Hover=Left, Pressed=None, Disabled=None",
+        "type": "COMPONENT",
+        "parentId": "384:1135",
+        "parentType": "COMPONENT_SET",
+        "width": 311,
+        "height": 56,
+        "variants": {
+          "Hover": "Left",
+          "Pressed": "None",
+          "Disabled": "None"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1160",
+        "name": "Hover=None, Pressed=Right, Disabled=None",
+        "type": "COMPONENT",
+        "parentId": "384:1135",
+        "parentType": "COMPONENT_SET",
+        "width": 311,
+        "height": 56,
+        "variants": {
+          "Hover": "None",
+          "Pressed": "Right",
+          "Disabled": "None"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1172",
+        "name": "Hover=None, Pressed=Left, Disabled=None",
+        "type": "COMPONENT",
+        "parentId": "384:1135",
+        "parentType": "COMPONENT_SET",
+        "width": 311,
+        "height": 56,
+        "variants": {
+          "Hover": "None",
+          "Pressed": "Left",
+          "Disabled": "None"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1196",
+        "name": "Hover=None, Pressed=None, Disabled=Left",
+        "type": "COMPONENT",
+        "parentId": "384:1135",
+        "parentType": "COMPONENT_SET",
+        "width": 311,
+        "height": 56,
+        "variants": {
+          "Hover": "None",
+          "Pressed": "None",
+          "Disabled": "Left"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1210",
+        "name": "Hover=None, Pressed=None, Disabled=Right",
+        "type": "COMPONENT",
+        "parentId": "384:1135",
+        "parentType": "COMPONENT_SET",
+        "width": 311,
+        "height": 56,
+        "variants": {
+          "Hover": "None",
+          "Pressed": "None",
+          "Disabled": "Right"
+        },
+        "properties": null
+      },
+      {
+        "id": "384:1222",
+        "name": "Hover=None, Pressed=None, Disabled=All",
+        "type": "COMPONENT",
+        "parentId": "384:1135",
+        "parentType": "COMPONENT_SET",
+        "width": 311,
+        "height": 56,
+        "variants": {
+          "Hover": "None",
+          "Pressed": "None",
+          "Disabled": "All"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "341:130",
+    "pageName": "✅ Tab bar",
+    "children": [
+      {
+        "id": "344:1060",
+        "name": "Tab Bar",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "759:474",
+        "name": "Tab Bar",
+        "type": "COMPONENT_SET"
+      },
+      {
+        "id": "344:1183",
+        "name": "Tab Item",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "344:1060",
+        "name": "Tab Bar",
+        "type": "COMPONENT",
+        "parentId": "341:130",
+        "parentType": "PAGE",
+        "width": 375,
+        "height": 82,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "759:474",
+        "name": "Tab Bar",
+        "type": "COMPONENT_SET",
+        "parentId": "341:130",
+        "parentType": "PAGE",
+        "width": 854,
+        "height": 444,
+        "variants": null,
+        "properties": {
+          "Background": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Buttons Stacked": {
+            "type": "VARIANT",
+            "defaultValue": "Off",
+            "variantOptions": [
+              "Off",
+              "On"
+            ]
+          },
+          "Shadow": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Indicator",
+            "variantOptions": [
+              "Indicator",
+              "Tab Bar",
+              "Buttons"
+            ]
+          }
+        }
+      },
+      {
+        "id": "759:475",
+        "name": "Type=Indicator, Buttons Stacked=Off",
+        "type": "COMPONENT",
+        "parentId": "759:474",
+        "parentType": "COMPONENT_SET",
+        "width": 375,
+        "height": 34,
+        "variants": {
+          "Type": "Indicator",
+          "Buttons Stacked": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "759:478",
+        "name": "Type=Tab Bar, Buttons Stacked=Off",
+        "type": "COMPONENT",
+        "parentId": "759:474",
+        "parentType": "COMPONENT_SET",
+        "width": 375,
+        "height": 82,
+        "variants": {
+          "Type": "Tab Bar",
+          "Buttons Stacked": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "759:522",
+        "name": "Type=Buttons, Buttons Stacked=Off",
+        "type": "COMPONENT",
+        "parentId": "759:474",
+        "parentType": "COMPONENT_SET",
+        "width": 375,
+        "height": 110,
+        "variants": {
+          "Type": "Buttons",
+          "Buttons Stacked": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "759:548",
+        "name": "Type=Buttons, Buttons Stacked=On",
+        "type": "COMPONENT",
+        "parentId": "759:474",
+        "parentType": "COMPONENT_SET",
+        "width": 375,
+        "height": 170,
+        "variants": {
+          "Type": "Buttons",
+          "Buttons Stacked": "On"
+        },
+        "properties": null
+      },
+      {
+        "id": "344:1183",
+        "name": "Tab Item",
+        "type": "COMPONENT_SET",
+        "parentId": "341:130",
+        "parentType": "PAGE",
+        "width": 172,
+        "height": 80,
+        "variants": null,
+        "properties": {
+          "Active": {
+            "type": "VARIANT",
+            "defaultValue": "Off",
+            "variantOptions": [
+              "Off",
+              "On"
+            ]
+          }
+        }
+      },
+      {
+        "id": "344:1184",
+        "name": "Active=Off",
+        "type": "COMPONENT",
+        "parentId": "344:1183",
+        "parentType": "COMPONENT_SET",
+        "width": 60,
+        "height": 40,
+        "variants": {
+          "Active": "Off"
+        },
+        "properties": null
+      },
+      {
+        "id": "344:1187",
+        "name": "Active=On",
+        "type": "COMPONENT",
+        "parentId": "344:1183",
+        "parentType": "COMPONENT_SET",
+        "width": 60,
+        "height": 40,
+        "variants": {
+          "Active": "On"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "4:795",
+    "pageName": "✅ Text area",
+    "children": [
+      {
+        "id": "4:863",
+        "name": "Text area",
+        "type": "FRAME"
+      }
+    ],
+    "components": [
+      {
+        "id": "4:864",
+        "name": "Text area",
+        "type": "COMPONENT_SET",
+        "parentId": "4:863",
+        "parentType": "FRAME",
+        "width": 400,
+        "height": 1012,
+        "variants": null,
+        "properties": {
+          "State": {
+            "type": "VARIANT",
+            "defaultValue": "Default",
+            "variantOptions": [
+              "Error Empty",
+              "Error Filled",
+              "Skeleton",
+              "Default",
+              "Hover",
+              "Focused Empty",
+              "Focused Filled",
+              "Filled"
+            ]
+          }
+        }
+      },
+      {
+        "id": "4:865",
+        "name": "State=Default",
+        "type": "COMPONENT",
+        "parentId": "4:864",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Default"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:869",
+        "name": "State=Hover",
+        "type": "COMPONENT",
+        "parentId": "4:864",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 52,
+        "variants": {
+          "State": "Hover"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:873",
+        "name": "State=Focused Empty",
+        "type": "COMPONENT",
+        "parentId": "4:864",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 96,
+        "variants": {
+          "State": "Focused Empty"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:881",
+        "name": "State=Focused Filled",
+        "type": "COMPONENT",
+        "parentId": "4:864",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 96,
+        "variants": {
+          "State": "Focused Filled"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:889",
+        "name": "State=Filled",
+        "type": "COMPONENT",
+        "parentId": "4:864",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 96,
+        "variants": {
+          "State": "Filled"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:896",
+        "name": "State=Error Empty",
+        "type": "COMPONENT",
+        "parentId": "4:864",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 72,
+        "variants": {
+          "State": "Error Empty"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:902",
+        "name": "State=Error Filled",
+        "type": "COMPONENT",
+        "parentId": "4:864",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 116,
+        "variants": {
+          "State": "Error Filled"
+        },
+        "properties": null
+      },
+      {
+        "id": "4:912",
+        "name": "State=Skeleton",
+        "type": "COMPONENT",
+        "parentId": "4:864",
+        "parentType": "COMPONENT_SET",
+        "width": 400,
+        "height": 96,
+        "variants": {
+          "State": "Skeleton"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "625:935",
+    "pageName": "Toast",
+    "children": [
+      {
+        "id": "955:115",
+        "name": "Toast",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "625:1072",
+        "name": "Type=Success, Action=Close",
+        "type": "COMPONENT",
+        "parentId": "955:115",
+        "parentType": "COMPONENT_SET",
+        "width": 346,
+        "height": 52,
+        "variants": {
+          "Type": "Success",
+          "Action": "Close"
+        },
+        "properties": null
+      },
+      {
+        "id": "955:37",
+        "name": "Type=Success, Action=Link",
+        "type": "COMPONENT",
+        "parentId": "955:115",
+        "parentType": "COMPONENT_SET",
+        "width": 346,
+        "height": 52,
+        "variants": {
+          "Type": "Success",
+          "Action": "Link"
+        },
+        "properties": null
+      },
+      {
+        "id": "955:45",
+        "name": "Type=Error, Action=Close",
+        "type": "COMPONENT",
+        "parentId": "955:115",
+        "parentType": "COMPONENT_SET",
+        "width": 346,
+        "height": 52,
+        "variants": {
+          "Type": "Error",
+          "Action": "Close"
+        },
+        "properties": null
+      },
+      {
+        "id": "955:59",
+        "name": "Type=Error, Action=Link",
+        "type": "COMPONENT",
+        "parentId": "955:115",
+        "parentType": "COMPONENT_SET",
+        "width": 346,
+        "height": 52,
+        "variants": {
+          "Type": "Error",
+          "Action": "Link"
+        },
+        "properties": null
+      },
+      {
+        "id": "955:71",
+        "name": "Type=Warning, Action=Close",
+        "type": "COMPONENT",
+        "parentId": "955:115",
+        "parentType": "COMPONENT_SET",
+        "width": 346,
+        "height": 52,
+        "variants": {
+          "Type": "Warning",
+          "Action": "Close"
+        },
+        "properties": null
+      },
+      {
+        "id": "955:85",
+        "name": "Type=Warning, Action=Link",
+        "type": "COMPONENT",
+        "parentId": "955:115",
+        "parentType": "COMPONENT_SET",
+        "width": 346,
+        "height": 52,
+        "variants": {
+          "Type": "Warning",
+          "Action": "Link"
+        },
+        "properties": null
+      },
+      {
+        "id": "955:97",
+        "name": "Type=Info, Action=Close",
+        "type": "COMPONENT",
+        "parentId": "955:115",
+        "parentType": "COMPONENT_SET",
+        "width": 346,
+        "height": 52,
+        "variants": {
+          "Type": "Info",
+          "Action": "Close"
+        },
+        "properties": null
+      },
+      {
+        "id": "955:107",
+        "name": "Type=Info, Action=Link",
+        "type": "COMPONENT",
+        "parentId": "955:115",
+        "parentType": "COMPONENT_SET",
+        "width": 346,
+        "height": 52,
+        "variants": {
+          "Type": "Info",
+          "Action": "Link"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:13327",
+    "pageName": "✅ Toggle",
+    "children": [
+      {
+        "id": "10:13329",
+        "name": "Toggle",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:13329",
+        "name": "Toggle",
+        "type": "COMPONENT_SET",
+        "parentId": "10:13327",
+        "parentType": "PAGE",
+        "width": 92,
+        "height": 96,
+        "variants": null,
+        "properties": {
+          "Active": {
+            "type": "VARIANT",
+            "defaultValue": "No",
+            "variantOptions": [
+              "Yes",
+              "No"
+            ]
+          }
+        }
+      },
+      {
+        "id": "10:13330",
+        "name": "Active=No",
+        "type": "COMPONENT",
+        "parentId": "10:13329",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 24,
+        "variants": {
+          "Active": "No"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:13335",
+        "name": "Active=Yes",
+        "type": "COMPONENT",
+        "parentId": "10:13329",
+        "parentType": "COMPONENT_SET",
+        "width": 52,
+        "height": 24,
+        "variants": {
+          "Active": "Yes"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:621",
+    "pageName": "Logo",
+    "children": [
+      {
+        "id": "177:55",
+        "name": "Horizontal white A",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:69",
+        "name": "Horizontal white a",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:57",
+        "name": "Horizontal black A",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:231",
+        "name": "Horizontal brand A",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:81",
+        "name": "Horizontal black a",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:243",
+        "name": "Horizontal brand a",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:132",
+        "name": "Square white A",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:168",
+        "name": "Square brad A",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:179",
+        "name": "Square black A",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:157",
+        "name": "Square white a",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:209",
+        "name": "Square barnd a",
+        "type": "FRAME"
+      },
+      {
+        "id": "177:220",
+        "name": "Square black a",
+        "type": "FRAME"
+      },
+      {
+        "id": "232:9",
+        "name": "Frame 9",
+        "type": "FRAME"
+      },
+      {
+        "id": "236:88",
+        "name": "Frame 17",
+        "type": "FRAME"
+      },
+      {
+        "id": "236:64",
+        "name": "Frame 15",
+        "type": "FRAME"
+      },
+      {
+        "id": "570:2",
+        "name": "Фавикон",
+        "type": "FRAME"
+      },
+      {
+        "id": "286:152",
+        "name": "Frame 11",
+        "type": "FRAME"
+      },
+      {
+        "id": "524:492",
+        "name": "Квадрат мини бренд",
+        "type": "FRAME"
+      },
+      {
+        "id": "524:494",
+        "name": "Квадрат мини бел",
+        "type": "FRAME"
+      },
+      {
+        "id": "426:55",
+        "name": "Logo mobile app",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "236:76",
+        "name": "Frame 16",
+        "type": "FRAME"
+      },
+      {
+        "id": "236:123",
+        "name": "Frame 19",
+        "type": "FRAME"
+      },
+      {
+        "id": "262:9",
+        "name": "Frame 22",
+        "type": "FRAME"
+      },
+      {
+        "id": "236:127",
+        "name": "Frame 20",
+        "type": "FRAME"
+      },
+      {
+        "id": "236:687",
+        "name": "Frame 21",
+        "type": "FRAME"
+      },
+      {
+        "id": "281:9",
+        "name": "image 71",
+        "type": "RECTANGLE"
+      },
+      {
+        "id": "281:10",
+        "name": "logo v2",
+        "type": "FRAME"
+      },
+      {
+        "id": "281:18",
+        "name": "note",
+        "type": "FRAME"
+      },
+      {
+        "id": "283:327",
+        "name": "note",
+        "type": "FRAME"
+      },
+      {
+        "id": "283:211",
+        "name": "Frame 2131330688",
+        "type": "FRAME"
+      },
+      {
+        "id": "283:288",
+        "name": "Frame 2131330693",
+        "type": "FRAME"
+      },
+      {
+        "id": "283:229",
+        "name": "Frame 2131330689",
+        "type": "FRAME"
+      },
+      {
+        "id": "283:258",
+        "name": "Frame 2131330691",
+        "type": "FRAME"
+      },
+      {
+        "id": "283:275",
+        "name": "Frame 2131330692",
+        "type": "FRAME"
+      },
+      {
+        "id": "286:110",
+        "name": "Frame 2131330696",
+        "type": "FRAME"
+      },
+      {
+        "id": "524:458",
+        "name": "Квадрат белый",
+        "type": "FRAME"
+      },
+      {
+        "id": "524:475",
+        "name": "Квадрат бренд",
+        "type": "FRAME"
+      },
+      {
+        "id": "287:184",
+        "name": "Frame 2131330697",
+        "type": "FRAME"
+      },
+      {
+        "id": "311:215",
+        "name": "Frame 2131330719",
+        "type": "FRAME"
+      },
+      {
+        "id": "311:245",
+        "name": "Frame 2131330720",
+        "type": "FRAME"
+      },
+      {
+        "id": "426:89",
+        "name": "Logo",
+        "type": "COMPONENT_SET"
+      }
+    ],
+    "components": [
+      {
+        "id": "426:55",
+        "name": "Logo mobile app",
+        "type": "COMPONENT",
+        "parentId": "10:621",
+        "parentType": "PAGE",
+        "width": 44,
+        "height": 44,
+        "variants": null,
+        "properties": null
+      },
+      {
+        "id": "426:89",
+        "name": "Logo",
+        "type": "COMPONENT_SET",
+        "parentId": "10:621",
+        "parentType": "PAGE",
+        "width": 793,
+        "height": 160,
+        "variants": null,
+        "properties": {
+          "Platform": {
+            "type": "VARIANT",
+            "defaultValue": "B2C",
+            "variantOptions": [
+              "B2B",
+              "B2C"
+            ]
+          },
+          "Type": {
+            "type": "VARIANT",
+            "defaultValue": "Horizontal",
+            "variantOptions": [
+              "Horizontal",
+              "Vertical"
+            ]
+          },
+          "Size": {
+            "type": "VARIANT",
+            "defaultValue": "M",
+            "variantOptions": [
+              "S",
+              "M",
+              "XS"
+            ]
+          }
+        }
+      },
+      {
+        "id": "426:88",
+        "name": "Platform=B2B, Type=Horizontal, Size=M",
+        "type": "COMPONENT",
+        "parentId": "426:89",
+        "parentType": "COMPONENT_SET",
+        "width": 247,
+        "height": 32,
+        "variants": {
+          "Platform": "B2B",
+          "Type": "Horizontal",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "435:152",
+        "name": "Platform=B2B, Type=Horizontal, Size=S",
+        "type": "COMPONENT",
+        "parentId": "426:89",
+        "parentType": "COMPONENT_SET",
+        "width": 186,
+        "height": 24,
+        "variants": {
+          "Platform": "B2B",
+          "Type": "Horizontal",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "426:87",
+        "name": "Platform=B2C, Type=Horizontal, Size=M",
+        "type": "COMPONENT",
+        "parentId": "426:89",
+        "parentType": "COMPONENT_SET",
+        "width": 140,
+        "height": 32,
+        "variants": {
+          "Platform": "B2C",
+          "Type": "Horizontal",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "426:86",
+        "name": "Platform=B2B, Type=Vertical, Size=M",
+        "type": "COMPONENT",
+        "parentId": "426:89",
+        "parentType": "COMPONENT_SET",
+        "width": 121,
+        "height": 52,
+        "variants": {
+          "Platform": "B2B",
+          "Type": "Vertical",
+          "Size": "M"
+        },
+        "properties": null
+      },
+      {
+        "id": "435:209",
+        "name": "Platform=B2B, Type=Vertical, Size=S",
+        "type": "COMPONENT",
+        "parentId": "426:89",
+        "parentType": "COMPONENT_SET",
+        "width": 103,
+        "height": 44,
+        "variants": {
+          "Platform": "B2B",
+          "Type": "Vertical",
+          "Size": "S"
+        },
+        "properties": null
+      },
+      {
+        "id": "437:2",
+        "name": "Platform=B2B, Type=Vertical, Size=XS",
+        "type": "COMPONENT",
+        "parentId": "426:89",
+        "parentType": "COMPONENT_SET",
+        "width": 75,
+        "height": 32,
+        "variants": {
+          "Platform": "B2B",
+          "Type": "Vertical",
+          "Size": "XS"
+        },
+        "properties": null
+      }
+    ]
+  },
+  {
+    "pageId": "10:9707",
+    "pageName": "Roles",
+    "children": [
+      {
+        "id": "10:9718",
+        "name": "Editors",
+        "type": "FRAME"
+      }
+    ],
+    "components": [
+      {
+        "id": "10:9741",
+        "name": "Editor",
+        "type": "COMPONENT_SET",
+        "parentId": "10:9718",
+        "parentType": "FRAME",
+        "width": 573,
+        "height": 612,
+        "variants": null,
+        "properties": {
+          "Name": {
+            "type": "VARIANT",
+            "defaultValue": "Kirill",
+            "variantOptions": [
+              "Stasy",
+              "Kirill",
+              "Katrine"
+            ]
+          }
+        }
+      },
+      {
+        "id": "10:9740",
+        "name": "Name=Kirill",
+        "type": "COMPONENT",
+        "parentId": "10:9741",
+        "parentType": "COMPONENT_SET",
+        "width": 439,
+        "height": 164,
+        "variants": {
+          "Name": "Kirill"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:9739",
+        "name": "Name=Katrine",
+        "type": "COMPONENT",
+        "parentId": "10:9741",
+        "parentType": "COMPONENT_SET",
+        "width": 426,
+        "height": 164,
+        "variants": {
+          "Name": "Katrine"
+        },
+        "properties": null
+      },
+      {
+        "id": "10:9738",
+        "name": "Name=Stasy",
+        "type": "COMPONENT",
+        "parentId": "10:9741",
+        "parentType": "COMPONENT_SET",
+        "width": 533,
+        "height": 164,
+        "variants": {
+          "Name": "Stasy"
+        },
+        "properties": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,123 @@
+/* Aura Top bar 882:619: Root 24/32, Back 20/24; two content slots. */
+.aura-top-bar{--top-bar-radius:0px;display:flex;flex-direction:column;position:relative;width:375px;max-width:100%;padding-bottom:16px;box-sizing:border-box;font-family:'PT Root UI',sans-serif;color:var(--aura-color-text-primary,#2f3337);border-radius:0 0 var(--top-bar-radius) var(--top-bar-radius)}
+.aura-top-bar.is-rounded,.aura-top-bar__row.is-rounded{--top-bar-radius:24px}
+.aura-top-bar.has-background{background:var(--aura-color-background-primary,#fff)}
+.aura-top-bar.has-shadow{box-shadow:0 0 12px #0000000a,0 12px 12px #0000000a}
+.aura-top-bar .aura-top-bar__status{height:52px;min-height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 33px 0 51px;position:relative;box-sizing:border-box}
+.aura-top-bar__status>span img{width:28.096px;height:11px}
+.aura-top-bar__status>i{position:absolute;left:50%;top:14px;transform:translateX(-50%);width:76px;height:24px}
+.aura-top-bar__status>i img{width:76px;height:24px}
+.aura-top-bar__status>img{width:76px;height:12px}
+.aura-top-bar__row,.prototype .aura-top-bar__row.page-bar{display:flex!important;align-items:center;justify-content:flex-start;gap:4px!important;flex:none;box-sizing:border-box;min-height:44px!important;height:auto!important;padding:0 16px;margin:0;color:var(--aura-color-text-primary,#2f3337);text-align:left}
+.aura-top-bar__center{flex:1;min-width:0;display:flex;align-items:center}
+.aura-top-bar__center>.aura-component,.aura-top-bar__content>.aura-component{width:100%;min-width:0}
+.aura-top-bar__status-source{height:52px;min-height:52px;width:100%;position:relative;overflow:hidden}
+.aura-top-bar__status-source>[data-node-id="344:1276"]{left:auto!important;right:33px;translate:0!important}
+.aura-top-bar__row h1,.aura-top-bar__row h2,.prototype .page-bar.aura-top-bar__row>:is(h1,h2){min-width:0;flex:1;margin:0;text-align:left!important;font:700 24px/32px 'PT Root UI',sans-serif!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:inherit}
+.aura-top-bar[data-navigation=Back] .aura-top-bar__row h1,.prototype .page-bar.aura-top-bar__row[data-navigation=Back]>:is(h1,h2){font-size:20px!important;line-height:24px!important}
+.prototype :is(.page-bar.aura-top-bar__row,.filter-title,.flow-header,.restaurant-detail-toolbar)>[data-centered-navigation-title]{
+ min-width:0;
+ flex:1;
+ margin-inline-start:max(0px,var(--navigation-title-balance))!important;
+ margin-inline-end:max(0px,calc(-1 * var(--navigation-title-balance)))!important;
+ text-align:center!important;
+ overflow:hidden;
+ text-overflow:ellipsis;
+ white-space:nowrap;
+}
+.aura-top-bar__action,.prototype .page-bar .aura-top-bar__action{position:relative!important;inset:auto!important;display:flex!important;align-items:center;justify-content:center;flex:none;width:auto!important;min-width:44px;height:44px!important;min-height:44px;padding:0 12px!important;margin:0!important;border:0;border-radius:12px;background:transparent;box-shadow:none;color:inherit!important;font:700 16px/24px 'PT Root UI',sans-serif;white-space:nowrap;box-sizing:border-box}
+.aura-top-bar__action:has(>img),.prototype .page-bar .aura-top-bar__action:has(>img){width:44px!important;padding:0!important}
+.aura-top-bar__action>img{width:24px;height:24px;flex:none;object-fit:contain}
+.aura-top-bar__action:disabled{color:var(--aura-color-text-disabled,#b5b7ba)!important;cursor:default}
+.aura-top-bar__text-action,.prototype .page-bar .aura-top-bar__text-action{
+  display:grid!important;
+  place-items:center;
+  flex:none;
+  width:auto!important;
+  min-width:60px!important;
+  height:44px;
+  padding:0 8px!important;
+  font:700 16px/24px 'PT Root UI',sans-serif!important;
+}
+.aura-top-bar__button-skin{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:inherit}
+.aura-top-bar__button-skin>div{width:100%;height:100%;padding:0!important}
+.aura-top-bar__button-skin p{visibility:hidden}
+.aura-top-bar__action-label{position:relative}
+.aura-top-bar__content{padding:8px 16px 0;display:flex;flex-direction:column;gap:8px}
+.aura-top-bar__content:empty{min-height:0}
+
+/* A row and its scrolling slot deliberately remain siblings: sticky positioning
+   must be constrained by the screen, not by the short accessory container. */
+.prototype .page-bar.aura-top-bar__row:not(.top-bar-media){padding-bottom:16px!important;min-height:60px!important;background:var(--aura-color-background-primary,#fff);border-radius:0 0 var(--top-bar-radius,24px) var(--top-bar-radius,24px)}
+.prototype .page-bar.aura-top-bar__row.has-top-bar-content{padding-bottom:0!important;min-height:44px!important;border-radius:0}
+.prototype .page-bar.aura-top-bar__row::before{inset:0;opacity:1;border-radius:0 0 var(--top-bar-radius,24px) var(--top-bar-radius,24px);box-shadow:none}
+.prototype .page-bar.aura-top-bar__row.has-top-bar-content::before{bottom:-16px;opacity:0}
+.prototype .page-bar.aura-top-bar__row.page-bar-docked::before{opacity:1;box-shadow:0 0 12px #0000000a,0 12px 12px #0000000a}
+.prototype .aura-top-bar-slot{flex:none;position:relative;background:var(--aura-color-background-primary,#fff);padding-top:8px!important;margin-top:0!important}
+.prototype .aura-top-bar-slot.top-bar-slot-last{padding-bottom:16px!important;border-radius:0 0 24px 24px}
+.prototype .aura-top-bar-slot-stack{gap:0!important;padding-top:0!important}
+.prototype .aura-top-bar-slot-stack>.aura-top-bar-slot{margin-bottom:0!important}
+.prototype .top-bar-slot-scroller{padding-top:0!important;gap:0!important}
+.prototype .reviews-results-body{display:flex;flex-direction:column;gap:12px;padding-top:8px}
+.prototype .reviews-results.top-bar-slot-scroller{padding-inline:0}
+.prototype .reviews-results-body{padding-inline:16px}
+.prototype .aura-top-bar-status{background:var(--aura-color-background-primary,#fff)!important;z-index:5;flex:none}
+.prototype .page-bar .booking-header-tools{display:flex;flex:none;margin:0}
+.prototype .favorites-scroll>header.page-bar{padding-inline:16px!important}
+.prototype .favorites-scroll>header.page-bar .favorites-filter{background:transparent;border-radius:12px}
+.prototype .page-bar.aura-top-bar__row.top-bar-media{background:transparent;border-radius:0;min-height:44px!important;padding-bottom:0!important}
+.prototype .page-bar.top-bar-media::before{opacity:0;background:transparent}
+.prototype .page-bar.top-bar-media.page-bar-docked{background:white;border-radius:0 0 24px 24px}
+.prototype .page-bar.top-bar-media.page-bar-docked::before{opacity:1;background:white;bottom:-16px}
+.prototype .collection-title.page-bar:not(.page-bar-docked){color:white}
+.prototype .collection-title.page-bar:not(.page-bar-docked) .aura-top-bar__action{background:rgb(0 0 0 / 30%);border-radius:16px}
+.prototype .profile-country-results.top-bar-slot-scroller>.profile-country-search{margin:8px 16px 0!important;width:calc(100% - 32px);padding-top:12px!important}
+.prototype .filter-choice-list.top-bar-slot-scroller>.filter-choice-search{margin:8px 16px 0!important;width:calc(100% - 32px);padding-top:12px!important}
+.prototype .profile-country-results.top-bar-slot-scroller>.profile-country-search{height:52px!important;min-height:52px;padding:12px!important;display:flex;align-items:center}
+.prototype .profile-country-results .profile-country-search input{appearance:auto;position:static;inset:auto;opacity:1;cursor:text;width:100%;height:auto;min-width:0;border:0;border-radius:0;background:transparent;accent-color:auto}
+.prototype .filter-choice-list.top-bar-slot-scroller>.filter-choice-search{height:52px!important;min-height:52px;padding:12px!important;display:flex;align-items:center}
+.prototype .filter-choice-list .filter-choice-search input{appearance:auto;width:100%;height:auto;border:0;border-radius:0;background:transparent}
+.prototype .restaurant-detail-toolbar{gap:4px}
+.prototype .restaurant-header-title{font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .profile-country-results.top-bar-slot-scroller{margin:0 0 16px!important}
+.prototype .profile-country-results.top-bar-slot-scroller>label[data-country-name]{margin-inline:16px}
+.prototype .profile-country-search>img,.prototype .filter-choice-search>img{display:block;position:static;opacity:1;width:24px;height:24px;flex:none}
+
+/* Preserve native visibility when actions move into shared Top bar slots. */
+.prototype .page-bar .aura-top-bar__action[hidden] {display:none!important}
+
+/* Separation belongs after the entire bar, including its scrolling slots. */
+.aura-top-bar{margin-bottom:8px}
+.prototype .top-bar-content-start{margin-top:8px!important}
+.prototype .top-bar-content-start:not(.top-bar-content-surface){padding-top:0!important}
+
+/* A separate scrollport carries its initial gap so content can reach the shadow. */
+.prototype .top-bar-content-start.top-bar-scroll-start {
+  margin-top: 0 !important;
+  padding-top: var(--aura-spacing-8, 8px) !important;
+}
+.prototype .profile-country-results>label[data-country-name]:nth-child(1 of label[data-country-name]:not([hidden])){margin-top:8px!important}
+.prototype .profile-country-results>label[data-country-name][hidden]{margin-top:0!important}
+
+.prototype .hero-search-page .page-bar.top-bar-media,
+.prototype .hero-search-page .page-bar.top-bar-media::before{background:transparent;box-shadow:none}
+.prototype .search-page .map-input-wrap :is(.map-visit-summary,.map-search-input){border:0}
+.prototype .filter-subpage .filter-choice-search.aura-top-bar-slot,
+.prototype .profile-country-picker .profile-country-search.aura-top-bar-slot{width:calc(100% - 32px);margin-inline:16px!important}
+
+.prototype .filter-subpage .filter-choice-list.top-bar-slot-scroller>.filter-choice-search{width:100%;margin-inline:0!important}
+.prototype .hero-search-page .page-bar+.hero-accordion-list{margin-top:8px}
+.prototype .filter-subpage .filter-choice-list.top-bar-slot-scroller{padding-inline:16px}
+
+/* The white search/list separation is outside the scrollport, so rows never
+   touch the search field when its initial content padding scrolls away. */
+.prototype .profile-country-picker>.profile-country-search+.profile-country-results,
+.prototype .filter-subpage>.filter-choice-search+.filter-choice-list,
+.prototype .city-sheet>.city-heading+.city-list{
+  margin-top:var(--top-bar-surface-gap,8px)!important;
+  padding-top:0!important;
+}
+.prototype .profile-country-picker>.profile-country-search+.profile-country-results>label[data-country-name]:nth-child(1 of label[data-country-name]:not([hidden])){
+  margin-top:0!important;
+}
+.prototype .city-sheet>.city-heading+.city-list>.city-list-heading{margin-top:0}

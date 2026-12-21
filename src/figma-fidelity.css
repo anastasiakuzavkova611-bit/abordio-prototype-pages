@@ -1,0 +1,857 @@
+/* Visual contract: current B2C Mobile and Aura, read 2026-12-05.
+   This stylesheet changes presentation; controllers and stored state remain live.
+   frame=1 includes Figma's system chrome for comparisons at 375×812.
+   Real phone mode uses the device safe areas instead of a second status bar. */
+.aura-bottom-bar {width:100%;color:var(--aura-color-text-primary)}
+.aura-bottom-bar.has-background {background:var(--aura-color-background-primary)}
+.aura-bottom-bar.has-shadow {box-shadow:0 2px 4px rgba(0,0,0,.04),0 0 8px rgba(0,0,0,.04)}
+.aura-bottom-bar--indicator {position:relative;height:34px;background:transparent;box-shadow:none}
+.aura-bottom-bar__home-indicator {position:relative;width:100%;height:34px;background:inherit}
+.aura-bottom-bar__line {position:absolute;left:50%;bottom:8px;width:135px;height:5px;translate:-50% 0;border-radius:100px;background:#2f3337}
+.aura-bottom-bar--tabs {height:82px;overflow:hidden;border-top:0;border-radius:24px 24px 0 0}
+.aura-bottom-bar__tabs {display:flex;align-items:center;justify-content:space-between;width:100%;height:48px;padding:8px 16px 0}
+.aura-bottom-bar__tabs button {display:flex;flex:0 0 60px;flex-direction:column;align-items:center;justify-content:center;width:60px;min-width:60px;height:40px;padding:0;border:0;background:transparent;color:#7d7e7f;font:500 12px/16px 'PT Root UI',Arial,sans-serif;cursor:pointer}
+.aura-bottom-bar__tabs button>span {display:block;width:60px;font:500 12px/16px 'PT Root UI',Arial,sans-serif;text-align:center;white-space:nowrap}
+.aura-bottom-bar__tabs button.active {color:#ff6c53}
+.aura-bottom-bar__tabs img {width:24px;height:24px}
+.aura-bottom-bar--buttons {min-height:110px}
+.aura-bottom-bar__actions {display:flex;gap:8px;width:100%;padding:16px 16px 8px}
+.aura-bottom-bar--buttons:not(.is-stacked)>.aura-bottom-bar__actions {display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.aura-bottom-bar--buttons:not(.is-stacked)>.aura-bottom-bar__actions>* {width:100%;min-width:0;box-sizing:border-box}
+.aura-bottom-bar--buttons.is-stacked {min-height:170px}
+.aura-bottom-bar--buttons.is-stacked .aura-bottom-bar__actions {flex-direction:column}
+.aura-bottom-bar__button {flex:1 1 0;min-width:0}
+.aura-bottom-bar__button-control {width:100%}
+.aura-bottom-bar__button--secondary .aura-bottom-bar__button-control {box-shadow:0 2px 4px rgba(0,0,0,.04),0 0 8px rgba(0,0,0,.04)}
+.prototype {
+  --system-top:52px;
+  --system-bottom:34px;
+  --tab-height:calc(48px + var(--system-bottom));
+  --orange:var(--aura-color-brand-primary);
+  --ink:var(--aura-color-text-primary);
+  --muted:var(--aura-color-text-secondary);
+  --ui-surface:var(--aura-color-background-primary);
+  --ui-canvas:var(--aura-color-background-secondary);
+  --ui-text:var(--aura-color-text-primary);
+  --ui-muted:var(--aura-color-text-secondary);
+  --ui-success:var(--aura-color-accent-green);
+}
+.prototype.mobile-mode {--system-top:0px;--system-bottom:max(8px,env(safe-area-inset-bottom))}
+@media(max-width:640px){.prototype{--system-top:0px;--system-bottom:max(8px,env(safe-area-inset-bottom))}}
+.prototype.figma-frame {--system-top:52px;--system-bottom:34px}
+.figma-frame .status {display:flex;flex:0 0 52px}
+.figma-frame .indicator {display:block}
+.figma-frame .phone {max-width:none}
+.prototype .hero-bottom {height:var(--system-bottom);flex:0 0 var(--system-bottom)}
+.prototype .tabs {height:var(--tab-height);padding:8px 16px var(--system-bottom)}
+.prototype .tabs.aura-component {display:block;padding:0;border:0;background:transparent}
+.prototype .tabs.aura-component>.aura-bottom-bar--tabs {height:var(--tab-height)}
+.prototype .tabs.aura-component .aura-bottom-bar__home-indicator {height:var(--system-bottom)}
+.prototype .tabs.aura-component .aura-bottom-bar__line {visibility:hidden}
+.prototype :is(.account-page,.favorites-page,.search-page) {bottom:var(--tab-height)}
+.prototype .home-scroll {padding-bottom:calc(var(--tab-height) + var(--bottom-content-gap,4px))}
+.prototype .search-page[data-navigation="tab"] .map-result-list,
+.prototype .favorites-scroll,
+.prototype .account-page[data-tab="bookings"][data-view="main"]>.account-scroll {padding-bottom:var(--bottom-content-gap,4px)}
+.prototype .search-page[data-navigation="tab"] .map-result-list>.restaurant:last-child {margin-bottom:0}
+.prototype .account-page[data-tab="bookings"][data-view="main"] .booking-list {padding-bottom:0}
+/* Continue the white results surface behind the rounded navigation bar. */
+.prototype .screen:has(>.search-page[data-navigation="tab"]) {background-color:var(--aura-color-background-primary)}
+
+.prototype .flow-header {min-height:44px;padding:0 16px;gap:4px;display:flex;align-items:center;flex-shrink:0}
+.prototype .flow-header>h1 {font:700 20px/24px 'PT Root UI',sans-serif;text-align:left}
+.prototype .flow-header>button {width:44px;height:44px;flex-shrink:0}
+
+/* Home 275:4402 / 137:6690: status52 + navigation50 + headline block300. */
+.prototype .hero-photo {height:calc(226px + var(--system-top));padding-top:0;background:none}
+.prototype .hero-photo .home-nav {height:50px;padding:0 16px 8px}
+.prototype .hero-photo h1 {margin-top:32px;font:700 56px/56px 'PT Root UI',sans-serif;letter-spacing:-.5px}
+.prototype .hero-media,.prototype .scrolled .hero-media {height:calc(350px + var(--system-top));background:none}
+.prototype .hero-media>img {display:block;width:100%;height:100%;object-fit:cover}
+.prototype .hero-media:after {background:rgb(0 0 0 / 25%)}
+.prototype .sticky-search,.prototype .scrolled .sticky-search {height:124px;padding:0 40px;margin-bottom:0;background:none}
+.prototype .home-body,.prototype .scrolled .home-body {margin-top:-24px}
+.prototype .pinned-header {--search-dock-top:56px;height:124px;padding:var(--search-dock-top) 16px 16px}
+.prototype.mobile-mode:not(.figma-frame) .pinned-header {--search-dock-top:8px;height:76px}
+@media(max-width:640px){.prototype:not(.figma-frame) .pinned-header{--search-dock-top:8px;height:76px}}
+.prototype .pinned-header:before {border-radius:0 0 24px 24px;box-shadow:none}
+.prototype .pinned-header .search-button {
+  opacity:1;
+  box-shadow:none;
+  border-radius:calc(20px + 4px * var(--header-reveal,0));
+  filter:drop-shadow(0 4px 2px rgb(0 0 0 / calc(25% * (1 - var(--header-reveal,0)))))
+    drop-shadow(0 0 12px rgb(0 0 0 / calc(4% * var(--header-reveal,0))))
+    drop-shadow(0 12px 12px rgb(0 0 0 / calc(4% * var(--header-reveal,0))));
+}
+.prototype .category>img:not(.category-blur) {filter:none}
+.prototype .category:before {background:linear-gradient(180deg,transparent 15.028%,rgb(0 0 0 / 12%) 58.258%,rgb(0 0 0 / 28%) 75.644%)}
+.prototype .category:after {display:none}
+.prototype .category .category-blur {display:block;position:absolute;inset:auto 0 0;width:100%;height:60px;object-fit:fill;z-index:1}
+.prototype .category b {font-weight:700;z-index:2}
+.prototype .restaurant-photo {height:176px;border-radius:16px}
+.prototype .restaurant {border-radius:24px;padding-bottom:16px}
+.prototype .restaurant-info {padding:12px 16px 0}
+.prototype .restaurant-info .rating {border-radius:8px;background:var(--aura-color-accent-green);font:500 14px/20px 'PT Root UI',sans-serif;padding:2px 8px}
+.prototype .restaurant-info .times {margin-top:12px;gap:8px}
+.prototype .restaurant-info .times button {height:32px;padding:6px 12px;border-radius:24px;background:var(--aura-color-background-brand);color:var(--orange);font:500 16px/24px 'PT Root UI',sans-serif}
+
+/* Profile 127:3651. Labels/data are supplied by the existing account state. */
+.prototype .profile-intro {margin:12px 16px 0;gap:12px;padding:12px 12px 12px 16px;border-radius:16px;min-height:76px}
+.prototype .profile-intro>div {gap:2px;padding:3px 0}
+.prototype .profile-identity-icon,.prototype .profile-setting-icon {background:#f6f7f8;width:44px;height:44px;border-radius:12px}
+.prototype .profile-setting-icon img {filter:none}
+.prototype .profile-setting-list {padding:16px 12px 16px 16px;border-radius:16px;display:flex;flex-direction:column;gap:20px}
+.prototype .profile-setting {min-height:44px;padding:0 4px 0 0!important;gap:12px;border:0}
+.prototype .profile-setting b {font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .profile-setting small {font:500 12px/16px 'PT Root UI',sans-serif}
+.prototype .profile-setting-copy {padding:3px 0}
+.prototype .profile-setting>img:last-child {width:24px;height:24px}
+.prototype .account-scroll {padding-bottom:24px}
+.prototype .account-scroll:has(.profile-intro)>.flow-header {margin-bottom:0}
+.prototype .account-form-card {margin:16px 16px 0;gap:12px}
+.prototype .account-form-card .auth-ds-input {height:52px;min-height:52px;border-radius:16px;border-color:var(--aura-color-border-primary)}
+.prototype .preference-form .account-info-card {padding:16px;border-radius:20px;gap:24px}
+.prototype .preference-form .filter-switches>label {min-height:24px;border:0;padding:0}
+.prototype .preference-form>.primary {box-shadow:none}
+.prototype .support-question {background:white;border-radius:16px}
+.prototype .support-question summary {min-height:56px;padding:16px;font:700 16px/24px 'PT Root UI',sans-serif}
+.prototype .support-question p {font:500 14px/20px 'PT Root UI',sans-serif;color:var(--muted)}
+
+/* Planner 49:733 / 82:2561 / 82:2840. Preserve accordion transitions. */
+.prototype .hero-search-scroll {padding:0 16px 16px}
+.prototype .hero-search-scroll>.flow-header {padding:0;margin:0 0 16px}
+.prototype .hero-search-scroll>.booking-entry-header h1 {display:none}
+.prototype .hero-accordion {border-radius:16px;padding:16px}
+.prototype .hero-panel {margin-top:16px}
+.prototype .hero-section-title {align-items:center}
+.prototype .hero-visit-value {font-weight:var(--aura-type-body-med16-font-weight)}
+.prototype .hero-section-title>.hero-visit-value {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prototype .hero-time-grid {gap:4px}
+.prototype .hero-time-grid button {height:36px;border-radius:var(--aura-radius-10,10px);background:var(--ui-canvas)}
+.prototype .hero-custom-time {color:var(--aura-color-accent-blue);font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .hero-calendar {margin:0 -8px;padding:0 8px 8px}
+.prototype .calendar-month {padding:0 4px;margin-bottom:0;height:44px}
+.prototype .calendar-grid {margin:0 0 8px}
+.prototype .hero-search-footer>div:first-child {padding:8px 16px}
+.prototype .hero-search-footer .hero-secondary {background:white;box-shadow:var(--aura-shadow-forbtn)}
+
+/* Restaurant 98:895: content remains a scrollable dynamic restaurant view. */
+.prototype .restaurant-detail-photo {height:420px}
+.prototype .restaurant-detail-content {margin-top:-16px;gap:8px}
+.prototype .restaurant-basic {border-radius:20px}
+.prototype .restaurant-basic-copy {padding:12px 16px 0;gap:12px}
+.prototype .restaurant-detail-name {gap:8px}
+.prototype .restaurant-detail-name h1 {font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .restaurant-detail-name .rating {font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .restaurant-basic-copy>.muted {margin-top:0}
+.prototype .restaurant-detail-map {height:131px;border-radius:20px}
+.prototype .restaurant-basic {display:flex;flex-direction:column;gap:12px}
+.prototype .detail-hours {border-radius:16px;padding:16px}
+.prototype .detail-hours>div {gap:32px}
+.prototype .detail-hours p {font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .restaurant-menu {padding:12px 0 16px;border-radius:16px}
+.prototype .restaurant-menu h2 {font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .detail-menu-strip {gap:4px}
+.prototype .detail-reviews {border-radius:20px;padding:12px 16px 16px;gap:16px}
+.prototype .detail-feature-icon {width:16px;height:16px;flex:0 0 16px}
+.prototype .restaurant-detail-scroll {overscroll-behavior:contain;touch-action:pan-y}
+
+/* Account forms and authentication 147:27679 / 147:27835 / 135:24559. */
+.prototype .auth-ds-input {position:relative;display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--aura-color-border-primary);border-radius:16px;background:white;min-height:52px}
+.prototype .account-field-label {position:absolute;top:7px;left:12px;font:500 12px/16px 'PT Root UI',sans-serif;color:var(--muted);display:none;pointer-events:none}
+.prototype .auth-ds-input:has(input:not(:placeholder-shown)) .account-field-label,.prototype .auth-ds-input:focus-within .account-field-label {display:block}
+.prototype .auth-ds-input:has(input:not(:placeholder-shown)) input,.prototype .auth-ds-input:focus-within input {padding-top:12px}
+.prototype .auth-ds-input input {height:24px;min-width:0;width:100%;border:0;outline:0;box-shadow:none;background:transparent;color:var(--ink);font:500 16px/24px 'PT Root UI',sans-serif;box-sizing:content-box}
+.prototype .auth-ds-input:focus-within input::placeholder {color:transparent}
+.prototype .account-form-card {flex:1;margin-bottom:0;padding-bottom:0}
+.prototype .account-form-card>.primary {margin-top:auto;height:52px;min-height:52px;flex-shrink:0}
+.prototype .auth-page {display:flex;flex-direction:column}
+.prototype .auth-page>.flow-header {margin-bottom:24px}
+.prototype .auth-content {padding:0 16px 16px;gap:0;min-height:0;overflow-y:auto}
+.prototype .auth-content .auth-stage-main {display:flex;flex-direction:column;flex-shrink:0}
+.prototype .auth-content form {gap:16px;margin:0}
+.prototype .auth-content .auth-entry-actions {margin:0}
+.prototype .auth-content [data-email-form] {gap:16px}
+.prototype .auth-content .auth-divider {margin:32px 0 16px;min-height:23px;display:flex;align-items:center;gap:16px;font:500 14px/20px 'PT Root UI',sans-serif;color:var(--ink)}
+.prototype .auth-divider:before,.prototype .auth-divider:after {content:'';height:1px;flex:1;background:var(--aura-color-border-primary)}
+.prototype .auth-content .auth-social {gap:8px;display:flex}
+.prototype .auth-content .auth-social button {height:56px;flex:1;background:white;border-radius:12px;display:grid;place-items:center}
+.prototype .auth-social button img {width:auto;height:auto;max-width:24px;max-height:24px}
+.prototype .auth-legal-footer {margin-top:auto;padding-top:24px;display:flex;flex-direction:column;gap:16px;flex-shrink:0}
+.prototype .auth-legal-footer p,.prototype .auth-legal-footer .auth-terms {font:500 14px/20px 'PT Root UI',sans-serif;text-align:center;color:var(--muted);margin:0}
+.prototype .auth-legal-footer button {font:inherit;color:var(--orange)}
+.prototype .auth-code-heading {display:flex;flex-direction:column;gap:4px}
+.prototype .auth-code-heading h2 {font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .auth-code-heading p {font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .auth-change-email {font:inherit;color:inherit}
+.prototype .auth-page[data-step=code] [data-code-form] {margin-top:12px}
+.prototype .auth-content .otp-fields {display:flex;gap:12px;padding:0}
+.prototype .auth-content .otp-fields input {width:0;flex:1;height:52px;min-width:0;padding:14px 0;border:0;border-bottom:1px solid var(--aura-color-border-primary);border-radius:0;background:transparent;text-align:center;font:500 16px/24px 'PT Root UI',sans-serif;box-shadow:none}
+.prototype .auth-content .otp-fields input:focus {border-bottom-color:var(--aura-color-accent-blue);outline:0}
+.prototype .auth-content .auth-verify {display:none}
+.prototype [data-code-form]:has(.flow-error:not(:empty)) .auth-verify {display:block}
+.prototype .auth-content .auth-resend {margin-top:32px;background:white!important;min-height:52px;color:var(--ink)!important;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .auth-content .auth-resend:disabled {background:white!important;color:#b5b7ba!important}
+.prototype .auth-resend:disabled .auth-resend-ready,.prototype .auth-resend:not(:disabled) [data-resend-time] {display:none}
+.prototype .auth-page[data-step=code] .auth-divider {margin-top:40px}
+.prototype .auth-page[data-step=name]>.flow-header {margin-bottom:16px}
+.prototype .auth-page[data-step=name] .auth-content>h1 {display:none}
+.prototype .auth-page[data-step=name] [data-name-form] {flex:1;gap:12px}
+.prototype .auth-page[data-step=name] [data-name-form]>.primary {margin-top:auto}
+.prototype .auth-page[data-step=preferences] .auth-content {gap:16px}
+.prototype .auth-page[data-step=preferences] .auth-content h1 {font:700 20px/24px 'PT Root UI',sans-serif;text-align:left}
+.prototype .auth-preferences {padding:16px!important;border-radius:20px;gap:24px;display:flex;flex-direction:column}
+.prototype .auth-preferences>label {min-height:24px;padding:0;border:0}
+
+/* Source landing artwork is used only in its original decorative roles. */
+@font-face {font-family:'SF Pro';src:local('SF Pro Heavy'),local('SF Pro Text Heavy');font-weight:860;font-style:normal}
+.prototype .auth-page[data-step=entry] {background:#f5f7f9 url('./assets/figma-mobile/10897.png') center calc(var(--system-top) - 52px)/100% 351px no-repeat}
+.prototype .auth-page[data-step=entry]>.flow-header {margin:0}
+.prototype .auth-page[data-step=entry]>.flow-header img {filter:brightness(0) invert(1)}
+.prototype .auth-page[data-step=entry] .auth-content {display:contents}
+.prototype .auth-entry-hero {height:231px;flex:0 0 231px;padding:16px 16px 39px;display:flex;flex-direction:column;gap:8px}
+.prototype .auth-entry-hero h1 {font:860 28px/32px 'SF Pro',-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-.5px;color:white;text-align:left;margin:0}
+.prototype .auth-entry-tiles {display:flex;align-items:center}
+.prototype .auth-entry-tiles>span {position:relative;display:grid;place-items:center;width:40px;height:40px;flex:0 0 40px;border-radius:12px;background:white;border:1px solid #69abf9;margin-right:-8px}
+.prototype .auth-entry-tiles img {max-width:32px;max-height:32px;object-fit:contain}
+.prototype .auth-entry-panel {position:relative;background:var(--ui-canvas);border-radius:24px 24px 0 0;padding:24px 16px 16px;display:flex;flex:1;flex-direction:column;min-height:380px}
+.prototype .auth-entry-panel h2 {font:700 20px/24px 'PT Root UI',sans-serif;margin-bottom:24px}
+.prototype .auth-entry-options {display:flex;flex-direction:column;gap:12px}
+.prototype .auth-entry-options button {display:flex;align-items:center;gap:12px;background:white;border-radius:12px;padding:12px;height:56px;flex-shrink:0;text-align:left;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .auth-entry-options button>img,.prototype .auth-entry-social-icon {width:24px;height:24px;display:grid;place-items:center;flex:0 0 24px}
+.prototype .auth-entry-social-icon img {max-width:24px;max-height:24px;width:auto;height:auto}
+.prototype .auth-entry-signup {padding-top:24px;margin-top:auto!important;color:var(--muted);font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .auth-entry-signup button {color:var(--orange);font:inherit}
+
+/* Booking 128:1085: the segment is 52px, with 44px active target. */
+.prototype .booking-tabs {height:52px;margin:8px 16px 0;padding:4px;border-radius:16px;gap:0;background:white}
+.prototype .booking-tabs button {height:44px;min-height:44px;padding:10px 0;border-radius:12px;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .account-page[data-tab=bookings] .flow-empty {padding:0 16px;gap:0;min-height:344px}
+.prototype .account-page[data-tab=bookings] .flow-empty>img {width:144px;height:144px}
+.prototype .account-page[data-tab=bookings] .flow-empty h2 {margin-top:0}
+.prototype .account-page[data-tab=bookings] .flow-empty p {margin-top:4px;padding:0 16px;color:var(--ink)}
+.prototype .account-page[data-tab=bookings] .flow-empty>.primary {height:52px;min-height:52px;align-self:stretch;margin-top:40px;border-radius:16px}
+.prototype .booking-header-tools button {border-radius:100px;background:white}
+
+/* Updated account states. The list content and selections stay account-scoped. */
+.prototype .guest-profile-card {margin:12px 16px 0;padding:16px;flex-shrink:0}
+.prototype .guest-profile-card .flow-empty {padding:0;gap:0;min-height:0}
+.prototype .guest-profile-card .flow-empty>img {width:120px;height:120px}
+.prototype .guest-profile-card .flow-empty h2 {margin-top:8px}
+.prototype .guest-profile-card .flow-empty p {color:var(--ink);margin-top:4px;padding:0 12px}
+.prototype .guest-profile-card .flow-empty>.primary {width:100%;height:52px;min-height:52px;margin-top:24px;border-radius:16px}
+.prototype .settings-content {padding-top:16px;gap:24px}
+.prototype .settings-content section {display:flex;flex-direction:column;gap:12px}
+.prototype .settings-content h2 {font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .profile-settings-card {display:flex;flex-direction:column;gap:24px;background:white;border-radius:16px;padding:16px}
+.prototype .profile-simple-row,.prototype .profile-toggle-row {min-height:24px;display:flex;align-items:center;gap:12px;text-align:left;width:100%;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-simple-row>span,.prototype .profile-toggle-row>span:first-child {flex:1;min-width:0}
+.prototype .profile-simple-row>img {width:24px;height:24px}
+.prototype .profile-toggle-row {position:relative}
+.prototype .profile-toggle-row>input {position:absolute;width:52px;height:24px;right:0;margin:0;opacity:0;z-index:2;cursor:pointer}
+.prototype .profile-toggle-row .switch-art {position:relative;display:block;width:52px;height:24px;flex:0 0 52px}
+.prototype .profile-toggle-row .switch-art>.off,.prototype .profile-toggle-row .switch-art>.on {position:absolute;inset:0;width:52px;height:24px}
+.prototype .profile-toggle-row .switch-art>.on {display:none}
+.prototype .profile-toggle-row .switch-art>.switch-thumb {position:absolute;top:2px;left:2px;width:20px;height:20px}
+.prototype .profile-toggle-row>input:checked+.switch-art>.off {display:none}
+.prototype .profile-toggle-row>input:checked+.switch-art>.on {display:block}
+.prototype .profile-toggle-row>input:checked+.switch-art>.switch-thumb {left:30px}
+.prototype .profile-toggle-row:has(input:focus-visible) .switch-art {outline:2px solid var(--aura-color-accent-blue);outline-offset:3px;border-radius:24px}
+.prototype .profile-actions {padding:16px 16px 0;display:flex;flex-direction:column;gap:8px;flex-shrink:0;margin-top:auto}
+.prototype .profile-actions>button,.prototype .profile-actions>a {height:52px;min-height:52px;border-radius:16px;width:100%;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font:700 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-actions>.hero-secondary {background:white;box-shadow:var(--aura-shadow-forbtn)}
+.prototype .account-page[data-view=settings] .account-scroll {padding-bottom:8px}
+.prototype .profile-language {flex:1;padding-top:16px;gap:16px}
+.prototype .profile-language-options {display:flex;flex-direction:column;gap:0}
+.prototype .profile-language-options>label {display:flex;align-items:center;gap:12px;min-height:48px;position:relative}
+.prototype .profile-language-options>label>span:first-child {flex:1}
+.prototype .profile-language-options input {position:absolute;right:0;width:24px;height:24px;opacity:0;margin:0;z-index:1;cursor:pointer}
+.prototype .profile-radio {display:block;width:24px;height:24px;flex:0 0 24px;position:relative}
+.prototype .profile-radio img {position:absolute;inset:0;width:24px;height:24px}
+.prototype .profile-radio img:last-child {display:none}
+.prototype input:checked+.profile-radio img:first-child {display:none}
+.prototype input:checked+.profile-radio img:last-child {display:block}
+.prototype .profile-language>.primary {margin-top:auto;height:52px;min-height:52px;border-radius:16px}
+.prototype .profile-document {padding-top:16px;gap:16px}
+.prototype .profile-document h2 {font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .profile-document p {font:500 16px/24px 'PT Root UI',sans-serif;white-space:pre-wrap}
+.prototype .profile-payment-list {padding-top:16px;gap:8px}
+.prototype .payment-method-image {width:44px;height:44px;flex:0 0 44px}
+.prototype .payment-method-image img {width:44px;height:44px;object-fit:contain;border-radius:12px}
+.prototype .profile-payment-copy {flex:1;display:flex;flex-direction:column;gap:2px;padding:3px 0;min-width:0}
+.prototype .profile-payment-copy b {font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .profile-payment-copy small {font:500 12px/16px 'PT Root UI',sans-serif;color:var(--muted)}
+.prototype .profile-actions img {width:20px;height:20px}
+.prototype .profile-payment-empty {gap:0;min-height:344px}
+.prototype .profile-payment-empty img {width:144px;height:144px}
+.prototype .profile-payment-empty p {margin-top:4px;color:var(--ink);padding:0 16px}
+.prototype .profile-payment-empty>.primary {width:100%;height:52px;margin-top:40px;border-radius:16px}
+.prototype .support-profile {padding-top:8px;padding-bottom:24px;gap:16px}
+.prototype .support-question summary {padding:16px}
+.prototype .support-question p {padding:0 16px 16px}
+
+/* Payment sheets 99:2206 / 98:1710 and confirmations 104:22281. */
+.prototype :is(.profile-card-sheet,.profile-method-sheet,.profile-confirm-sheet) {position:relative;background:white;border-radius:20px 20px 0 0;width:100%;max-height:calc(100% - 24px);overflow-y:auto;padding:8px 16px 0;overscroll-behavior:contain}
+.prototype :is(.profile-card-sheet,.profile-method-sheet,.profile-confirm-sheet)>.filter-handle {width:50px;height:6px;border-radius:40px;background:#c8ccd0;margin:0 auto 24px;flex:none}
+.prototype :is(.profile-card-sheet,.profile-method-sheet,.profile-confirm-sheet) h2{font:700 24px/32px 'PT Root UI',sans-serif;margin:0}
+.prototype .profile-card-sheet>h2 {margin-bottom:16px}
+.prototype [data-profile-card] {display:flex;flex-direction:column;gap:24px;padding-bottom:8px}
+.prototype [data-profile-card]>section {display:flex;flex-direction:column;gap:8px}
+.prototype [data-profile-card] h3 {font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-card-input {min-width:0;height:52px;min-height:52px;border:1px solid var(--aura-color-border-primary);border-radius:16px;padding:6px 12px;display:flex;flex-direction:column;justify-content:center;background:white;text-align:left}
+.prototype .profile-card-input>span {font:500 12px/16px 'PT Root UI',sans-serif;color:var(--muted)}
+.prototype .profile-card-input input,.prototype .profile-card-input b {height:24px;min-width:0;width:100%;padding:0;border:0;outline:0;background:transparent;font:500 16px/24px 'PT Root UI',sans-serif;color:var(--ink)}
+.prototype .profile-card-input input::placeholder {color:#b5b7ba;opacity:1}
+.prototype .profile-card-input:focus-within {border-color:var(--aura-color-accent-blue)}
+.prototype .profile-card-pair {display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.prototype .profile-card-country {position:relative;width:100%;padding-right:44px!important}
+.prototype .profile-card-country>img {position:absolute;right:12px;top:14px;width:24px;height:24px;rotate:90deg}
+.prototype [data-profile-card] .flow-error:empty {display:none}
+.prototype [data-profile-card]>.primary {height:52px;min-height:52px;margin-top:8px;border-radius:16px}
+.prototype [data-profile-card]>.primary:disabled {background:#ebebeb!important;color:#b5b7ba!important}
+.prototype .profile-confirm-copy {display:flex;flex-direction:column;gap:8px}
+.prototype .profile-confirm-copy p {font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-confirm-sheet>.notice-actions {display:flex;flex-direction:column;gap:8px;margin:24px 0 8px}
+.prototype .profile-confirm-sheet>.notice-actions>button {height:52px;border-radius:16px;width:100%}
+.prototype .profile-confirm-sheet .hero-secondary {background:white;box-shadow:var(--aura-shadow-forbtn)}
+.prototype .payment-method-choices {display:flex;flex-direction:column;gap:8px;margin:24px 0 8px}
+.prototype .payment-method-choices button {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;border-radius:16px;background:var(--ui-canvas);width:100%;text-align:left}
+.prototype .payment-method-choices img {width:24px;height:24px}
+.prototype .profile-country-picker {position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;background:white;padding:16px;border-radius:20px 20px 0 0;min-height:100%}
+.prototype .profile-country-picker>header {display:flex;gap:4px;align-items:center;flex-shrink:0;margin-bottom:16px}
+.prototype .profile-country-picker>header h2 {flex:1;font-size:20px;line-height:24px}
+.prototype .profile-country-picker>header button {min-width:44px;min-height:44px;font:700 14px/20px 'PT Root UI',sans-serif}
+.prototype .profile-country-picker>header img {width:24px;height:24px}
+.prototype .profile-country-search {border:1px solid var(--aura-color-border-primary);border-radius:16px;height:52px;min-height:52px;display:flex;align-items:center;padding:12px;gap:12px}
+.prototype .profile-country-search img {width:24px;height:24px}
+.prototype .profile-country-search input {width:100%;min-width:0;border:0;outline:0;background:transparent;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-country-results {flex:1;min-height:0;overflow-y:auto;margin:8px 0 16px}
+.prototype .profile-country-results>label {display:flex;gap:12px;align-items:center;justify-content:space-between;height:46px}
+.prototype .profile-country-results>label[hidden] {display:none}
+.prototype .profile-country-results input {accent-color:var(--orange);width:20px;height:20px}
+.prototype .profile-country-picker>.primary {height:52px;min-height:52px;border-radius:16px;flex-shrink:0}
+.prototype .account-page:not([data-view=main]) {bottom:0;z-index:15}
+.prototype .screen:has(>.account-page:not([data-view=main]))>.tabs {visibility:hidden;pointer-events:none}
+.prototype .account-page:not([data-view=main]) .account-scroll {padding-bottom:calc(8px + var(--system-bottom))}
+.prototype .auth-page[data-step=preferences]>.flow-header {margin-bottom:16px}
+.prototype .auth-page[data-step=preferences] [data-onboarding-preferences] {flex:1;gap:16px}
+.prototype .auth-page[data-step=preferences] [data-onboarding-preferences]>.primary {margin-top:auto}
+.prototype .auth-ds-input {height:52px;padding:5px 12px}
+.prototype .auth-ds-input input {box-sizing:border-box}
+.prototype .auth-ds-input:has(input:not(:placeholder-shown)) input,.prototype .auth-ds-input:focus-within input {height:40px;padding-top:16px}
+.prototype.figma-frame :is(.account-page,.auth-page,.hero-search-page,.booking-flow-page,.reviews-page,.favorites-page,.search-page)>.status {display:flex}
+.prototype .profile-setting {height:44px;min-height:44px!important}
+.prototype .auth-entry-social-icon>img {width:20px;height:20px;object-fit:contain;display:block}
+.prototype .auth-entry-options .auth-provider-icon[data-provider=Apple] img {width:18px;height:21px}
+.prototype .auth-entry-options .auth-provider-icon[data-provider=Google] img {width:18px;height:18px}
+.prototype .auth-entry-tiles img {width:32px;height:32px;object-fit:contain;display:block}
+
+/* B2C Booking: populated Active 135:10051 and History 135:10194. */
+.prototype .booking-list {gap:24px;padding-top:24px;background:var(--aura-color-background-primary);border-radius:var(--aura-radius-24,24px)}
+.prototype .booking-tabs+.booking-list {margin-top:var(--aura-spacing-8,8px);padding-top:var(--aura-spacing-16,16px)}
+.prototype .booking-card-wrap {background:transparent;overflow:visible;border-radius:0}
+.prototype .booking-card-date {font:500 14px/20px 'PT Root UI',sans-serif;color:var(--muted);margin:0 0 8px}
+.prototype .figma-booking-card {border-radius:16px;background:white;height:108px;padding:0;gap:12px}
+.prototype .figma-booking-card>.booking-card-copy {padding:12px 12px 12px 0;height:108px;justify-content:space-between}
+.prototype .figma-booking-card b {font:700 20px/24px 'PT Root UI',sans-serif;color:var(--ink)}
+.prototype .figma-booking-card .booking-card-data {gap:4px}
+.prototype .figma-booking-card .booking-venue {font:500 14px/20px 'PT Root UI',sans-serif;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prototype .figma-booking-card .semantic-status {align-self:flex-start;border-radius:4px;padding:2px 6px;font:500 12px/16px 'PT Root UI',sans-serif;margin:0}
+.prototype .semantic-status.confirmed {background:#edfff0;color:#00c62a}
+.prototype .semantic-status.cancelled {background:#f5f5f5;color:#7d7e7f}
+.prototype .semantic-status.missed {background:#fff1f0;color:#f12727}
+.prototype .semantic-status.completed {background:#ebf6ff;color:#2072eb}
+/* Booking detail source 135:14227; live refund/replacement facts remain intact. */
+.prototype .account-page[data-view=booking] .account-content {padding-top:20px}
+.prototype .booking-detail-card {padding:16px;border-radius:24px;background:white;gap:16px}
+.prototype .booking-detail-card>.notice-restaurant {min-height:52px;padding:0;gap:12px}
+.prototype .booking-detail-card>.notice-restaurant>img:first-child {width:52px;height:52px;border-radius:12px}
+.prototype .booking-facts>.fact-primary {padding:12px;background:var(--ui-canvas);border-radius:12px;gap:4px}
+.prototype .booking-facts>.fact-primary>dt {font:500 14px/20px 'PT Root UI',sans-serif;color:var(--muted)}
+.prototype .booking-facts>.fact-primary>dd {font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .booking-facts>div:not(.fact-primary) {min-height:45px;padding:12px 0;border-bottom:1px solid #f6f7f8;font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .booking-detail-card .booking-policy {padding:12px;border-radius:12px;background:var(--ui-canvas);color:var(--muted);font:500 16px/24px 'PT Root UI',sans-serif}
+
+/* Filter panel 135:5566 and nested choices 125:4285/125:4906. */
+.prototype .filter-sheet {position:absolute;inset:0;width:100%;height:100%;max-height:100%;border-radius:0;padding:0;background:white;display:flex;flex-direction:column;overflow:hidden}
+.prototype .filter-sheet>.status {display:none;flex:none}
+.prototype.figma-frame .filter-sheet>.status,.prototype.figma-frame .filter-subpage>.status {display:flex}
+.prototype .filter-title {display:flex;align-items:center;gap:4px;padding:0 16px;min-height:44px;flex-shrink:0}
+.prototype .filter-title h2{flex:1;font:700 24px/32px 'PT Root UI',sans-serif;text-align:left}
+.prototype .filter-title button {height:44px;min-width:44px;font:700 16px/24px 'PT Root UI',sans-serif}
+.prototype .filter-title button img {width:24px;height:24px}
+.prototype .filter-form {display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden}
+.prototype .filter-fields {display:flex;flex-direction:column;gap:32px;padding:16px;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.prototype #restaurant-refine-heading {font-size:20px;line-height:24px}
+.prototype :is(.filter-sheet,.filter-subpage) {background:var(--aura-color-background-secondary)}
+.prototype :is(.filter-sheet,.filter-subpage) > .filter-title {
+  background:var(--aura-color-background-primary);
+  border-radius:0 0 var(--aura-radius-24) var(--aura-radius-24);
+}
+.prototype :is(.filter-sheet,.filter-subpage) > .status,
+.prototype .filter-subpage :is(.filter-choice-search,.filter-choice-list,.filter-choice-footer) {
+  background:var(--aura-color-background-primary);
+}
+.prototype .filter-sheet .filter-fields {gap:var(--aura-spacing-8);margin-top:var(--aura-spacing-8);padding:0 0 4px}
+.prototype :is(.filter-sort-section,.filter-options-section) {
+  flex:none;
+  padding:var(--aura-spacing-16);
+  border-radius:var(--aura-radius-24);
+  background:var(--aura-color-background-primary);
+}
+.prototype .filter-options-section {display:flex;flex-direction:column;gap:32px}
+.prototype #filter-options-heading {margin:0 0 -16px;font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .filter-sort {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  width:100%;
+  min-height:44px;
+  padding:0;
+  text-align:left;
+  font:700 20px/24px 'PT Root UI',sans-serif;
+}
+.prototype .filter-sort-copy {display:flex;flex-direction:column}
+.prototype .filter-sort img {width:24px;height:24px;rotate:-90deg}
+.prototype .filter-sort-value {color:var(--aura-color-text-secondary);font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .filter-choice-list.filter-sort-list {margin-top:var(--aura-spacing-8);padding-inline:0;border-radius:var(--aura-radius-24)}
+.prototype .booking-option-sheet:has(>.sort-radio-list) {padding-inline:0}
+.prototype .booking-option-sheet:has(>.sort-radio-list)>h2 {padding-inline:var(--aura-spacing-16)}
+.prototype .sort-radio-list label {padding-inline:var(--aura-spacing-16)}
+.prototype .sort-radio-list .booking-radio-art {order:1;margin-inline-start:auto}
+.prototype .filter-options-section>.filter-field {display:flex;flex-direction:row;align-items:center;justify-content:space-between;min-height:30px;font:700 16px/24px 'PT Root UI',sans-serif;position:relative}
+.prototype .filter-options-section>.filter-field+.filter-field {margin-top:-16px}
+.prototype .filter-options-section>.filter-switches {gap:0}
+.prototype .filter-fields .ds-select {position:static;flex:1;display:flex;justify-content:flex-end}
+.prototype .filter-fields .ds-select-trigger {position:absolute;inset:0;min-height:30px;height:30px;width:100%;border:0!important;background:transparent!important;padding:0!important;justify-content:flex-end}
+.prototype .filter-fields .ds-select-trigger span {display:none}
+.prototype .filter-fields .ds-select-trigger img {width:24px;height:24px;rotate:-90deg}
+.prototype .filter-fields legend {font:700 16px/24px 'PT Root UI',sans-serif;margin-bottom:8px;padding:0}
+.prototype .filter-fields fieldset:has(.rating-options) legend {margin-bottom:12px}
+.prototype .filter-fields .filter-switches>label {padding-block:var(--aura-spacing-12);border-top:0}
+.prototype .filter-fields .filter-switches>label:first-child {padding-block-start:0}
+.prototype .filter-fields .filter-switches>label:last-child {padding-block-end:0}
+.prototype .price-fields {gap:8px}
+.prototype .price-fields input {height:52px;border:1px solid #c8ccd0;border-radius:16px;padding:12px;background:white;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .rating-options {gap:8px}
+.prototype .rating-options button {height:32px;min-width:34px;padding:6px 8px;border-radius:var(--aura-radius-10,10px);background:#f5f7f9;font:500 16px/20px 'PT Root UI',sans-serif}
+.prototype .rating-options button[aria-pressed=true] {background:#2f3337;color:white}
+.prototype .filter-footer {padding:8px 16px calc(8px + var(--system-bottom));flex-shrink:0;background:white}
+.prototype .filter-footer .filter-apply {height:52px;border-radius:16px;width:100%}
+.prototype .filter-subpage {position:absolute;inset:0;background:white;z-index:4;display:flex;flex-direction:column}
+.prototype .filter-subpage>.status {display:none;flex-shrink:0}
+.prototype .filter-choice-search {margin:16px 16px 0;display:flex;align-items:center;gap:12px;border:1px solid #c8ccd0;border-radius:16px;padding:12px;height:52px;flex-shrink:0}
+.prototype .filter-choice-search img {width:24px;height:24px}
+.prototype .filter-choice-search input {border:0;outline:0;min-width:0;width:100%;font:500 16px/24px 'PT Root UI',sans-serif;background:transparent}
+.prototype .filter-choice-chip {padding:0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.prototype .filter-choice-chip button {height:32px;padding:6px 12px;border-radius:var(--aura-radius-10,10px);background:#fff1f0;color:var(--orange);font:500 16px/20px 'PT Root UI',sans-serif}
+.prototype .filter-choice-list {padding:var(--top-bar-surface-gap,8px) 18px 12px 16px;flex:1;min-height:0;overflow-y:auto}
+.prototype .filter-choice-list [data-choice-label] {display:flex;align-items:center;gap:12px;height:46px;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .filter-choice-list [data-choice-label][hidden] {display:none}
+.prototype .filter-choice-list [data-choice-label] span {flex:1}
+.prototype .filter-choice-list [data-choice-label] input {appearance:none;width:20px;height:20px;margin:0;border:2px solid #c8ccd0;border-radius:4px;background:white}
+.prototype .filter-choice-list [data-choice-label] input:checked {border:0;background:transparent url('./assets/figma/94-53/149a5.svg') center/20px 20px no-repeat}
+.prototype .filter-choice-list [data-choice-label] input:focus-visible {outline:2px solid var(--blue);outline-offset:3px}
+.prototype .filter-choice-footer {padding:8px 16px 0;flex-shrink:0}
+.prototype .filter-choice-footer>.primary {height:52px;width:100%;border-radius:16px}
+
+/* Wheel picker 326:4508: five 40px rows and fixed bottom actions. */
+.prototype .hero-time-sheet {padding-top:8px;border-radius:24px 24px 0 0;background:white;max-height:calc(100% - 24px)}
+.prototype .hero-time-sheet>.filter-handle {width:50px;height:6px;border-radius:40px;margin:0 auto 24px;background:#c8ccd0}
+.prototype .hero-time-sheet>h2 {font:700 20px/24px 'PT Root UI',sans-serif;text-align:center;margin:0 16px 16px}
+.prototype .hero-drum {height:200px;margin:0 16px 48px;border-radius:12px}
+.prototype .time-wheel {height:200px;scroll-padding-block:80px}
+.prototype .time-wheel button {height:40px;font-family:'PT Root UI',sans-serif}
+.prototype .hero-time-actions {gap:8px;padding:8px 16px}
+.prototype .hero-time-actions>button {height:52px;border-radius:16px}
+.prototype .hero-time-actions>.hero-secondary {background:white;box-shadow:var(--aura-shadow-forbtn)}
+.prototype .booking-flow-page:has(:is(.floor-view,.booking-empty)) {background:var(--aura-color-background-secondary)}
+.prototype .booking-flow-page:has(.floor-view)>.flow-header {height:44px;padding:0 16px}
+.prototype .booking-flow-page:has(.floor-view)>.flow-header h1 {font:700 20px/24px 'PT Root UI',sans-serif;text-align:left}
+
+.prototype .booking-floors .aura-component {width:100%;min-width:0}
+.prototype .booking-floors [role="tab"] {padding-inline:8px;cursor:pointer}
+.prototype .guest-profile-card {padding:0 16px 16px}
+.prototype .guest-profile-card .flow-empty>img {width:144px;height:144px}
+.prototype .guest-profile-card .flow-empty h2 {margin-top:0}
+.prototype .guest-profile-card .flow-empty p {padding:0 16px}
+
+/* B2C photo viewer 101:1442. The gallery and swipe controller stay live. */
+.prototype .photo-viewer {background:#161617;color:white}
+.prototype .photo-viewer .indicator {background:white}
+.prototype .photo-viewer .restaurant-photo-track .viewer-image-slot>img {object-fit:cover;height:420px;max-height:100%}
+/* City sheet 83:2764, with the existing live city list and keyboard sizing. */
+.prototype .city-list>.city-list-heading {margin:var(--top-bar-surface-gap,8px) 0 12px;font:700 16px/24px 'PT Root UI',sans-serif}
+.prototype .city-row small {margin-top:2px}
+.prototype .city-skeleton {background:#f5f7f9;border-radius:16px}
+/* Planner booking edit 282:3316: reuse the existing date/time/guest controls. */
+.prototype .booking-details-sheet {position:absolute;inset:0;max-height:100%;height:100%;padding:0;border-radius:0;background:var(--ui-canvas);display:flex;flex-direction:column;overflow:hidden}
+.prototype .booking-details-sheet>.status {display:none;flex-shrink:0}
+.prototype.figma-frame .booking-details-sheet>.status {display:flex}
+.prototype .booking-details-body {padding:16px;gap:8px;flex:1;min-height:0;overflow:auto}
+.prototype .booking-details-body .booking-select {background:white;border-radius:16px;flex-shrink:0;padding:16px}
+.prototype .booking-details-body .ds-select-trigger {padding:0!important;height:24px;min-height:24px;border:0!important;background:transparent!important;color:var(--ink)!important}
+.prototype .booking-details-body .ds-select-trigger {font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .booking-details-body .ds-select-trigger b {font-weight:700}
+.prototype .booking-details-body .ds-select-trigger>.hero-visit-value {font-weight:var(--aura-type-body-med16-font-weight)}
+.prototype .booking-details-body .ds-select-trigger>.hero-visit-placeholder {color:var(--muted)}
+.prototype .booking-details-body .ds-select-trigger[aria-expanded=true] b{font-size:24px;line-height:32px}
+.prototype .booking-details-body .ds-select-trigger[aria-expanded=true] {height:32px}
+.prototype .booking-details-body .booking-options {padding:8px 0 0;margin:0;box-shadow:none}
+.prototype .booking-details-body .hero-calendar {padding:0;margin:0}
+.prototype .booking-details-body .calendar-grid {margin-bottom:0}
+.prototype .booking-modal-footer {flex-shrink:0}
+.prototype .booking-modal-footer .hero-bottom {height:var(--system-bottom);min-height:var(--system-bottom)}
+.prototype .booking-modal-footer {background:var(--ui-canvas)}
+.prototype .booking-modal-footer .hero-time-actions {padding:8px 16px;gap:8px}
+.prototype .booking-modal-footer .hero-time-actions>button {height:56px;flex:1;border-radius:16px}
+/* Favorite filter entry 91:1688; existing extra filter shortcuts remain usable. */
+.prototype .favorites-scroll>h1 {height:44px;display:flex;align-items:center;margin-bottom:16px}
+.prototype .favorites-filter {position:absolute;top:calc(var(--system-top) + 2px);right:16px;width:44px;height:44px;display:grid;place-items:center;border-radius:32px;background:white}
+.prototype .favorites-filter>img {width:24px;height:24px}
+/* User decision: retain the original 15-table inventory and positions.
+   Apply B2C plan materials without changing capacities or availability. */
+.prototype .floor-view {background:var(--aura-color-background-secondary)}
+.prototype .booking-flow-page:has(>.floor-view) {--bottom-panel-gap:var(--aura-spacing-8,8px)}
+.prototype .booking-flow-page:has(>.floor-view)>.booking-floors {margin-bottom:0}
+.prototype .booking-flow-page>.floor-view {margin:8px 0;min-width:0;border-radius:24px;overflow:hidden;isolation:isolate}
+.prototype .booking-flow-page .floor-viewport {background:var(--aura-color-background-primary)}
+.prototype .booking-flow-page:has(:is(.floor-view,.booking-empty)) .booking-plan-footer {background:var(--aura-color-background-primary)}
+.prototype .floor-zoom {z-index:1}
+.prototype .floor-zoom button {
+  background:var(--aura-color-background-primary,#fff);
+  color:var(--aura-color-text-primary,#2f3337);
+}
+.prototype .floor-zoom button:disabled {color:var(--aura-color-text-disabled)}
+.prototype .floor-zoom-icon {
+  width:24px;
+  height:24px;
+  background:currentColor;
+  mask:var(--floor-zoom-icon) center / contain no-repeat;
+}
+.prototype [data-floor-zoom="1"] {--floor-zoom-icon:url('./assets/prototype/f96f8.svg')}
+.prototype [data-floor-zoom="-1"] {--floor-zoom-icon:url('./assets/prototype/21f75.svg')}
+.prototype .booking-floor {--floor-wall-inset:var(--aura-spacing-16)}
+.prototype .floor-wall {inset-block-start:var(--floor-wall-inset);inset-inline-start:var(--floor-wall-inset);border-color:#d1d1d1}
+.prototype .floor-windows {inset:calc(var(--floor-wall-inset) - 1px) auto auto 30px;display:flex;gap:39px;width:auto;border:0;background:none}
+.prototype .floor-windows span {width:200px;height:7px;background:white;border-block:1px solid #d1d1d1}
+.prototype .floor-bar {background:rgb(0 0 0 / 5%)}
+.prototype .floor-kitchen {background:rgb(0 0 0 / 5%)}
+.prototype .floor-entrance {background:white}
+.prototype .floor-table.available .tabletop {background:#ff8448;color:#2f3337}
+.prototype .floor-table.occupied .tabletop,.prototype .floor-table.capacity .tabletop {
+  box-sizing:border-box;
+  background:#f5f5f5;
+  border:1px solid #d9d9d9;
+  color:#76797f;
+  line-height:42px;
+}
+.prototype .booking-floor:has(> .floor-table.selected) > .floor-table:not(.selected) {opacity:.5}
+.prototype .floor-table.selected .tabletop {outline:none}
+.prototype .floor-table.selected::after {
+  content:'';
+  position:absolute;
+  box-sizing:border-box;
+  width:112px;
+  height:112px;
+  left:50%;
+  top:40px;
+  transform:translate(-50%,-50%);
+  border:2px solid var(--aura-color-background-primary-invert,#2f3337);
+  border-radius:12px;
+  pointer-events:none;
+}
+.prototype .floor-table .chair {border:0;border-radius:6.614px;background:#4781e6}
+.prototype .floor-table .chair:before {display:none}
+.prototype .floor-table.occupied .chair,.prototype .floor-table.capacity .chair {background:#efefef}
+
+/* User correction 2026-12-05: shared page-header geometry and tab corners.
+   A normal page starts its 44px toolbar immediately below the system safe area.
+   Titles start at x16, or x64 after the existing 44px back button and 4px gap.
+   Hero copy, restaurant content headings and sheet titles keep their own roles. */
+.prototype {--page-header-height:44px;--page-header-inset:16px}
+.prototype .tabs {border-top-left-radius:24px;border-top-right-radius:24px}
+.prototype .screen :is(.flow-header,.notice-header,.filter-title) {height:var(--page-header-height);min-height:var(--page-header-height);padding:0 var(--page-header-inset);margin-top:0;gap:4px;display:flex;align-items:center;flex-shrink:0}
+.prototype .screen :is(.flow-header,.notice-header)>h1,
+.prototype .screen .filter-title>h2 {margin:0;min-width:0;font:700 20px/24px 'PT Root UI',sans-serif;text-align:left;flex:1}
+.prototype .screen :is(.flow-header,.notice-header)>button {height:44px;width:44px;flex-shrink:0}
+.prototype .screen .hero-search-scroll>.flow-header {padding-inline:0}
+.prototype .screen .favorites-scroll,.prototype .screen .collection-scroll {padding-top:0}
+.prototype .screen .favorites-scroll>h1 {height:44px;min-height:44px;margin-top:0;display:flex;align-items:center;font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .screen .collection-title {height:44px;min-height:44px;margin-top:0;gap:4px;align-items:center}
+.prototype .screen .favorites-filter {top:calc(var(--system-top) + env(safe-area-inset-top,0px))}
+.prototype.figma-frame .screen .favorites-filter {top:var(--system-top)}
+.prototype .screen :is(.account-page,.favorites-page,.collection-page,.notifications-page,.reviews-page,.booking-flow-page,.auth-page,.hero-search-page,.filter-sheet,.filter-subpage,.booking-details-sheet) {padding-top:env(safe-area-inset-top,0px)}
+.prototype.figma-frame .screen :is(.account-page,.favorites-page,.collection-page,.notifications-page,.reviews-page,.booking-flow-page,.auth-page,.hero-search-page,.filter-sheet,.filter-subpage,.booking-details-sheet) {padding-top:0}
+.prototype.figma-frame :is(.account-page,.favorites-page,.collection-page,.notifications-page,.reviews-page,.booking-flow-page,.auth-page,.hero-search-page,.filter-sheet,.filter-subpage,.booking-details-sheet,.menu-viewer)>.status {display:flex;flex-shrink:0;height:52px}
+.prototype .modal-host :is(.flow-header,.filter-title) {height:44px;min-height:44px;padding:0 16px;gap:4px;display:flex;align-items:center;flex-shrink:0}
+.prototype .modal-host :is(.flow-header,.filter-title)>:is(h1,h2){margin:0;min-width:0;font:700 24px/32px 'PT Root UI',sans-serif;text-align:left;flex:1}
+.prototype .modal-host :is(.filter-sheet,.filter-subpage,.booking-details-sheet) {padding-top:env(safe-area-inset-top,0px)}
+.prototype.figma-frame .modal-host :is(.filter-sheet,.filter-subpage,.booking-details-sheet) {padding-top:0}
+.prototype .screen .menu-viewer>header {height:44px;min-height:44px;padding:0 16px;gap:4px;display:flex;align-items:center;flex-shrink:0}
+.prototype .screen .menu-viewer>header>h1 {font:700 20px/24px 'PT Root UI',sans-serif;margin:0;text-align:left}
+
+/* User correction: actual Aura list item, modal top 104:22909 and always-visible chrome. */
+.prototype .city-row>.aura-component {padding:0;width:100%;min-width:0}
+.prototype .city-row > .app-list-item[data-list-size="M"] [data-name="Content"] {box-sizing:border-box;flex:0 0 44px;width:44px;height:44px;padding:10px;border-radius:var(--16,16px);background:#f6f7f8}
+.prototype .city-row:hover>.aura-component>div {background:#f5f7f9}
+.prototype .standard-sheet {border-top-left-radius:20px;border-top-right-radius:20px;padding-top:0}
+.prototype .standard-sheet>.filter-handle,.prototype .standard-sheet>.handle {display:block;width:50px;height:6px;min-height:6px;flex-shrink:0;border-radius:40px;background:#c8ccd0;margin:8px auto 24px}
+/* User correction 2026-12-06: city search starts 16px below the handle. */
+.prototype .city-sheet.standard-sheet>.filter-handle {margin-bottom:16px}
+.prototype .standard-sheet>h2{margin-top:0;text-align:left;font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .hero-time-sheet.standard-sheet>.filter-handle {margin-bottom:12px}
+.prototype .discount-sheet.standard-sheet {background:white}
+.prototype .discount-sheet.standard-sheet .discount-art {border-radius:0}
+.prototype :has(>.indicator:only-child) {background:transparent!important}
+.prototype :is(.hero-bottom,.notice-bottom,.collection-home-indicator,.modal-home-space) {background:transparent!important}
+.prototype :is(.hero-bottom,.notice-bottom,.collection-home-indicator):only-child {background:transparent!important}
+.prototype {--system-top:52px!important;--system-bottom:34px!important}
+.prototype .status {display:flex!important;height:52px;min-height:52px;flex-shrink:0}
+.prototype .phone .pinned-header {--search-dock-top:56px;padding:56px 16px 16px;height:124px}
+.prototype .phone .pinned-header>.status {position:absolute;inset:0 0 auto}
+.prototype .indicator {display:block!important;visibility:hidden}
+.prototype .screen-home-indicator {position:absolute;inset:auto 9px 9px;height:34px;background:transparent;z-index:160;pointer-events:none}
+.prototype.mobile-mode .screen-home-indicator {inset:auto 0 0}
+.prototype .screen-home-indicator>.indicator {visibility:visible;background:#2f3337}
+.prototype .phone:has(.photo-viewer)>.screen-home-indicator>.indicator,.prototype .phone:has(.splash)>.screen-home-indicator>.indicator {background:white}
+.prototype .phone .collection-home-indicator {height:34px}
+.prototype .phone .notice-bottom {display:block;height:34px;flex-shrink:0}
+.prototype .toast {top:calc(var(--system-top) + 8px);bottom:auto}
+.prototype .profile-country-picker {padding-top:0}
+.prototype .profile-country-picker>.filter-handle {display:block;width:50px;height:6px;min-height:6px;flex-shrink:0;border-radius:40px;background:#c8ccd0;margin:8px auto 24px}
+
+/* User correction 2026-12-06: equal outer gutters around a recovery block. */
+.prototype [data-recovery-slot]:not(:empty) {padding-top:16px}
+/* Recovery already provides the 16px gap before the first collection card. */
+.prototype [data-recovery-slot]:not(:empty) + .categories {padding-top:0}
+
+/* User correction 2026-12-06: a bare home indicator is the common overlay.
+   Remove only a separate footer fill; the owning screen or sheet surface must
+   continue underneath the indicator so the previous screen never leaks through. */
+.prototype .screen :is(.notice-bottom,.collection-home-indicator) {display:none!important}
+.prototype .screen :is(.menu-viewer,.photo-viewer,.detail-map-view)>.hero-bottom,
+.prototype .screen .auth-page:not([data-step=preferences])>.hero-bottom,
+.prototype .screen .booking-flow-page>.hero-bottom {display:none!important}
+.prototype .screen .reviews-page:not(:has(>.flow-footer,>.review-compose-footer))>.hero-bottom {display:none!important}
+.prototype .modal-host .indicator-only-sheet>.hero-bottom {display:none!important}
+.prototype .modal-host .indicator-only-sheet {margin-bottom:0;max-height:calc(100% - var(--system-top))}
+.prototype .modal-host .city-sheet.standard-sheet {height:calc(100% - 60px)}
+.prototype .phone:has(>.modal-host .indicator-only-sheet) .screen>.tabs {visibility:hidden}
+/* Aura List item slots: only explicit b2c instance overrides live here. */
+.prototype .app-list-item {width:100%;min-width:0;text-align:left;flex:1}
+.prototype .app-list-item p {margin:0}
+.prototype .app-list-item .list-item-title {font:500 14px/20px 'PT Root UI',sans-serif;color:#2f3337}
+.prototype .app-list-item .list-item-caption {font:500 12px/16px 'PT Root UI',sans-serif;color:#7d7e7f}
+.prototype .app-list-item [data-name="Layout"] {min-width:0}
+.prototype .app-list-item .list-item-media {width:44px;height:44px;padding:0;background:transparent;overflow:hidden}
+.prototype .app-list-item .list-item-media>img {width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.prototype .app-list-item[data-list-size="S"] .list-item-media {width:16px;height:16px;overflow:visible}
+.prototype .app-list-item .list-item-trailing {position:relative;display:flex;align-items:center;flex:0 0 24px;width:24px;height:24px}
+.prototype .profile-setting.shared-list-owner {padding:0!important;gap:0}
+.prototype .profile-intro>.app-list-item {padding:0;display:block}
+.prototype .profile-intro .app-list-item p {overflow-wrap:anywhere}
+.prototype .app-list-item[data-list-instance="identity"] [data-name="Layout"]>p:first-child {color:#2f3337;font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .app-list-item[data-list-instance="identity"] [data-name="Layout"]>p+p {font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .filter-field>.app-list-item {pointer-events:none}
+.prototype .filter-selection-count {color:var(--aura-color-accent-blue);font-weight:500;white-space:nowrap}
+.prototype .filter-fields .filter-field>.ds-select {position:absolute;inset:0;width:100%;flex:none}
+.prototype .app-list-item[data-list-instance="filter-heading"] p {font:700 16px/24px 'PT Root UI',sans-serif;color:#363636}
+.prototype .filter-category-clear {
+  position:absolute;
+  z-index:1;
+  inset-inline-end:calc(24px + var(--aura-spacing-8));
+  top:50%;
+  translate:0 -50%;
+  width:44px;
+  height:44px;
+  padding:0;
+  color:var(--aura-color-text-secondary);
+  font:var(--aura-type-body-reg14-font-weight) var(--aura-type-body-reg14-font-size)/var(--aura-type-body-reg14-line-height) var(--aura-type-body-reg14-font-family);
+  text-align:right;
+}
+.prototype .filter-choice-list [data-choice-label] .app-list-item {flex:1}
+.prototype .filter-choice-list [data-choice-label] .list-item-trailing {flex:0 0 20px;width:20px;height:20px}
+.prototype .app-list-item[data-list-instance="filter-choice"]>div {padding-right:2px}
+.prototype .app-list-item[data-list-instance="filter-choice"] p {font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .app-list-item[data-list-instance="restaurant-inline"]>div {width:max-content!important}
+.prototype .app-list-item[data-list-instance="restaurant-inline"] [data-name="Layout"] {flex:none}
+.prototype .app-list-item[data-list-instance="restaurant-feature"] {flex:none}
+.prototype .app-list-item[data-list-instance^="restaurant-"] .detail-feature-icon {background:#7d7e7f}
+.prototype .own-review-history {gap:16px}
+
+/* User override 2026-12-06: docked search follows the 24px component radius. */
+
+/* User 2026-12-06: planner actions use Aura Buttons without a surface. */
+.aura-action-bar {flex:none;width:100%}
+.prototype .aura-action-bar>.aura-bottom-bar--buttons {min-height:0;background:transparent;box-shadow:none}
+.prototype .aura-action-bar .aura-bottom-bar__actions {padding:8px 16px}
+.prototype .aura-action-bar .aura-bottom-bar__home-indicator {height:var(--system-bottom);background:transparent}
+
+/* Photo pagination: user references, Aura 808:5 / 808:15. */
+.aura-photo-pagination {position:relative;display:block;width:50px;height:6px;flex:none;pointer-events:none}
+.aura-photo-pagination__track,.aura-photo-pagination__marker {position:absolute;top:0;left:0;height:6px;border-radius:4px;background:var(--aura-color-background-primary,#fff)}
+.aura-photo-pagination__track {width:50px;opacity:.35}
+.aura-photo-pagination__marker {width:6px;transform:translateX(var(--photo-marker-x,0px))}
+.aura-restaurant-photo-card {position:relative;width:375px;height:420px;overflow:hidden}
+.aura-restaurant-photo-card>img {width:100%;height:100%;object-fit:cover}
+.aura-restaurant-photo-card__pagination,.prototype .detail-photo-pagination {position:absolute;left:50%;bottom:24px;transform:translateX(-50%);pointer-events:none}
+.prototype .detail-photo-carousel {display:flex;width:100%;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.prototype .detail-photo-carousel::-webkit-scrollbar {display:none}
+.prototype .detail-photo-carousel>.detail-photo-open {flex:0 0 100%;min-width:100%;scroll-snap-align:start;scroll-snap-stop:always;padding:0;touch-action:pan-x pan-y}
+.prototype .screen:has(>.search-page[data-navigation="flow"])>.tabs{display:none!important}
+.prototype .search-page[data-navigation="flow"]{--search-tab-space:0px;bottom:var(--search-tab-space)}
+.prototype .search-page[data-navigation="flow"] .map-result-list{padding-bottom:max(34px,env(safe-area-inset-bottom,0px))}
+
+.prototype .restaurant.restaurant-feed-card {
+  height: auto;
+  padding-bottom: 0;
+}
+.prototype .restaurant-feed-card .restaurant-photo {
+  border-radius: 0;
+}
+.prototype .restaurant-feed-card .restaurant-info {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 12px 16px 0;
+}
+.prototype .restaurant-feed-card .restaurant-info > .restaurant-card-title {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  justify-content: space-between;
+  gap: 8px;
+  white-space: normal;
+  overflow: visible;
+}
+.restaurant-card-title strong {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: var(--aura-type-body-med16-font-weight) var(--aura-type-body-med16-font-size)/var(--aura-type-body-med16-line-height) var(--aura-type-body-med16-font-family);
+}
+.restaurant-card-title .rating {
+  flex: none;
+}
+.prototype .restaurant-feed-card .restaurant-card-meta {
+  margin: 0;
+  color: #686a6b;
+  font: 500 14px/20px 'PT Root UI', sans-serif;
+  overflow-wrap: anywhere;
+}
+.prototype .restaurant-feed-card .restaurant-card-meta + .restaurant-card-meta {
+  margin-top: 4px;
+}
+.prototype .restaurant-feed-card .restaurant-info .times {
+  flex-wrap: nowrap;
+  margin-top: 12px;
+  overflow-x: auto;
+}
+.prototype .restaurant-feed-card .restaurant-info .times button {
+  flex: none;
+  min-width: 56px;
+  padding: 6px 8px;
+  white-space: nowrap;
+}
+.prototype .restaurant-time-chip {flex:0 0 auto}
+.prototype .restaurant-time-chip p {margin:0;font:inherit}
+
+/* Aura 723:1138: review action belongs to the status row inside the booking card. */
+.prototype .aura-reservation-card,.aura-reservation-card {position:relative;display:flex;align-items:center;gap:8px;width:374px;height:108px;min-height:108px;padding:0;background:#fff;border-radius:16px;overflow:hidden;font-family:'PT Root UI',sans-serif;box-sizing:border-box}
+.prototype .aura-reservation-card {width:100%}
+.prototype .aura-reservation-card>.reservation-card-image,.aura-reservation-card>.reservation-card-image {display:block;flex:0 0 108px;width:108px;height:108px;object-fit:cover;border-radius:16px}
+.aura-reservation-card>.booking-card-target {position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.aura-reservation-card>.booking-card-target:focus-visible {outline:2px solid #2072eb;outline-offset:-2px;border-radius:16px}
+.prototype .aura-reservation-card>.booking-card-copy,.aura-reservation-card>.booking-card-copy {display:flex;flex:1;flex-direction:column;justify-content:space-between;align-items:stretch;min-width:0;height:108px;padding:12px 12px 10px 0;box-sizing:border-box}
+.prototype .aura-reservation-card .booking-card-data,.aura-reservation-card .booking-card-data {display:flex;flex-direction:column;gap:8px;padding-left:6px;min-width:0;height:44px}
+.aura-reservation-card .booking-card-data>b {flex:0 0 20px;height:20px;font:700 20px/24px 'PT Root UI',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#2f3337}
+.prototype .aura-reservation-card .booking-venue,.aura-reservation-card .booking-venue {display:block;flex:0 0 16px;height:16px;font:500 14px/20px 'PT Root UI',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#2f3337}
+.aura-reservation-card .reservation-card-bottom {display:flex;align-items:center;justify-content:space-between;gap:0;min-width:0}
+.prototype .aura-reservation-card .semantic-status,.aura-reservation-card .semantic-status {flex:none;align-self:center;border-radius:6px;padding:2px 6px;font:500 12px/16px 'PT Root UI',sans-serif;margin:0}
+.prototype .aura-reservation-card .booking-card-review,.aura-reservation-card .booking-card-review {position:relative;z-index:2;display:block;flex:none;width:auto;height:28px;min-height:0;margin:0 0 0 auto;padding:4px 8px!important;border:0;background:transparent;color:#2f3337;font:700 14px/20px 'PT Root UI',sans-serif;white-space:nowrap;cursor:pointer}
+
+
+
+.aura-component[data-component='723:1138'] .booking-card-review {color:#2f3337!important}
+.aura-reservation-card .semantic-status.confirmed {color:#29c646;background:color(srgb .933723748 .986276209 .943430901)}
+.aura-reservation-card .semantic-status.completed {color:#2072eb;background:color(srgb .926584363 .953580260 .993415594)}
+.aura-reservation-card .semantic-status.missed {color:#f12727;background:color(srgb .996347845 .943652213 .943652213)}
+.aura-reservation-card .semantic-status.cancelled {color:#7d7e7f;background:color(srgb .959682465 .959999979 .960317492)}
+
+
+.search-page:is([data-navigation="flow"],[data-selection="single"],[data-selection="group"]) .map-input-wrap {
+  display:flex;
+  align-items:center;
+  gap:4px;
+}
+.search-page .map-input-wrap :is(.map-visit-summary,.map-search-input) {
+  flex:1;
+  min-width:0;
+}
+.search-page[data-navigation="flow"] .map-visit-summary img {flex:none}
+.search-page .map-flow-back {
+  display:grid;
+  place-items:center;
+  flex:0 0 44px;
+  height:44px;
+  border-radius:16px;
+  background:var(--color-bg-primary,#fff);
+}
+.search-page .map-flow-back img {width:24px;height:24px}
+.search-page[data-navigation="flow"][data-sheet="full"]:not([data-single="true"]) .map-list-heading {display:flex}
+
+.prototype .floor-table .floor-seat {
+  position:absolute;
+  width:14px;
+  height:14px;
+  pointer-events:none;
+}
+.prototype .floor-seat i {
+  position:absolute;
+  inset:4px 0 0;
+  border:1px solid rgb(23 23 23 / 12%);
+  border-radius:2px;
+}
+.prototype .floor-seat i::before {
+  content:'';
+  position:absolute;
+  top:-5px;
+  left:-1px;
+  width:14px;
+  height:2px;
+  border-radius:1px;
+  background:rgb(23 23 23 / 12%);
+}
+.prototype .floor-seat img {display:block}
+
+.prototype .booking-details-body .booking-select:has([data-book-custom-time]) {position:relative}
+
+/* Profile mobile 101:15469 and 103:21918: live review form and profile tabs. */
+.prototype .review-compose-venue {padding:var(--aura-spacing-16,16px);background:#fff;border-radius:16px}
+.prototype .review-compose-venue .app-list-item {display:block}
+.prototype .review-compose-venue .app-list-item>div {padding:0;width:100%!important}
+.prototype .review-compose .review-ratings span {font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .review-compose .review-rating-scale {font:500 14px/20px 'PT Root UI',sans-serif;margin-top:12px}
+.prototype .review-compose textarea {height:119px;min-height:119px;scrollbar-gutter:auto}
+.prototype .review-upload-heading {gap:4px}
+.prototype .review-upload-heading h3>span,.prototype .review-upload-heading small {font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .review-form-card:has(.upload-button) {gap:16px}
+.prototype .upload-button .aura-component {display:block;width:100%;pointer-events:none}
+.prototype .upload-button .aura-component>div {height:52px;width:100%;border-radius:16px;box-shadow:0 0 8px #0502140a,0 2px 4px #0502140a}
+.prototype .upload-button .aura-component p {font:700 16px/24px 'PT Root UI',sans-serif;color:#2f3337}
+.prototype .upload-button .aura-component img {width:20px;height:20px}
+.prototype .upload-button:focus-within {outline:2px solid #2072eb;outline-offset:2px}
+.prototype .review-upload-errors:empty {display:none}
+.prototype .review-compose .review-upload-preview button {font:700 20px/24px 'PT Root UI',sans-serif;box-shadow:0 0 8px #0502140a,0 2px 4px #0502140a}
+.prototype .profile-review-tabs {display:flex}
+.prototype .profile-review-tabs>button {flex:1}
+.prototype .own-review-history {padding-top:24px}
+.prototype .pending-review-history .figma-booking-card {flex:none;gap:8px}
+.prototype .pending-review-history .booking-card-review {margin-left:0;text-align:left}
+.prototype .account-page[data-view=reviews] .flow-empty {gap:0;padding:24px 16px}
+.prototype .account-page[data-view=reviews] .flow-empty>img {width:144px;height:144px}
+.prototype .account-page[data-view=reviews] .flow-empty h2 {font:700 20px/24px 'PT Root UI',sans-serif;margin:0}
+.prototype .account-page[data-view=reviews] .flow-empty p {font:500 16px/24px 'PT Root UI',sans-serif;margin:8px 0 0}
+.prototype .account-page[data-view=reviews] .flow-empty>.primary {margin-top:40px;width:100%;height:52px}

@@ -1,0 +1,12 @@
+.prototype .deposit-details-sheet .aura-deposit-hero{text-align:center;padding:0 0 24px}
+.prototype .deposit-details-sheet .aura-deposit-hero h2{margin:0 0 20px;font:700 24px/32px 'PT Root UI',sans-serif}
+.prototype .deposit-details-sheet .aura-deposit-amount{margin-bottom:12px;font:700 40px/48px 'PT Root UI',sans-serif;letter-spacing:-1px}
+.prototype .deposit-details-sheet .aura-deposit-hero p{max-width:270px;margin:0 auto;color:var(--aura-color-text-secondary);font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .deposit-details-sheet .aura-deposit-refunds{margin:0;padding:16px 0;border:0;background:transparent}
+.prototype .deposit-details-sheet .aura-deposit-refunds>div{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.prototype .deposit-details-sheet .aura-deposit-refunds>div+div{margin-top:16px;padding-top:16px;border-top:1px solid var(--aura-color-background-tertiary)}
+.prototype .deposit-details-sheet .aura-deposit-refunds dt{min-width:0}
+.prototype .deposit-details-sheet .aura-deposit-refunds dt strong{display:block;font:700 16px/24px 'PT Root UI',sans-serif}
+.prototype .deposit-details-sheet .aura-deposit-refunds dt span{display:block;margin-top:0;color:var(--aura-color-text-secondary);font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .deposit-details-sheet .aura-deposit-refunds dd{flex:none;margin:0;color:var(--aura-color-text-primary);font:700 24px/32px 'PT Root UI',sans-serif;white-space:nowrap}
+.prototype .deposit-details-sheet>.aura-deposit-footer{position:sticky;bottom:0;margin:0 -16px;background:var(--aura-color-background-primary)}

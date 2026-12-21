@@ -1,0 +1,37 @@
+/* Grouping: user-selected Instacart reference. Chips: Aura M with custom dietary icons. */
+.prototype .auth-page[data-step="preferences"]{background:var(--aura-color-background-primary,#fff)}
+.prototype .screen:has(>.auth-page[data-step="preferences"]){background:var(--aura-color-background-primary,#fff)}
+.prototype .auth-page[data-step="preferences"] :is(.status,.flow-header,.hero-bottom){background:var(--aura-color-background-primary,#fff)}
+.prototype .preference-form[data-preferences="dining"]{gap:24px;padding-bottom:max(48px,env(safe-area-inset-bottom))}
+.dietary-groups{display:flex;flex-direction:column;gap:24px;width:100%}
+.preference-form[data-preferences="dining"]{padding-inline:0}
+.preference-form .dietary-groups{gap:8px}
+.preference-form .dietary-group-surface{padding:16px;background:var(--aura-color-background-primary,#fff);border-radius:16px}
+.dietary-group{padding:0;margin:0;border:0;min-width:0}
+.dietary-group legend{padding:0;margin:0 0 12px;font:700 20px/24px 'PT Root UI',sans-serif;color:var(--aura-color-text-primary,#2f3337)}
+.dietary-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
+.dietary-choice{position:relative;display:block;max-width:100%;cursor:pointer}
+.dietary-choice>input,.dietary-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.prototype .dietary-chip-skin{display:block;width:auto!important;max-width:100%}
+.prototype .dietary-chip-skin>div{width:auto!important;height:44px!important;min-height:44px;padding:10px 12px!important;gap:8px;border-radius:var(--aura-radius-12,12px);background:var(--aura-color-background-secondary,#f5f7f9)!important;color:var(--aura-color-text-primary,#2f3337)!important}
+.prototype .dietary-chip-skin p{padding:0;margin:0;font:500 16px/24px 'PT Root UI',sans-serif;white-space:nowrap;color:inherit!important}
+.dietary-chip-icon{display:block;width:20px;height:20px;flex:0 0 20px;background:currentColor;mask:var(--dietary-icon) center/contain no-repeat;-webkit-mask:var(--dietary-icon) center/contain no-repeat}
+.prototype .dietary-choice:has(input:checked) .dietary-chip-skin>div{background:var(--aura-color-background-primary-invert,#2f3337)!important;color:var(--aura-color-text-primary-invert,#fff)!important}
+.prototype .screen .flow-header>.dietary-clear{width:auto;min-width:44px;padding:10px 0;font:700 16px/24px 'PT Root UI',sans-serif;color:var(--aura-color-text-primary,#2f3337)}
+.prototype .dietary-clear[hidden]{display:none!important}
+.prototype :is(.account-page[data-view="dining"],.auth-page[data-step="preferences"]) .flow-header>h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dietary-choice:has(input:focus-visible){outline:2px solid #2072eb;outline-offset:3px;border-radius:var(--aura-radius-12,12px)}
+.prototype .auth-page[data-step="preferences"] .auth-content{overflow-y:auto;min-height:0}
+.prototype .auth-page[data-step="preferences"] [data-onboarding-preferences]{flex:none;padding-bottom:34px;gap:24px}
+
+.dietary-chip-icon{width:24px;height:24px;flex-basis:24px}
+.dietary-chip-cross{display:none;width:16px;height:16px;flex:0 0 16px;background:currentColor;mask:url('../../assets/icons/cancel_outline_24--8-2001.svg') center/contain no-repeat}
+.dietary-choice:has(input:checked) .dietary-chip-cross{display:block}
+
+.prototype .dietary-groups[data-chip-size="S"] .dietary-chip-skin>div{
+  height:32px!important;min-height:32px;padding:6px 8px!important;gap:4px;
+  border-radius:var(--aura-radius-10,10px);align-items:center;
+}
+.prototype .dietary-groups[data-chip-size="S"] .dietary-chip-skin p{font-size:14px;line-height:20px}
+.dietary-groups[data-chip-size="S"] .dietary-chip-icon{width:16px;height:16px;flex-basis:16px}
+.dietary-groups[data-chip-size="S"] .dietary-chip-cross{width:12px;height:12px;flex-basis:12px}

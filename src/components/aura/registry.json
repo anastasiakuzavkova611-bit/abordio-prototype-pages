@@ -1,0 +1,5786 @@
+[
+  {
+    "id": "339:2",
+    "name": "Badge",
+    "page": "Badge",
+    "pageId": "317:478",
+    "schema": {
+      "color": {
+        "type": "string",
+        "values": [
+          "Green",
+          "Orange",
+          "Red",
+          "Blue",
+          "Confirmed",
+          "No-show",
+          "Cancelled",
+          "Completed"
+        ]
+      },
+      "size": {
+        "type": "string",
+        "values": [
+          "M",
+          "S"
+        ]
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Rate",
+          "Info",
+          "Booking status"
+        ]
+      }
+    },
+    "defaults": {
+      "color": "Green",
+      "size": "M",
+      "type": "Rate"
+    },
+    "variants": [
+      {
+        "id": "318:482",
+        "name": "Type=Rate, Size=M, Color=Green",
+        "width": 37,
+        "height": 24,
+        "props": {
+          "color": "Green",
+          "size": "M",
+          "type": "Rate"
+        },
+        "override": null
+      },
+      {
+        "id": "481:849",
+        "name": "Type=Rate, Size=M, Color=Orange",
+        "width": 37,
+        "height": 24,
+        "props": {
+          "color": "Orange",
+          "size": "M",
+          "type": "Rate"
+        },
+        "override": "481:849"
+      },
+      {
+        "id": "481:853",
+        "name": "Type=Rate, Size=M, Color=Orange",
+        "width": 30,
+        "height": 20,
+        "props": {
+          "color": "Orange",
+          "size": "M",
+          "type": "Rate"
+        },
+        "override": "481:853"
+      },
+      {
+        "id": "481:851",
+        "name": "Type=Rate, Size=M, Color=Red",
+        "width": 37,
+        "height": 24,
+        "props": {
+          "color": "Red",
+          "size": "M",
+          "type": "Rate"
+        },
+        "override": "481:851"
+      },
+      {
+        "id": "481:855",
+        "name": "Type=Rate, Size=M, Color=Red",
+        "width": 30,
+        "height": 20,
+        "props": {
+          "color": "Red",
+          "size": "M",
+          "type": "Rate"
+        },
+        "override": "481:855"
+      },
+      {
+        "id": "481:673",
+        "name": "Type=Rate, Size=S, Color=Green",
+        "width": 30,
+        "height": 20,
+        "props": {
+          "color": "Green",
+          "size": "S",
+          "type": "Rate"
+        },
+        "override": null
+      },
+      {
+        "id": "737:2620",
+        "name": "Type=Booking status, Size=S, Color=Confirmed",
+        "width": 69,
+        "height": 20,
+        "props": {
+          "color": "Confirmed",
+          "size": "S",
+          "type": "Booking status"
+        },
+        "override": null
+      },
+      {
+        "id": "737:2626",
+        "name": "Type=Booking status, Size=S, Color=No-show",
+        "width": 62,
+        "height": 20,
+        "props": {
+          "color": "No-show",
+          "size": "S",
+          "type": "Booking status"
+        },
+        "override": null
+      },
+      {
+        "id": "737:2628",
+        "name": "Type=Booking status, Size=S, Color=Cancelled",
+        "width": 67,
+        "height": 20,
+        "props": {
+          "color": "Cancelled",
+          "size": "S",
+          "type": "Booking status"
+        },
+        "override": null
+      },
+      {
+        "id": "737:2630",
+        "name": "Type=Booking status, Size=S, Color=Completed",
+        "width": 72,
+        "height": 20,
+        "props": {
+          "color": "Completed",
+          "size": "S",
+          "type": "Booking status"
+        },
+        "override": null
+      },
+      {
+        "id": "339:3",
+        "name": "Type=Info, Size=M, Color=Blue",
+        "width": 37,
+        "height": 24,
+        "props": {
+          "color": "Blue",
+          "size": "M",
+          "type": "Info"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:13303",
+    "name": "Bread crumbs",
+    "page": "Bread crumbs",
+    "pageId": "10:13300",
+    "schema": {
+      "quantity": {
+        "type": "string",
+        "values": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    },
+    "defaults": {
+      "quantity": "1"
+    },
+    "variants": [
+      {
+        "id": "10:13304",
+        "name": "Quantity=2",
+        "width": 86,
+        "height": 24,
+        "props": {
+          "quantity": "2"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13308",
+        "name": "Quantity=1",
+        "width": 59,
+        "height": 24,
+        "props": {
+          "quantity": "1"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13311",
+        "name": "Quantity=3",
+        "width": 141,
+        "height": 24,
+        "props": {
+          "quantity": "3"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13317",
+        "name": "Quantity=4",
+        "width": 196,
+        "height": 24,
+        "props": {
+          "quantity": "4"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "2:115",
+    "name": "Buttons",
+    "page": "Button",
+    "pageId": "0:1",
+    "schema": {
+      "iconLeft": {
+        "type": "boolean",
+        "values": []
+      },
+      "iconRight": {
+        "type": "boolean",
+        "values": []
+      },
+      "size": {
+        "type": "string",
+        "values": [
+          "S",
+          "L",
+          "M"
+        ]
+      },
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Hover",
+          "Press/Active",
+          "Disabled",
+          "Icon/Loading"
+        ]
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Primary",
+          "Text",
+          "Line",
+          "Secondary"
+        ]
+      }
+    },
+    "defaults": {
+      "iconLeft": true,
+      "iconRight": true,
+      "size": "L",
+      "state": "Default",
+      "type": "Primary"
+    },
+    "variants": [
+      {
+        "id": "2:116",
+        "name": "State=Default, Size=L, Type=Primary",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Default",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:120",
+        "name": "State=Default, Size=M, Type=Primary",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Default",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:124",
+        "name": "State=Default, Size=S, Type=Primary",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Default",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:128",
+        "name": "State=Icon/Loading, Size=L, Type=Primary",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Icon/Loading",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:130",
+        "name": "State=Icon/Loading, Size=M, Type=Primary",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Icon/Loading",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:132",
+        "name": "State=Icon/Loading, Size=S, Type=Primary",
+        "width": 32,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Icon/Loading",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:134",
+        "name": "State=Icon/Loading, Size=L, Type=Secondary",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Icon/Loading",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:136",
+        "name": "State=Icon/Loading, Size=M, Type=Secondary",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Icon/Loading",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:138",
+        "name": "State=Icon/Loading, Size=S, Type=Secondary",
+        "width": 32,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Icon/Loading",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:140",
+        "name": "State=Icon/Loading, Size=L, Type=Line",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Icon/Loading",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:142",
+        "name": "State=Icon/Loading, Size=M, Type=Line",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Icon/Loading",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:144",
+        "name": "State=Icon/Loading, Size=S, Type=Line",
+        "width": 32,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Icon/Loading",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:146",
+        "name": "State=Icon/Loading, Size=L, Type=Text",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Icon/Loading",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:148",
+        "name": "State=Icon/Loading, Size=M, Type=Text",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Icon/Loading",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:150",
+        "name": "State=Icon/Loading, Size=S, Type=Text",
+        "width": 32,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Icon/Loading",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:152",
+        "name": "State=Hover, Size=L, Type=Primary",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Hover",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:156",
+        "name": "State=Hover, Size=M, Type=Primary",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Hover",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:160",
+        "name": "State=Hover, Size=S, Type=Primary",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Hover",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:164",
+        "name": "State=Press/Active, Size=L, Type=Primary",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Press/Active",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:168",
+        "name": "State=Press/Active, Size=M, Type=Primary",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Press/Active",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:172",
+        "name": "State=Press/Active, Size=S, Type=Primary",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Press/Active",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:176",
+        "name": "State=Disabled, Size=L, Type=Primary",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Disabled",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:180",
+        "name": "State=Disabled, Size=M, Type=Primary",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Disabled",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:184",
+        "name": "State=Disabled, Size=S, Type=Primary",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Disabled",
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:188",
+        "name": "State=Default, Size=L, Type=Secondary",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Default",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:192",
+        "name": "State=Default, Size=M, Type=Secondary",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Default",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:196",
+        "name": "State=Default, Size=S, Type=Secondary",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Default",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:200",
+        "name": "State=Default, Size=L, Type=Line",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Default",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:204",
+        "name": "State=Default, Size=M, Type=Line",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Default",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:208",
+        "name": "State=Default, Size=S, Type=Line",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Default",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:212",
+        "name": "State=Default, Size=L, Type=Text",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Default",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:216",
+        "name": "State=Default, Size=M, Type=Text",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Default",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:220",
+        "name": "State=Default, Size=S, Type=Text",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Default",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:224",
+        "name": "State=Hover, Size=L, Type=Secondary",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Hover",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:228",
+        "name": "State=Hover, Size=M, Type=Secondary",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Hover",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:232",
+        "name": "State=Hover, Size=S, Type=Secondary",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Hover",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:236",
+        "name": "State=Hover, Size=L, Type=Line",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Hover",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:240",
+        "name": "State=Hover, Size=M, Type=Line",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Hover",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:244",
+        "name": "State=Hover, Size=S, Type=Line",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Hover",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:248",
+        "name": "State=Hover, Size=L, Type=Text",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Hover",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:252",
+        "name": "State=Hover, Size=M, Type=Text",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Hover",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:256",
+        "name": "State=Hover, Size=S, Type=Text",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Hover",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:260",
+        "name": "State=Press/Active, Size=L, Type=Secondary",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Press/Active",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:264",
+        "name": "State=Press/Active, Size=M, Type=Secondary",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Press/Active",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:268",
+        "name": "State=Press/Active, Size=S, Type=Secondary",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Press/Active",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:272",
+        "name": "State=Press/Active, Size=L, Type=Line",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Press/Active",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:276",
+        "name": "State=Press/Active, Size=M, Type=Line",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Press/Active",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:280",
+        "name": "State=Press/Active, Size=S, Type=Line",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Press/Active",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:284",
+        "name": "State=Press/Active, Size=L, Type=Text",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Press/Active",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:288",
+        "name": "State=Press/Active, Size=M, Type=Text",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Press/Active",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:292",
+        "name": "State=Press/Active, Size=S, Type=Text",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Press/Active",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:296",
+        "name": "State=Disabled, Size=L, Type=Secondary",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Disabled",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:300",
+        "name": "State=Disabled, Size=M, Type=Secondary",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Disabled",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:304",
+        "name": "State=Disabled, Size=S, Type=Secondary",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Disabled",
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "2:308",
+        "name": "State=Disabled, Size=L, Type=Line",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Disabled",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:312",
+        "name": "State=Disabled, Size=M, Type=Line",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Disabled",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:316",
+        "name": "State=Disabled, Size=S, Type=Line",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Disabled",
+          "type": "Line"
+        },
+        "override": null
+      },
+      {
+        "id": "2:320",
+        "name": "State=Disabled, Size=L, Type=Text",
+        "width": 166,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "L",
+          "state": "Disabled",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:324",
+        "name": "State=Disabled, Size=M, Type=Text",
+        "width": 166,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Disabled",
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "2:328",
+        "name": "State=Disabled, Size=S, Type=Text",
+        "width": 133,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Disabled",
+          "type": "Text"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "341:129",
+    "name": "Rest card",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "platform": {
+        "type": "string",
+        "values": [
+          "Desktop",
+          "Modile"
+        ]
+      },
+      "style": {
+        "type": "string",
+        "values": [
+          "Outlined",
+          "Plain"
+        ]
+      }
+    },
+    "defaults": {
+      "platform": "Modile",
+      "style": "Outlined"
+    },
+    "variants": [
+      {
+        "id": "341:128",
+        "name": "Platform=Modile, Style=Outlined",
+        "width": 343,
+        "height": 344,
+        "props": {
+          "platform": "Modile",
+          "style": "Outlined"
+        },
+        "override": null
+      },
+      {
+        "id": "407:1257",
+        "name": "Platform=Modile, Style=Plain",
+        "width": 343,
+        "height": 344,
+        "props": {
+          "platform": "Modile",
+          "style": "Plain"
+        },
+        "override": null
+      },
+      {
+        "id": "341:127",
+        "name": "Platform=Desktop, Style=Plain",
+        "width": 268,
+        "height": 322,
+        "props": {
+          "platform": "Desktop",
+          "style": "Plain"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "817:1504",
+    "name": "Rest card / Compact and Plain",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "layout": {
+        "type": "string",
+        "values": [
+          "Compact",
+          "Plain"
+        ]
+      }
+    },
+    "defaults": {
+      "layout": "Compact"
+    },
+    "variants": [
+      {
+        "id": "813:1249",
+        "name": "Layout=Compact",
+        "width": 361,
+        "height": 329,
+        "props": {
+          "layout": "Compact"
+        },
+        "override": null
+      },
+      {
+        "id": "817:1505",
+        "name": "Layout=Plain",
+        "width": 361,
+        "height": 329,
+        "props": {
+          "layout": "Plain"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "347:1469",
+    "name": "Favourites",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Active"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "Default"
+    },
+    "variants": [
+      {
+        "id": "347:1468",
+        "name": "State=Default",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "347:1467",
+        "name": "State=Active",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Active"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "350:1805",
+    "name": "Set card",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "platform": {
+        "type": "string",
+        "values": [
+          "Mobile",
+          "Desktop"
+        ]
+      },
+      "size": {
+        "type": "string",
+        "values": [
+          "M",
+          "S"
+        ]
+      }
+    },
+    "defaults": {
+      "platform": "Mobile",
+      "size": "M"
+    },
+    "variants": [
+      {
+        "id": "350:1804",
+        "name": "Platform=Mobile, Size=M",
+        "width": 343,
+        "height": 172,
+        "props": {
+          "platform": "Mobile",
+          "size": "M"
+        },
+        "override": null
+      },
+      {
+        "id": "350:1803",
+        "name": "Platform=Desktop, Size=M",
+        "width": 372,
+        "height": 368,
+        "props": {
+          "platform": "Desktop",
+          "size": "M"
+        },
+        "override": null
+      },
+      {
+        "id": "350:1802",
+        "name": "Platform=Desktop, Size=S",
+        "width": 184,
+        "height": 180,
+        "props": {
+          "platform": "Desktop",
+          "size": "S"
+        },
+        "override": null
+      },
+      {
+        "id": "350:1801",
+        "name": "Platform=Mobile, Size=S",
+        "width": 168,
+        "height": 168,
+        "props": {
+          "platform": "Mobile",
+          "size": "S"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "353:2574",
+    "name": "Collection list",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "button": {
+        "type": "boolean",
+        "values": []
+      }
+    },
+    "defaults": {
+      "button": true
+    },
+    "variants": [
+      {
+        "id": "353:2574",
+        "name": "Collection list ",
+        "width": 375,
+        "height": 1560,
+        "props": {
+          "button": true
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "491:1659",
+    "name": "Card opening hours",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "491:1659",
+        "name": "Card opening hours",
+        "width": 369,
+        "height": 130,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "491:1656",
+    "name": "Card reviews",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "button": {
+        "type": "boolean",
+        "values": []
+      }
+    },
+    "defaults": {
+      "button": true
+    },
+    "variants": [
+      {
+        "id": "491:1656",
+        "name": "Card reviews",
+        "width": 375,
+        "height": 388,
+        "props": {
+          "button": true
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "490:1613",
+    "name": "Card reviews",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "490:1613",
+        "name": "Card reviews",
+        "width": 304,
+        "height": 368,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "491:1660",
+    "name": "Card basic info",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "491:1660",
+        "name": "Card basic info",
+        "width": 375,
+        "height": 265,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "490:1604",
+    "name": "Card  restaurant features",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "490:1604",
+        "name": "Card  restaurant features",
+        "width": 346,
+        "height": 262,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "490:1603",
+    "name": "Card description",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "button": {
+        "type": "boolean",
+        "values": []
+      },
+      "open": {
+        "type": "boolean",
+        "values": []
+      }
+    },
+    "defaults": {
+      "button": true,
+      "open": false
+    },
+    "variants": [
+      {
+        "id": "490:1602",
+        "name": "Open=Off",
+        "width": 375,
+        "height": 168,
+        "props": {
+          "button": true,
+          "open": false
+        },
+        "override": null
+      },
+      {
+        "id": "490:1601",
+        "name": "Open=On",
+        "width": 375,
+        "height": 288,
+        "props": {
+          "button": true,
+          "open": true
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "491:1843",
+    "name": "List restaurant description",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "491:1843",
+        "name": "List restaurant description",
+        "width": 375,
+        "height": 1473,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:13353",
+    "name": "Chips",
+    "page": "Chips",
+    "pageId": "10:13351",
+    "schema": {
+      "iconLeft": {
+        "type": "boolean",
+        "values": []
+      },
+      "iconRight": {
+        "type": "boolean",
+        "values": []
+      },
+      "size": {
+        "type": "string",
+        "values": [
+          "M",
+          "S"
+        ]
+      },
+      "state": {
+        "type": "string",
+        "values": [
+          "Disable",
+          "Default",
+          "Active",
+          "Hover",
+          "Text"
+        ]
+      },
+      "text": {
+        "type": "boolean",
+        "values": []
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Primary",
+          "Secondary",
+          "Text"
+        ]
+      }
+    },
+    "defaults": {
+      "iconLeft": true,
+      "iconRight": true,
+      "size": "S",
+      "state": "Default",
+      "text": true,
+      "type": "Primary"
+    },
+    "variants": [
+      {
+        "id": "10:13354",
+        "name": "State=Default, Size=M, Type=Secondary",
+        "width": 158,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Default",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13358",
+        "name": "State=Text, Size=M, Type=Secondary",
+        "width": 134,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Text",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13362",
+        "name": "State=Disable, Size=M, Type=Secondary",
+        "width": 158,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Disable",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13366",
+        "name": "State=Active, Size=M, Type=Secondary",
+        "width": 158,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Active",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13370",
+        "name": "State=Hover, Size=M, Type=Secondary",
+        "width": 158,
+        "height": 44,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "M",
+          "state": "Hover",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13374",
+        "name": "State=Active, Size=S, Type=Secondary",
+        "width": 107,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Active",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13378",
+        "name": "State=Hover, Size=S, Type=Secondary",
+        "width": 107,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Hover",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13382",
+        "name": "State=Disable, Size=S, Type=Secondary",
+        "width": 107,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Disable",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13386",
+        "name": "State=Default, Size=S, Type=Secondary",
+        "width": 107,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Default",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      },
+      {
+        "id": "318:604",
+        "name": "State=Default, Size=S, Type=Primary",
+        "width": 115,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Default",
+          "text": true,
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "386:1688",
+        "name": "State=Default, Size=S, Type=Text",
+        "width": 68,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Default",
+          "text": true,
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "386:1704",
+        "name": "State=Disable, Size=S, Type=Text",
+        "width": 68,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Disable",
+          "text": true,
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "386:1698",
+        "name": "State=Hover, Size=S, Type=Text",
+        "width": 68,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Hover",
+          "text": true,
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "386:1702",
+        "name": "State=Active, Size=S, Type=Text",
+        "width": 68,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Active",
+          "text": true,
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "318:1091",
+        "name": "State=Active, Size=S, Type=Primary",
+        "width": 115,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Active",
+          "text": true,
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "318:1111",
+        "name": "State=Hover, Size=S, Type=Primary",
+        "width": 115,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Hover",
+          "text": true,
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "318:1131",
+        "name": "State=Disable, Size=S, Type=Primary",
+        "width": 115,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Disable",
+          "text": true,
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "318:1151",
+        "name": "State=Text, Size=S, Type=Primary",
+        "width": 115,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Text",
+          "text": true,
+          "type": "Primary"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13390",
+        "name": "State=Text, Size=S, Type=Secondary",
+        "width": 128,
+        "height": 32,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "size": "S",
+          "state": "Text",
+          "text": true,
+          "type": "Secondary"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "94:53",
+    "name": "Checkbox_item",
+    "page": "Checkbox",
+    "pageId": "94:47",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "off",
+          "on",
+          "disabled on",
+          "disabled",
+          "Only check"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "off"
+    },
+    "variants": [
+      {
+        "id": "94:54",
+        "name": "State=on",
+        "width": 20,
+        "height": 20,
+        "props": {
+          "state": "on"
+        },
+        "override": null
+      },
+      {
+        "id": "94:56",
+        "name": "State=Only check",
+        "width": 20,
+        "height": 20,
+        "props": {
+          "state": "Only check"
+        },
+        "override": null
+      },
+      {
+        "id": "94:58",
+        "name": "State=off",
+        "width": 20,
+        "height": 20,
+        "props": {
+          "state": "off"
+        },
+        "override": null
+      },
+      {
+        "id": "94:59",
+        "name": "State=disabled on",
+        "width": 20,
+        "height": 20,
+        "props": {
+          "state": "disabled on"
+        },
+        "override": null
+      },
+      {
+        "id": "94:61",
+        "name": "State=disabled",
+        "width": 20,
+        "height": 20,
+        "props": {
+          "state": "disabled"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "366:763",
+    "name": "Day Cells",
+    "page": "Date&Time picker",
+    "pageId": "365:563",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Hover",
+          "Focused",
+          "Active",
+          "Disabled"
+        ]
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Past",
+          "Today",
+          "Empty",
+          "Weekday",
+          "Basic"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "Default",
+      "type": "Today"
+    },
+    "variants": [
+      {
+        "id": "366:762",
+        "name": "Type=Basic, State=Default",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Default",
+          "type": "Basic"
+        },
+        "override": null
+      },
+      {
+        "id": "366:759",
+        "name": "Type=Weekday, State=Default",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Default",
+          "type": "Weekday"
+        },
+        "override": null
+      },
+      {
+        "id": "366:761",
+        "name": "Type=Today, State=Default",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Default",
+          "type": "Today"
+        },
+        "override": null
+      },
+      {
+        "id": "366:760",
+        "name": "Type=Past, State=Default",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Default",
+          "type": "Past"
+        },
+        "override": null
+      },
+      {
+        "id": "366:758",
+        "name": "Type=Basic, State=Hover",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Hover",
+          "type": "Basic"
+        },
+        "override": null
+      },
+      {
+        "id": "366:757",
+        "name": "Type=Basic, State=Focused",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Focused",
+          "type": "Basic"
+        },
+        "override": null
+      },
+      {
+        "id": "366:756",
+        "name": "Type=Basic, State=Disabled",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Disabled",
+          "type": "Basic"
+        },
+        "override": null
+      },
+      {
+        "id": "366:764",
+        "name": "Type=Empty, State=Default",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Default",
+          "type": "Empty"
+        },
+        "override": null
+      },
+      {
+        "id": "366:754",
+        "name": "Type=Basic, State=Active",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "state": "Active",
+          "type": "Basic"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "381:215",
+    "name": "Date picker",
+    "page": "Date&Time picker",
+    "pageId": "365:563",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "381:215",
+        "name": "Date picker",
+        "width": 291,
+        "height": 316,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "402:1115",
+    "name": "Row",
+    "page": "Date&Time picker",
+    "pageId": "365:563",
+    "schema": {
+      "type": {
+        "type": "string",
+        "values": [
+          "Week",
+          "Month"
+        ]
+      }
+    },
+    "defaults": {
+      "type": "Month"
+    },
+    "variants": [
+      {
+        "id": "379:46",
+        "name": "Type=Week",
+        "width": 308,
+        "height": 44,
+        "props": {
+          "type": "Week"
+        },
+        "override": null
+      },
+      {
+        "id": "379:145",
+        "name": "Type=Month",
+        "width": 296,
+        "height": 44,
+        "props": {
+          "type": "Month"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "450:1489",
+    "name": "Time slot picker",
+    "page": "Date&Time picker",
+    "pageId": "365:563",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "450:1489",
+        "name": "Time slot picker",
+        "width": 308,
+        "height": 156,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "451:1683",
+    "name": "Time picker",
+    "page": "Date&Time picker",
+    "pageId": "365:563",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "451:1683",
+        "name": "Time picker",
+        "width": 179,
+        "height": 188,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:13297",
+    "name": "Divider",
+    "page": "Divider",
+    "pageId": "10:13296",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "10:13297",
+        "name": "Divider",
+        "width": 1400,
+        "height": 0,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "13:1001",
+    "name": "Footer",
+    "page": "Footer",
+    "pageId": "13:955",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "13:1001",
+        "name": "Footer",
+        "width": 1440,
+        "height": 444,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:13168",
+    "name": "Headers",
+    "page": "Header",
+    "pageId": "10:12690",
+    "schema": {
+      "property1": {
+        "type": "string",
+        "values": [
+          "Headers",
+          "Rest Manager Header"
+        ]
+      }
+    },
+    "defaults": {
+      "property1": "Rest Manager Header"
+    },
+    "variants": [
+      {
+        "id": "10:13167",
+        "name": "Property 1=Headers",
+        "width": 1440,
+        "height": 84,
+        "props": {
+          "property1": "Headers"
+        },
+        "override": "10:13167"
+      },
+      {
+        "id": "10:13166",
+        "name": "Property 1=Headers",
+        "width": 375,
+        "height": 48,
+        "props": {
+          "property1": "Headers"
+        },
+        "override": "10:13166"
+      },
+      {
+        "id": "10:13165",
+        "name": "Property 1=Rest Manager Header",
+        "width": 1440,
+        "height": 84,
+        "props": {
+          "property1": "Rest Manager Header"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "4:609",
+    "name": "Input",
+    "page": "Input",
+    "pageId": "4:554",
+    "schema": {
+      "iconLeft": {
+        "type": "boolean",
+        "values": []
+      },
+      "iconRight": {
+        "type": "boolean",
+        "values": []
+      },
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Hover",
+          "Focused Empty",
+          "Focused Filled",
+          "Filled",
+          "Error Empty",
+          "Disabled Empty",
+          "Disabled Filled",
+          "Skeleton",
+          "Error Filled"
+        ]
+      }
+    },
+    "defaults": {
+      "iconLeft": true,
+      "iconRight": true,
+      "state": "Default"
+    },
+    "variants": [
+      {
+        "id": "4:610",
+        "name": "State=Default",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "4:614",
+        "name": "State=Hover",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Hover"
+        },
+        "override": null
+      },
+      {
+        "id": "4:618",
+        "name": "State=Focused Empty",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Focused Empty"
+        },
+        "override": null
+      },
+      {
+        "id": "4:625",
+        "name": "State=Focused Filled",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Focused Filled"
+        },
+        "override": null
+      },
+      {
+        "id": "4:635",
+        "name": "State=Filled",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Filled"
+        },
+        "override": null
+      },
+      {
+        "id": "4:642",
+        "name": "State=Error Empty",
+        "width": 400,
+        "height": 72,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Error Empty"
+        },
+        "override": null
+      },
+      {
+        "id": "4:648",
+        "name": "State=Error Filled",
+        "width": 400,
+        "height": 72,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Error Filled"
+        },
+        "override": null
+      },
+      {
+        "id": "4:657",
+        "name": "State=Disabled Empty",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Disabled Empty"
+        },
+        "override": null
+      },
+      {
+        "id": "4:662",
+        "name": "State=Disabled Filled",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Disabled Filled"
+        },
+        "override": null
+      },
+      {
+        "id": "4:670",
+        "name": "State=Skeleton",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "iconLeft": true,
+          "iconRight": true,
+          "state": "Skeleton"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "76:813",
+    "name": "Input number",
+    "page": "Input number",
+    "pageId": "76:794",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Hover",
+          "Focus",
+          "Filled",
+          "Error",
+          "Disabled",
+          "Skeleton"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "Default"
+    },
+    "variants": [
+      {
+        "id": "76:814",
+        "name": "State=Default",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "76:816",
+        "name": "State=Hover",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "state": "Hover"
+        },
+        "override": null
+      },
+      {
+        "id": "76:818",
+        "name": "State=Focus",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "state": "Focus"
+        },
+        "override": null
+      },
+      {
+        "id": "76:820",
+        "name": "State=Filled",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "state": "Filled"
+        },
+        "override": null
+      },
+      {
+        "id": "76:822",
+        "name": "State=Error",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "state": "Error"
+        },
+        "override": null
+      },
+      {
+        "id": "76:824",
+        "name": "State=Disabled",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "state": "Disabled"
+        },
+        "override": null
+      },
+      {
+        "id": "137:986",
+        "name": "State=Skeleton",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "state": "Skeleton"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "365:557",
+    "name": "Input search",
+    "page": "Input search",
+    "pageId": "365:488",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Focused",
+          "Active",
+          "Filled",
+          "Disabled",
+          "Skeleton"
+        ]
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Search",
+          "Time",
+          "Date",
+          "Stepper"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "Default",
+      "type": "Search"
+    },
+    "variants": [
+      {
+        "id": "365:552",
+        "name": "State=Active, Type=Search",
+        "width": 332,
+        "height": 132,
+        "props": {
+          "state": "Active",
+          "type": "Search"
+        },
+        "override": null
+      },
+      {
+        "id": "399:262",
+        "name": "State=Active, Type=Time",
+        "width": 334,
+        "height": 236,
+        "props": {
+          "state": "Active",
+          "type": "Time"
+        },
+        "override": null
+      },
+      {
+        "id": "399:346",
+        "name": "State=Active, Type=Stepper",
+        "width": 343,
+        "height": 136,
+        "props": {
+          "state": "Active",
+          "type": "Stepper"
+        },
+        "override": null
+      },
+      {
+        "id": "399:376",
+        "name": "State=Active, Type=Date",
+        "width": 335,
+        "height": 380,
+        "props": {
+          "state": "Active",
+          "type": "Date"
+        },
+        "override": null
+      },
+      {
+        "id": "365:556",
+        "name": "State=Filled, Type=Search",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Filled",
+          "type": "Search"
+        },
+        "override": null
+      },
+      {
+        "id": "365:555",
+        "name": "State=Default, Type=Search",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Default",
+          "type": "Search"
+        },
+        "override": null
+      },
+      {
+        "id": "399:388",
+        "name": "State=Default, Type=Time",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Default",
+          "type": "Time"
+        },
+        "override": null
+      },
+      {
+        "id": "399:408",
+        "name": "State=Default, Type=Date",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Default",
+          "type": "Date"
+        },
+        "override": null
+      },
+      {
+        "id": "399:427",
+        "name": "State=Default, Type=Stepper",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Default",
+          "type": "Stepper"
+        },
+        "override": null
+      },
+      {
+        "id": "399:431",
+        "name": "State=Focused, Type=Stepper",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Focused",
+          "type": "Stepper"
+        },
+        "override": null
+      },
+      {
+        "id": "399:435",
+        "name": "State=Filled, Type=Stepper",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Filled",
+          "type": "Stepper"
+        },
+        "override": null
+      },
+      {
+        "id": "399:439",
+        "name": "State=Disabled, Type=Stepper",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Disabled",
+          "type": "Stepper"
+        },
+        "override": null
+      },
+      {
+        "id": "399:412",
+        "name": "State=Focused, Type=Date",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Focused",
+          "type": "Date"
+        },
+        "override": null
+      },
+      {
+        "id": "399:416",
+        "name": "State=Filled, Type=Date",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Filled",
+          "type": "Date"
+        },
+        "override": null
+      },
+      {
+        "id": "399:420",
+        "name": "State=Disabled, Type=Date",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Disabled",
+          "type": "Date"
+        },
+        "override": null
+      },
+      {
+        "id": "399:393",
+        "name": "State=Focused, Type=Time",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Focused",
+          "type": "Time"
+        },
+        "override": null
+      },
+      {
+        "id": "399:397",
+        "name": "State=Filled, Type=Time",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Filled",
+          "type": "Time"
+        },
+        "override": null
+      },
+      {
+        "id": "399:401",
+        "name": "State=Disabled, Type=Time",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Disabled",
+          "type": "Time"
+        },
+        "override": null
+      },
+      {
+        "id": "365:554",
+        "name": "State=Disabled, Type=Search",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Disabled",
+          "type": "Search"
+        },
+        "override": null
+      },
+      {
+        "id": "365:553",
+        "name": "State=Skeleton, Type=Search",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Skeleton",
+          "type": "Search"
+        },
+        "override": null
+      },
+      {
+        "id": "399:405",
+        "name": "State=Skeleton, Type=Time",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Skeleton",
+          "type": "Time"
+        },
+        "override": null
+      },
+      {
+        "id": "399:424",
+        "name": "State=Skeleton, Type=Date",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Skeleton",
+          "type": "Date"
+        },
+        "override": null
+      },
+      {
+        "id": "399:446",
+        "name": "State=Skeleton, Type=Stepper",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Skeleton",
+          "type": "Stepper"
+        },
+        "override": null
+      },
+      {
+        "id": "365:551",
+        "name": "State=Focused, Type=Search",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "state": "Focused",
+          "type": "Search"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "402:1209",
+    "name": "Content",
+    "page": "List",
+    "pageId": "354:2575",
+    "schema": {
+      "icon": {
+        "type": "string",
+        "values": []
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Image",
+          "Icon"
+        ]
+      },
+      "background": {
+        "type": "string",
+        "values": [
+          "On",
+          "Off",
+          "None"
+        ]
+      },
+      "size": {
+        "type": "string",
+        "values": [
+          "44",
+          "16",
+          "32"
+        ]
+      }
+    },
+    "defaults": {
+      "icon": "128:835",
+      "type": "Icon",
+      "background": "On",
+      "size": "44"
+    },
+    "variants": [
+      {
+        "id": "402:1208",
+        "name": "Type=Icon, Background=On, Size=44",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "icon": "128:835",
+          "type": "Icon",
+          "background": "On",
+          "size": "44"
+        },
+        "override": null
+      },
+      {
+        "id": "625:1013",
+        "name": "Type=Icon, Background=On, Size=32",
+        "width": 32,
+        "height": 32,
+        "props": {
+          "icon": "128:835",
+          "type": "Icon",
+          "background": "On",
+          "size": "32"
+        },
+        "override": null
+      },
+      {
+        "id": "475:1398",
+        "name": "Type=Icon, Background=Off, Size=16",
+        "width": 16,
+        "height": 16,
+        "props": {
+          "icon": "128:835",
+          "type": "Icon",
+          "background": "Off",
+          "size": "16"
+        },
+        "override": null
+      },
+      {
+        "id": "402:1207",
+        "name": "Type=Image, Background=None, Size=44",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "icon": "128:835",
+          "type": "Image",
+          "background": "None",
+          "size": "44"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "475:2235",
+    "name": "List item",
+    "page": "List",
+    "pageId": "354:2575",
+    "schema": {
+      "caption": {
+        "type": "boolean",
+        "values": []
+      },
+      "size": {
+        "type": "string",
+        "values": [
+          "S",
+          "M"
+        ]
+      },
+      "state": {
+        "type": "string",
+        "values": [
+          "Disabled",
+          "Active",
+          "Hover",
+          "Default",
+          "Skeleton",
+          "Notification read",
+          "Notification unread"
+        ]
+      },
+      "icon": {
+        "type": "boolean",
+        "values": []
+      },
+      "notificationTitle": {
+        "type": "string",
+        "values": []
+      },
+      "notificationCaption": {
+        "type": "string",
+        "values": []
+      }
+    },
+    "defaults": {
+      "caption": true,
+      "size": "M",
+      "state": "Default",
+      "icon": true,
+      "notificationTitle": "Your table is ready in 30 min",
+      "notificationCaption": "Maison Amber · 16:58"
+    },
+    "variants": [
+      {
+        "id": "475:2234",
+        "name": "State=Skeleton, Size=S",
+        "width": 345,
+        "height": 26,
+        "props": {
+          "caption": true,
+          "size": "S",
+          "state": "Skeleton",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2232",
+        "name": "State=Disabled, Size=S",
+        "width": 345,
+        "height": 26,
+        "props": {
+          "caption": true,
+          "size": "S",
+          "state": "Disabled",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2233",
+        "name": "State=Active, Size=S",
+        "width": 345,
+        "height": 26,
+        "props": {
+          "caption": true,
+          "size": "S",
+          "state": "Active",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2229",
+        "name": "State=Hover, Size=S",
+        "width": 345,
+        "height": 26,
+        "props": {
+          "caption": true,
+          "size": "S",
+          "state": "Hover",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2231",
+        "name": "State=Default, Size=S",
+        "width": 345,
+        "height": 26,
+        "props": {
+          "caption": true,
+          "size": "S",
+          "state": "Default",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2227",
+        "name": "State=Skeleton, Size=M",
+        "width": 345,
+        "height": 44,
+        "props": {
+          "caption": true,
+          "size": "M",
+          "state": "Skeleton",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2226",
+        "name": "State=Disabled, Size=M",
+        "width": 345,
+        "height": 44,
+        "props": {
+          "caption": true,
+          "size": "M",
+          "state": "Disabled",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2230",
+        "name": "State=Active, Size=M",
+        "width": 345,
+        "height": 44,
+        "props": {
+          "caption": true,
+          "size": "M",
+          "state": "Active",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2225",
+        "name": "State=Hover, Size=M",
+        "width": 345,
+        "height": 44,
+        "props": {
+          "caption": true,
+          "size": "M",
+          "state": "Hover",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "475:2228",
+        "name": "State=Default, Size=M",
+        "width": 345,
+        "height": 44,
+        "props": {
+          "caption": true,
+          "size": "M",
+          "state": "Default",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "802:98",
+        "name": "State=Notification unread, Size=M",
+        "width": 343,
+        "height": 80,
+        "props": {
+          "caption": true,
+          "size": "M",
+          "state": "Notification unread",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      },
+      {
+        "id": "802:107",
+        "name": "State=Notification read, Size=M",
+        "width": 343,
+        "height": 80,
+        "props": {
+          "caption": true,
+          "size": "M",
+          "state": "Notification read",
+          "icon": true,
+          "notificationTitle": "Your table is ready in 30 min",
+          "notificationCaption": "Maison Amber · 16:58"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:13558",
+    "name": "Radio Buttons",
+    "page": "Radio buttons ",
+    "pageId": "10:13505",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Hovered",
+          "Pressed",
+          "Disabled"
+        ]
+      },
+      "status": {
+        "type": "string",
+        "values": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "Default",
+      "status": false
+    },
+    "variants": [
+      {
+        "id": "10:13559",
+        "name": "Status=False, State=Default",
+        "width": 24,
+        "height": 24,
+        "props": {
+          "state": "Default",
+          "status": "False"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13561",
+        "name": "Status=True, State=Default",
+        "width": 24,
+        "height": 24,
+        "props": {
+          "state": "Default",
+          "status": "True"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13564",
+        "name": "Status=False, State=Hovered",
+        "width": 24,
+        "height": 24,
+        "props": {
+          "state": "Hovered",
+          "status": "False"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13567",
+        "name": "Status=True, State=Hovered",
+        "width": 24,
+        "height": 24,
+        "props": {
+          "state": "Hovered",
+          "status": "True"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13571",
+        "name": "Status=False, State=Pressed",
+        "width": 24,
+        "height": 24,
+        "props": {
+          "state": "Pressed",
+          "status": "False"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13574",
+        "name": "Status=True, State=Pressed",
+        "width": 24,
+        "height": 24,
+        "props": {
+          "state": "Pressed",
+          "status": "True"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13578",
+        "name": "Status=False, State=Disabled",
+        "width": 24,
+        "height": 24,
+        "props": {
+          "state": "Disabled",
+          "status": "False"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13580",
+        "name": "Status=True, State=Disabled",
+        "width": 24,
+        "height": 24,
+        "props": {
+          "state": "Disabled",
+          "status": "True"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:13244",
+    "name": "Segment control",
+    "page": "Segment control",
+    "pageId": "10:13225",
+    "schema": {
+      "badge": {
+        "type": "boolean",
+        "values": []
+      },
+      "number": {
+        "type": "string",
+        "values": [
+          "2",
+          "3"
+        ]
+      },
+      "platform": {
+        "type": "string",
+        "values": [
+          "Desktop",
+          "Mobile"
+        ]
+      }
+    },
+    "defaults": {
+      "badge": true,
+      "number": "2",
+      "platform": "Desktop"
+    },
+    "variants": [
+      {
+        "id": "10:13245",
+        "name": "Platform=Mobile, Number=2",
+        "width": 343,
+        "height": 44,
+        "props": {
+          "badge": true,
+          "number": "2",
+          "platform": "Mobile"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13248",
+        "name": "Platform=Mobile, Number=3",
+        "width": 343,
+        "height": 44,
+        "props": {
+          "badge": true,
+          "number": "3",
+          "platform": "Mobile"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13252",
+        "name": "Platform=Desktop, Number=2",
+        "width": 216,
+        "height": 52,
+        "props": {
+          "badge": true,
+          "number": "2",
+          "platform": "Desktop"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13255",
+        "name": "Platform=Desktop, Number=3",
+        "width": 320,
+        "height": 52,
+        "props": {
+          "badge": true,
+          "number": "3",
+          "platform": "Desktop"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:13271",
+    "name": "Segment text",
+    "page": "Segment text",
+    "pageId": "10:13270",
+    "schema": {
+      "platform": {
+        "type": "string",
+        "values": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Disable",
+          "Active",
+          "Hover"
+        ]
+      }
+    },
+    "defaults": {
+      "platform": "Desktop",
+      "state": "Default"
+    },
+    "variants": [
+      {
+        "id": "10:13272",
+        "name": "State=Default, Platform=Mobile",
+        "width": 64,
+        "height": 36,
+        "props": {
+          "platform": "Mobile",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13274",
+        "name": "State=Active, Platform=Mobile",
+        "width": 64,
+        "height": 36,
+        "props": {
+          "platform": "Mobile",
+          "state": "Active"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13276",
+        "name": "State=Hover, Platform=Mobile",
+        "width": 64,
+        "height": 36,
+        "props": {
+          "platform": "Mobile",
+          "state": "Hover"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13278",
+        "name": "State=Disable, Platform=Mobile",
+        "width": 64,
+        "height": 36,
+        "props": {
+          "platform": "Mobile",
+          "state": "Disable"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13280",
+        "name": "State=Active, Platform=Desktop",
+        "width": 104,
+        "height": 52,
+        "props": {
+          "platform": "Desktop",
+          "state": "Active"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13282",
+        "name": "State=Hover, Platform=Desktop",
+        "width": 104,
+        "height": 52,
+        "props": {
+          "platform": "Desktop",
+          "state": "Hover"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13284",
+        "name": "State=Disable, Platform=Desktop",
+        "width": 104,
+        "height": 52,
+        "props": {
+          "platform": "Desktop",
+          "state": "Disable"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13286",
+        "name": "State=Default, Platform=Desktop",
+        "width": 104,
+        "height": 52,
+        "props": {
+          "platform": "Desktop",
+          "state": "Default"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "464:1333",
+    "name": "Select",
+    "page": "Select",
+    "pageId": "459:406",
+    "schema": {
+      "disabled": {
+        "type": "boolean",
+        "values": []
+      },
+      "helperText": {
+        "type": "boolean",
+        "values": []
+      },
+      "hover": {
+        "type": "boolean",
+        "values": []
+      },
+      "open": {
+        "type": "boolean",
+        "values": []
+      },
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Filled",
+          "Error"
+        ]
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Data",
+          "Time",
+          "Number",
+          "List"
+        ]
+      },
+      "scroll": {
+        "type": "boolean",
+        "values": []
+      }
+    },
+    "defaults": {
+      "disabled": false,
+      "helperText": true,
+      "hover": false,
+      "open": false,
+      "state": "Default",
+      "type": "Data",
+      "scroll": "Off"
+    },
+    "variants": [
+      {
+        "id": "464:1332",
+        "name": "Type=Data, State=Default, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Default",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1340",
+        "name": "Type=Time, State=Default, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Default",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1633",
+        "name": "Type=Number, State=Default, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Default",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1173",
+        "name": "Type=List, State=Default, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Default",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1331",
+        "name": "Type=Data, State=Error, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 76,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Error",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1623",
+        "name": "Type=Time, State=Error, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 76,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Error",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1783",
+        "name": "Type=Number, State=Error, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 76,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Error",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1311",
+        "name": "Type=List, State=Error, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 76,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Error",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1330",
+        "name": "Type=Data, State=Filled, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Filled",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1346",
+        "name": "Type=Time, State=Filled, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Filled",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1639",
+        "name": "Type=Number, State=Filled, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Filled",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1179",
+        "name": "Type=List, State=Filled, Hover=Off, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Filled",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1328",
+        "name": "Type=Data, State=Default, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": false,
+          "state": "Default",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1352",
+        "name": "Type=Time, State=Default, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": false,
+          "state": "Default",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1645",
+        "name": "Type=Number, State=Default, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": false,
+          "state": "Default",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1191",
+        "name": "Type=List, State=Default, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": false,
+          "state": "Default",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1326",
+        "name": "Type=Data, State=Filled, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": false,
+          "state": "Filled",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1358",
+        "name": "Type=Time, State=Filled, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": false,
+          "state": "Filled",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1651",
+        "name": "Type=Number, State=Filled, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": false,
+          "state": "Filled",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1197",
+        "name": "Type=List, State=Filled, Hover=On, Disabled=Off, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": false,
+          "state": "Filled",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1325",
+        "name": "Type=Data, State=Default, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": true,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Default",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1611",
+        "name": "Type=Time, State=Default, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": true,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Default",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1771",
+        "name": "Type=Number, State=Default, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": true,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Default",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1299",
+        "name": "Type=List, State=Default, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": true,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Default",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1334",
+        "name": "Type=Data, State=Filled, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": true,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Filled",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1617",
+        "name": "Type=Time, State=Filled, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": true,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Filled",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1777",
+        "name": "Type=Number, State=Filled, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": true,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Filled",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1305",
+        "name": "Type=List, State=Filled, Hover=Off, Disabled=On, Open=Off, Scroll=Off",
+        "width": 343,
+        "height": 56,
+        "props": {
+          "disabled": true,
+          "helperText": true,
+          "hover": false,
+          "open": false,
+          "state": "Filled",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1329",
+        "name": "Type=Data, State=Default, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "width": 343,
+        "height": 376,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": true,
+          "state": "Default",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1364",
+        "name": "Type=Time, State=Default, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "width": 343,
+        "height": 232,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": true,
+          "state": "Default",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1657",
+        "name": "Type=Number, State=Default, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "width": 343,
+        "height": 132,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": true,
+          "state": "Default",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1221",
+        "name": "Type=List, State=Default, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "width": 343,
+        "height": 246,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": true,
+          "state": "Default",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1554",
+        "name": "Type=Time, State=Filled, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "width": 343,
+        "height": 232,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": true,
+          "state": "Filled",
+          "type": "Time",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1714",
+        "name": "Type=Number, State=Filled, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "width": 343,
+        "height": 132,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": true,
+          "state": "Filled",
+          "type": "Number",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "639:1281",
+        "name": "Type=List, State=Filled, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "width": 343,
+        "height": 246,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": true,
+          "state": "Filled",
+          "type": "List",
+          "scroll": false
+        },
+        "override": null
+      },
+      {
+        "id": "464:1324",
+        "name": "Type=Data, State=Filled, Hover=On, Disabled=Off, Open=On, Scroll=Off",
+        "width": 343,
+        "height": 376,
+        "props": {
+          "disabled": false,
+          "helperText": true,
+          "hover": true,
+          "open": true,
+          "state": "Filled",
+          "type": "Data",
+          "scroll": false
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "344:1303",
+    "name": "Status bar",
+    "page": "Status bar",
+    "pageId": "344:1197",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "344:1303",
+        "name": "Status bar",
+        "width": 375,
+        "height": 52,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "384:1104",
+    "name": "Button",
+    "page": "Stepper",
+    "pageId": "384:552",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Defauilt",
+          "Hover",
+          "Pressed",
+          "Disabled"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "Defauilt"
+    },
+    "variants": [
+      {
+        "id": "384:1103",
+        "name": "State=Defauilt",
+        "width": 56,
+        "height": 56,
+        "props": {
+          "state": "Defauilt"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1102",
+        "name": "State=Hover",
+        "width": 56,
+        "height": 56,
+        "props": {
+          "state": "Hover"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1101",
+        "name": "State=Pressed",
+        "width": 56,
+        "height": 56,
+        "props": {
+          "state": "Pressed"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1100",
+        "name": "State=Disabled",
+        "width": 56,
+        "height": 56,
+        "props": {
+          "state": "Disabled"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "384:1135",
+    "name": "Stepper",
+    "page": "Stepper",
+    "pageId": "384:552",
+    "schema": {
+      "disabled": {
+        "type": "string",
+        "values": [
+          "Left",
+          "Right",
+          "All",
+          "None"
+        ]
+      },
+      "hover": {
+        "type": "string",
+        "values": [
+          "Right",
+          "None",
+          "Left"
+        ]
+      },
+      "pressed": {
+        "type": "string",
+        "values": [
+          "None",
+          "Right",
+          "Left"
+        ]
+      }
+    },
+    "defaults": {
+      "disabled": "None",
+      "hover": "None",
+      "pressed": "None"
+    },
+    "variants": [
+      {
+        "id": "384:1134",
+        "name": "Hover=None, Pressed=None, Disabled=None",
+        "width": 311,
+        "height": 56,
+        "props": {
+          "disabled": "None",
+          "hover": "None",
+          "pressed": "None"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1133",
+        "name": "Hover=Right, Pressed=None, Disabled=None",
+        "width": 311,
+        "height": 56,
+        "props": {
+          "disabled": "None",
+          "hover": "Right",
+          "pressed": "None"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1146",
+        "name": "Hover=Left, Pressed=None, Disabled=None",
+        "width": 311,
+        "height": 56,
+        "props": {
+          "disabled": "None",
+          "hover": "Left",
+          "pressed": "None"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1160",
+        "name": "Hover=None, Pressed=Right, Disabled=None",
+        "width": 311,
+        "height": 56,
+        "props": {
+          "disabled": "None",
+          "hover": "None",
+          "pressed": "Right"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1172",
+        "name": "Hover=None, Pressed=Left, Disabled=None",
+        "width": 311,
+        "height": 56,
+        "props": {
+          "disabled": "None",
+          "hover": "None",
+          "pressed": "Left"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1196",
+        "name": "Hover=None, Pressed=None, Disabled=Left",
+        "width": 311,
+        "height": 56,
+        "props": {
+          "disabled": "Left",
+          "hover": "None",
+          "pressed": "None"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1210",
+        "name": "Hover=None, Pressed=None, Disabled=Right",
+        "width": 311,
+        "height": 56,
+        "props": {
+          "disabled": "Right",
+          "hover": "None",
+          "pressed": "None"
+        },
+        "override": null
+      },
+      {
+        "id": "384:1222",
+        "name": "Hover=None, Pressed=None, Disabled=All",
+        "width": 311,
+        "height": 56,
+        "props": {
+          "disabled": "All",
+          "hover": "None",
+          "pressed": "None"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "344:1060",
+    "name": "Tab Bar",
+    "page": "Tab bar",
+    "pageId": "341:130",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "344:1060",
+        "name": "Tab Bar",
+        "width": 375,
+        "height": 82,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "759:474",
+    "name": "Tab Bar",
+    "page": "Tab bar",
+    "pageId": "341:130",
+    "schema": {
+      "background": {
+        "type": "boolean",
+        "values": []
+      },
+      "buttonsStacked": {
+        "type": "boolean",
+        "values": []
+      },
+      "shadow": {
+        "type": "boolean",
+        "values": []
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Indicator",
+          "Tab Bar",
+          "Buttons"
+        ]
+      },
+      "rounded": {
+        "type": "boolean",
+        "values": []
+      }
+    },
+    "defaults": {
+      "background": true,
+      "buttonsStacked": false,
+      "shadow": true,
+      "type": "Indicator",
+      "rounded": false
+    },
+    "variants": [
+      {
+        "id": "759:475",
+        "name": "Type=Indicator, Buttons Stacked=Off",
+        "width": 375,
+        "height": 34,
+        "props": {
+          "background": true,
+          "buttonsStacked": false,
+          "shadow": true,
+          "type": "Indicator",
+          "rounded": false
+        },
+        "override": null
+      },
+      {
+        "id": "759:478",
+        "name": "Type=Tab Bar, Buttons Stacked=Off",
+        "width": 375,
+        "height": 82,
+        "props": {
+          "background": true,
+          "buttonsStacked": false,
+          "shadow": true,
+          "type": "Tab Bar",
+          "rounded": true
+        },
+        "override": null
+      },
+      {
+        "id": "759:522",
+        "name": "Type=Buttons, Buttons Stacked=Off",
+        "width": 375,
+        "height": 110,
+        "props": {
+          "background": true,
+          "buttonsStacked": false,
+          "shadow": true,
+          "type": "Buttons",
+          "rounded": false
+        },
+        "override": null
+      },
+      {
+        "id": "759:548",
+        "name": "Type=Buttons, Buttons Stacked=On",
+        "width": 375,
+        "height": 170,
+        "props": {
+          "background": true,
+          "buttonsStacked": true,
+          "shadow": true,
+          "type": "Buttons",
+          "rounded": false
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "344:1183",
+    "name": "Tab Item",
+    "page": "Tab bar",
+    "pageId": "341:130",
+    "schema": {
+      "active": {
+        "type": "boolean",
+        "values": []
+      }
+    },
+    "defaults": {
+      "active": false
+    },
+    "variants": [
+      {
+        "id": "344:1184",
+        "name": "Active=Off",
+        "width": 60,
+        "height": 40,
+        "props": {
+          "active": false
+        },
+        "override": null
+      },
+      {
+        "id": "344:1187",
+        "name": "Active=On",
+        "width": 60,
+        "height": 40,
+        "props": {
+          "active": true
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "4:864",
+    "name": "Text area",
+    "page": "Text area",
+    "pageId": "4:795",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Error Empty",
+          "Error Filled",
+          "Skeleton",
+          "Default",
+          "Hover",
+          "Focused Empty",
+          "Focused Filled",
+          "Filled"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "Default"
+    },
+    "variants": [
+      {
+        "id": "4:865",
+        "name": "State=Default",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "4:869",
+        "name": "State=Hover",
+        "width": 400,
+        "height": 52,
+        "props": {
+          "state": "Hover"
+        },
+        "override": null
+      },
+      {
+        "id": "4:873",
+        "name": "State=Focused Empty",
+        "width": 400,
+        "height": 96,
+        "props": {
+          "state": "Focused Empty"
+        },
+        "override": null
+      },
+      {
+        "id": "4:881",
+        "name": "State=Focused Filled",
+        "width": 400,
+        "height": 96,
+        "props": {
+          "state": "Focused Filled"
+        },
+        "override": null
+      },
+      {
+        "id": "4:889",
+        "name": "State=Filled",
+        "width": 400,
+        "height": 96,
+        "props": {
+          "state": "Filled"
+        },
+        "override": null
+      },
+      {
+        "id": "4:896",
+        "name": "State=Error Empty",
+        "width": 400,
+        "height": 72,
+        "props": {
+          "state": "Error Empty"
+        },
+        "override": null
+      },
+      {
+        "id": "4:902",
+        "name": "State=Error Filled",
+        "width": 400,
+        "height": 116,
+        "props": {
+          "state": "Error Filled"
+        },
+        "override": null
+      },
+      {
+        "id": "4:912",
+        "name": "State=Skeleton",
+        "width": 400,
+        "height": 96,
+        "props": {
+          "state": "Skeleton"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:13329",
+    "name": "Toggle",
+    "page": "Toggle",
+    "pageId": "10:13327",
+    "schema": {
+      "active": {
+        "type": "string",
+        "values": [
+          "Yes",
+          "No"
+        ]
+      }
+    },
+    "defaults": {
+      "active": false
+    },
+    "variants": [
+      {
+        "id": "10:13330",
+        "name": "Active=No",
+        "width": 52,
+        "height": 24,
+        "props": {
+          "active": "No"
+        },
+        "override": null
+      },
+      {
+        "id": "10:13335",
+        "name": "Active=Yes",
+        "width": 52,
+        "height": 24,
+        "props": {
+          "active": "Yes"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "426:55",
+    "name": "Logo mobile app",
+    "page": "Logo",
+    "pageId": "10:621",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "426:55",
+        "name": "Logo mobile app",
+        "width": 44,
+        "height": 44,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "426:89",
+    "name": "Logo",
+    "page": "Logo",
+    "pageId": "10:621",
+    "schema": {
+      "platform": {
+        "type": "string",
+        "values": [
+          "B2B",
+          "B2C"
+        ]
+      },
+      "size": {
+        "type": "string",
+        "values": [
+          "S",
+          "M",
+          "XS"
+        ]
+      },
+      "type": {
+        "type": "string",
+        "values": [
+          "Horizontal",
+          "Vertical"
+        ]
+      }
+    },
+    "defaults": {
+      "platform": "B2C",
+      "size": "M",
+      "type": "Horizontal"
+    },
+    "variants": [
+      {
+        "id": "426:88",
+        "name": "Platform=B2B, Type=Horizontal, Size=M",
+        "width": 247,
+        "height": 32,
+        "props": {
+          "platform": "B2B",
+          "size": "M",
+          "type": "Horizontal"
+        },
+        "override": null
+      },
+      {
+        "id": "435:152",
+        "name": "Platform=B2B, Type=Horizontal, Size=S",
+        "width": 186,
+        "height": 24,
+        "props": {
+          "platform": "B2B",
+          "size": "S",
+          "type": "Horizontal"
+        },
+        "override": null
+      },
+      {
+        "id": "426:87",
+        "name": "Platform=B2C, Type=Horizontal, Size=M",
+        "width": 140,
+        "height": 32,
+        "props": {
+          "platform": "B2C",
+          "size": "M",
+          "type": "Horizontal"
+        },
+        "override": null
+      },
+      {
+        "id": "426:86",
+        "name": "Platform=B2B, Type=Vertical, Size=M",
+        "width": 121,
+        "height": 52,
+        "props": {
+          "platform": "B2B",
+          "size": "M",
+          "type": "Vertical"
+        },
+        "override": null
+      },
+      {
+        "id": "435:209",
+        "name": "Platform=B2B, Type=Vertical, Size=S",
+        "width": 103,
+        "height": 44,
+        "props": {
+          "platform": "B2B",
+          "size": "S",
+          "type": "Vertical"
+        },
+        "override": null
+      },
+      {
+        "id": "437:2",
+        "name": "Platform=B2B, Type=Vertical, Size=XS",
+        "width": 75,
+        "height": 32,
+        "props": {
+          "platform": "B2B",
+          "size": "XS",
+          "type": "Vertical"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "10:9741",
+    "name": "Editor",
+    "page": "Roles",
+    "pageId": "10:9707",
+    "schema": {
+      "name": {
+        "type": "string",
+        "values": [
+          "Stasy",
+          "Kirill",
+          "Katrine"
+        ]
+      }
+    },
+    "defaults": {
+      "name": "Kirill"
+    },
+    "variants": [
+      {
+        "id": "10:9740",
+        "name": "Name=Kirill",
+        "width": 439,
+        "height": 164,
+        "props": {
+          "name": "Kirill"
+        },
+        "override": null
+      },
+      {
+        "id": "10:9739",
+        "name": "Name=Katrine",
+        "width": 426,
+        "height": 164,
+        "props": {
+          "name": "Katrine"
+        },
+        "override": null
+      },
+      {
+        "id": "10:9738",
+        "name": "Name=Stasy",
+        "width": 533,
+        "height": 164,
+        "props": {
+          "name": "Stasy"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "607:891",
+    "name": "Card menu",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "607:891",
+        "name": "Card menu",
+        "width": 361,
+        "height": 220,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "607:885",
+    "name": "Content",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "type": {
+        "type": "string",
+        "values": [
+          "Text",
+          "Photo"
+        ]
+      }
+    },
+    "defaults": {
+      "type": "Photo"
+    },
+    "variants": [
+      {
+        "id": "607:884",
+        "name": "Type=Text",
+        "width": 148,
+        "height": 156,
+        "props": {
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "607:883",
+        "name": "Type=Photo",
+        "width": 148,
+        "height": 156,
+        "props": {
+          "type": "Photo"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "726:1583",
+    "name": "Content",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "type": {
+        "type": "string",
+        "values": [
+          "Text",
+          "Photo"
+        ]
+      }
+    },
+    "defaults": {
+      "type": "Photo"
+    },
+    "variants": [
+      {
+        "id": "726:1584",
+        "name": "Type=Text",
+        "width": 64,
+        "height": 64,
+        "props": {
+          "type": "Text"
+        },
+        "override": null
+      },
+      {
+        "id": "726:1586",
+        "name": "Type=Photo",
+        "width": 64,
+        "height": 64,
+        "props": {
+          "type": "Photo"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "612:1124",
+    "name": "Restaurant map pin",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "numbers": {
+        "type": "boolean",
+        "values": []
+      },
+      "name": {
+        "type": "string",
+        "values": []
+      },
+      "number": {
+        "type": "string",
+        "values": []
+      },
+      "size": {
+        "type": "string",
+        "values": [
+          "32",
+          "44",
+          "52"
+        ]
+      },
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Selected"
+        ]
+      }
+    },
+    "defaults": {
+      "numbers": true,
+      "name": "Nordic Table Amsterdam",
+      "number": "+4",
+      "size": "32",
+      "state": "Default"
+    },
+    "variants": [
+      {
+        "id": "612:1125",
+        "name": "Size=32, State=Default",
+        "width": 88,
+        "height": 72,
+        "props": {
+          "numbers": true,
+          "name": "Nordic Table Amsterdam",
+          "number": "+4",
+          "size": "32",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "612:1130",
+        "name": "Size=44, State=Default",
+        "width": 88,
+        "height": 84,
+        "props": {
+          "numbers": true,
+          "name": "Nordic Table Amsterdam",
+          "number": "+4",
+          "size": "44",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "612:1135",
+        "name": "Size=52, State=Default",
+        "width": 88,
+        "height": 76,
+        "props": {
+          "numbers": true,
+          "name": "Nordic Table Amsterdam",
+          "number": "+4",
+          "size": "52",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:619",
+        "name": "Size=32, State=Selected",
+        "width": 88,
+        "height": 72,
+        "props": {
+          "numbers": true,
+          "name": "Nordic Table Amsterdam",
+          "number": "+4",
+          "size": "32",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:628",
+        "name": "Size=44, State=Selected",
+        "width": 88,
+        "height": 84,
+        "props": {
+          "numbers": true,
+          "name": "Nordic Table Amsterdam",
+          "number": "+4",
+          "size": "44",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:637",
+        "name": "Size=52, State=Selected",
+        "width": 88,
+        "height": 76,
+        "props": {
+          "numbers": true,
+          "name": "Nordic Table Amsterdam",
+          "number": "+4",
+          "size": "52",
+          "state": "Selected"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "640:3530",
+    "name": "Restaurant map pin / Nearby",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "": {
+        "type": "boolean",
+        "values": []
+      },
+      "count": {
+        "type": "string",
+        "values": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      "state": {
+        "type": "string",
+        "values": [
+          "Default",
+          "Selected"
+        ]
+      }
+    },
+    "defaults": {
+      "": true,
+      "count": "1",
+      "state": "Default"
+    },
+    "variants": [
+      {
+        "id": "640:2260",
+        "name": "Count=1, State=Default",
+        "width": 216,
+        "height": 76,
+        "props": {
+          "": true,
+          "count": "1",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2321",
+        "name": "Count=1, State=Selected",
+        "width": 216,
+        "height": 76,
+        "props": {
+          "": true,
+          "count": "1",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2387",
+        "name": "Count=2, State=Default",
+        "width": 216,
+        "height": 76,
+        "props": {
+          "": true,
+          "count": "2",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2448",
+        "name": "Count=2, State=Selected",
+        "width": 216,
+        "height": 76,
+        "props": {
+          "": true,
+          "count": "2",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2514",
+        "name": "Count=3, State=Default",
+        "width": 216,
+        "height": 76,
+        "props": {
+          "": true,
+          "count": "3",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2575",
+        "name": "Count=3, State=Selected",
+        "width": 216,
+        "height": 76,
+        "props": {
+          "": true,
+          "count": "3",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2641",
+        "name": "Count=4, State=Default",
+        "width": 216,
+        "height": 160,
+        "props": {
+          "": true,
+          "count": "4",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2702",
+        "name": "Count=4, State=Selected",
+        "width": 216,
+        "height": 160,
+        "props": {
+          "": true,
+          "count": "4",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2768",
+        "name": "Count=5, State=Default",
+        "width": 216,
+        "height": 160,
+        "props": {
+          "": true,
+          "count": "5",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2829",
+        "name": "Count=5, State=Selected",
+        "width": 216,
+        "height": 160,
+        "props": {
+          "": true,
+          "count": "5",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2895",
+        "name": "Count=6, State=Default",
+        "width": 216,
+        "height": 160,
+        "props": {
+          "": true,
+          "count": "6",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:2956",
+        "name": "Count=6, State=Selected",
+        "width": 216,
+        "height": 160,
+        "props": {
+          "": true,
+          "count": "6",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:3022",
+        "name": "Count=7, State=Default",
+        "width": 216,
+        "height": 244,
+        "props": {
+          "": true,
+          "count": "7",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:3083",
+        "name": "Count=7, State=Selected",
+        "width": 216,
+        "height": 244,
+        "props": {
+          "": true,
+          "count": "7",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:3149",
+        "name": "Count=8, State=Default",
+        "width": 216,
+        "height": 244,
+        "props": {
+          "": true,
+          "count": "8",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:3210",
+        "name": "Count=8, State=Selected",
+        "width": 216,
+        "height": 244,
+        "props": {
+          "": true,
+          "count": "8",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:3276",
+        "name": "Count=9, State=Default",
+        "width": 216,
+        "height": 244,
+        "props": {
+          "": true,
+          "count": "9",
+          "state": "Default"
+        },
+        "override": null
+      },
+      {
+        "id": "640:3337",
+        "name": "Count=9, State=Selected",
+        "width": 216,
+        "height": 244,
+        "props": {
+          "": true,
+          "count": "9",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "640:3464",
+        "name": "Count=10, State=Selected",
+        "width": 216,
+        "height": 328,
+        "props": {
+          "": true,
+          "count": "10",
+          "state": "Selected"
+        },
+        "override": null
+      },
+      {
+        "id": "619:736",
+        "name": "Count=10, State=Default",
+        "width": 216,
+        "height": 328,
+        "props": {
+          "": true,
+          "count": "10",
+          "state": "Default"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "723:1138",
+    "name": "Restaurant reservation card",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "723:1138",
+        "name": "Restaurant reservation card",
+        "width": 374,
+        "height": 108,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "582:161",
+    "name": "Placeholder",
+    "page": "Placeholder",
+    "pageId": "582:84",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "582:161",
+        "name": "Placeholder",
+        "width": 375,
+        "height": 384,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "586:183",
+    "name": "Icon",
+    "page": "Placeholder",
+    "pageId": "582:84",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Something went wrong",
+          "Sign in required",
+          "Empty",
+          "No internet connection",
+          "No results found"
+        ]
+      }
+    },
+    "defaults": {
+      "state": "No results found"
+    },
+    "variants": [
+      {
+        "id": "586:182",
+        "name": "State=Something went wrong",
+        "width": 144,
+        "height": 144,
+        "props": {
+          "state": "Something went wrong"
+        },
+        "override": null
+      },
+      {
+        "id": "586:181",
+        "name": "State=Sign in required",
+        "width": 144,
+        "height": 144,
+        "props": {
+          "state": "Sign in required"
+        },
+        "override": null
+      },
+      {
+        "id": "586:180",
+        "name": "State=Empty",
+        "width": 144,
+        "height": 144,
+        "props": {
+          "state": "Empty"
+        },
+        "override": null
+      },
+      {
+        "id": "586:179",
+        "name": "State=No internet connection",
+        "width": 144,
+        "height": 144,
+        "props": {
+          "state": "No internet connection"
+        },
+        "override": null
+      },
+      {
+        "id": "586:178",
+        "name": "State=No results found",
+        "width": 144,
+        "height": 144,
+        "props": {
+          "state": "No results found"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "625:1072",
+    "name": "Toast",
+    "page": "Toast",
+    "pageId": "625:935",
+    "schema": {},
+    "defaults": {},
+    "variants": [
+      {
+        "id": "625:1072",
+        "name": "Toast",
+        "width": 346,
+        "height": 52,
+        "props": {},
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "769:1212",
+    "name": "Booking recovery card",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "state": {
+        "type": "string",
+        "values": [
+          "Incomplete",
+          "Awaiting payment"
+        ]
+      },
+      "timeRemaining": {
+        "type": "string",
+        "values": []
+      }
+    },
+    "defaults": {
+      "state": "Incomplete",
+      "timeRemaining": "12:48"
+    },
+    "variants": [
+      {
+        "id": "769:1213",
+        "name": "State=Incomplete",
+        "width": 343,
+        "height": 72,
+        "props": {
+          "state": "Incomplete",
+          "timeRemaining": "12:48"
+        },
+        "override": null
+      },
+      {
+        "id": "769:1236",
+        "name": "State=Awaiting payment",
+        "width": 343,
+        "height": 72,
+        "props": {
+          "state": "Awaiting payment",
+          "timeRemaining": "12:48"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "790:1315",
+    "name": "Restaurant map pin / Content",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "size": {
+        "type": "string",
+        "values": [
+          "44",
+          "32",
+          "52"
+        ]
+      },
+      "stacked": {
+        "type": "boolean",
+        "values": []
+      }
+    },
+    "defaults": {
+      "size": "32",
+      "stacked": "Off"
+    },
+    "variants": [
+      {
+        "id": "790:1316",
+        "name": "Size=44, Stacked=Off",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "size": "44",
+          "stacked": false
+        },
+        "override": null
+      },
+      {
+        "id": "606:84",
+        "name": "Size=32, Stacked=Off",
+        "width": 32,
+        "height": 32,
+        "props": {
+          "size": "32",
+          "stacked": false
+        },
+        "override": null
+      },
+      {
+        "id": "606:85",
+        "name": "Size=52, Stacked=Off",
+        "width": 52,
+        "height": 52,
+        "props": {
+          "size": "52",
+          "stacked": false
+        },
+        "override": null
+      },
+      {
+        "id": "610:95",
+        "name": "Size=32, Stacked=On",
+        "width": 32,
+        "height": 32,
+        "props": {
+          "size": "32",
+          "stacked": true
+        },
+        "override": null
+      },
+      {
+        "id": "610:100",
+        "name": "Size=44, Stacked=On",
+        "width": 44,
+        "height": 44,
+        "props": {
+          "size": "44",
+          "stacked": true
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "808:5",
+    "name": "Photo pagination",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "position": {
+        "type": "string",
+        "values": [
+          "Start",
+          "Middle",
+          "End"
+        ]
+      }
+    },
+    "defaults": {
+      "position": "Start"
+    },
+    "variants": [
+      {
+        "id": "808:6",
+        "name": "Position=Start",
+        "width": 50,
+        "height": 6,
+        "props": {
+          "position": "Start"
+        },
+        "override": null
+      },
+      {
+        "id": "808:9",
+        "name": "Position=Middle",
+        "width": 50,
+        "height": 6,
+        "props": {
+          "position": "Middle"
+        },
+        "override": null
+      },
+      {
+        "id": "808:12",
+        "name": "Position=End",
+        "width": 50,
+        "height": 6,
+        "props": {
+          "position": "End"
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "808:15",
+    "name": "Restaurant photo card",
+    "page": "Card",
+    "pageId": "316:3",
+    "schema": {
+      "showPagination": {
+        "type": "boolean",
+        "values": []
+      }
+    },
+    "defaults": {
+      "showPagination": true
+    },
+    "variants": [
+      {
+        "id": "808:15",
+        "name": "Restaurant photo card",
+        "width": 375,
+        "height": 420,
+        "props": {
+          "showPagination": true
+        },
+        "override": null
+      }
+    ]
+  },
+  {
+    "id": "882:619",
+    "name": "Top bar",
+    "page": "Status bar",
+    "pageId": "344:1197",
+    "schema": {
+      "navigation": {
+        "type": "string",
+        "values": [
+          "Root",
+          "Back"
+        ]
+      },
+      "rounded": {
+        "type": "boolean",
+        "values": []
+      },
+      "background": {
+        "type": "boolean",
+        "values": []
+      },
+      "shadow": {
+        "type": "boolean",
+        "values": []
+      },
+      "statusBar": {
+        "type": "boolean",
+        "values": []
+      },
+      "navigationRow": {
+        "type": "boolean",
+        "values": []
+      },
+      "showTitle": {
+        "type": "boolean",
+        "values": []
+      },
+      "customHeader": {
+        "type": "boolean",
+        "values": []
+      },
+      "additionalContent": {
+        "type": "boolean",
+        "values": []
+      },
+      "title": {
+        "type": "string",
+        "values": []
+      },
+      "action1": {
+        "type": "boolean",
+        "values": []
+      },
+      "action2": {
+        "type": "boolean",
+        "values": []
+      },
+      "actionLabel": {
+        "type": "string",
+        "values": []
+      }
+    },
+    "defaults": {
+      "navigation": "Root",
+      "rounded": true,
+      "background": true,
+      "shadow": false,
+      "statusBar": true,
+      "navigationRow": true,
+      "showTitle": true,
+      "customHeader": false,
+      "additionalContent": false,
+      "title": "Favorites",
+      "action1": false,
+      "action2": false,
+      "actionLabel": "Clear"
+    },
+    "variants": [
+      {
+        "id": "882:620",
+        "name": "Navigation=Root, Rounded=On",
+        "width": 375,
+        "height": 112,
+        "props": {
+          "navigation": "Root",
+          "rounded": true,
+          "background": true,
+          "shadow": false,
+          "statusBar": true,
+          "navigationRow": true,
+          "showTitle": true,
+          "customHeader": false,
+          "additionalContent": false,
+          "title": "Favorites",
+          "action1": false,
+          "action2": false,
+          "actionLabel": "Clear"
+        },
+        "override": null
+      },
+      {
+        "id": "882:662",
+        "name": "Navigation=Root, Rounded=Off",
+        "width": 375,
+        "height": 112,
+        "props": {
+          "navigation": "Root",
+          "rounded": false,
+          "background": true,
+          "shadow": false,
+          "statusBar": true,
+          "navigationRow": true,
+          "showTitle": true,
+          "customHeader": false,
+          "additionalContent": false,
+          "title": "Favorites",
+          "action1": false,
+          "action2": false,
+          "actionLabel": "Clear"
+        },
+        "override": null
+      },
+      {
+        "id": "882:704",
+        "name": "Navigation=Back, Rounded=On",
+        "width": 375,
+        "height": 112,
+        "props": {
+          "navigation": "Back",
+          "rounded": true,
+          "background": true,
+          "shadow": false,
+          "statusBar": true,
+          "navigationRow": true,
+          "showTitle": true,
+          "customHeader": false,
+          "additionalContent": false,
+          "title": "Favorites",
+          "action1": false,
+          "action2": false,
+          "actionLabel": "Clear"
+        },
+        "override": null
+      },
+      {
+        "id": "882:746",
+        "name": "Navigation=Back, Rounded=Off",
+        "width": 375,
+        "height": 112,
+        "props": {
+          "navigation": "Back",
+          "rounded": false,
+          "background": true,
+          "shadow": false,
+          "statusBar": true,
+          "navigationRow": true,
+          "showTitle": true,
+          "customHeader": false,
+          "additionalContent": false,
+          "title": "Favorites",
+          "action1": false,
+          "action2": false,
+          "actionLabel": "Clear"
+        },
+        "override": null
+      }
+    ]
+  }
+]

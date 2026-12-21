@@ -1,0 +1,16 @@
+.button {
+  min-height: 44px;
+  padding: 0 var(--space-4);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: var(--aura-type-body-med14-font-weight);
+  line-height: var(--aura-type-body-med14-line-height);
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.button:active { transform: translateY(1px); }
+.button--primary { background: var(--color-brand); color: var(--color-on-brand); }
+.button--primary:hover { background: var(--color-brand-hover); }
+.button--secondary { background: var(--color-surface); border-color: var(--color-border); color: var(--color-text); }
+.button--ghost { background: transparent; color: var(--color-text-muted); }

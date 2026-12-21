@@ -1,0 +1,107 @@
+/* Profile mobile: 88:10498, 88:11551, 98:1710, 99:2024/2206,
+   104:22281 and 106:25341/25521. Controller-owned live data is preserved. */
+.prototype .account-page[data-view=payment] .flow-header{height:44px;min-height:44px;padding:0 16px}
+.prototype .account-page[data-view=payment] .account-scroll{padding-bottom:49px}
+.prototype .account-page[data-view=payment] .profile-actions{padding:0 16px;margin:0;gap:8px}
+.prototype .account-page[data-view=payment] .profile-payment-list{padding:var(--aura-spacing-8) 0 170px;gap:var(--aura-spacing-8)}
+.prototype .profile-payment-group.profile-content-surface{padding:0;overflow:hidden;flex:none}
+.prototype .profile-payment-group>h2{margin:0;padding:16px 16px 0;font:700 20px/24px 'PT Root UI',sans-serif;color:var(--aura-color-text-primary,#2f3337)}
+.prototype .profile-payment-rows.profile-content-surface{padding:0;overflow:hidden}
+.prototype .profile-payment-rows>.profile-saved-payment+.profile-saved-payment{position:relative}
+.prototype .profile-payment-rows>.profile-saved-payment+.profile-saved-payment::before{content:'';position:absolute;inset-inline:16px;top:0;height:1px;background:#ebebeb}
+.prototype .profile-saved-payment .app-list-item>div{min-height:76px;padding:16px;gap:12px;background:transparent}
+.prototype .profile-saved-payment .list-item-media{flex:none;width:44px;height:44px;background:transparent;border-radius:16px}
+.prototype .profile-saved-payment .list-item-media>img{width:44px;height:44px;object-fit:cover;border-radius:16px}
+.prototype .profile-saved-payment .app-list-item .list-item-trailing{display:flex;align-items:center;gap:12px;flex:0 0 auto;width:auto;height:44px}
+.prototype .profile-payment-remove{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:10px;border:0;border-radius:12px;background:transparent;color:var(--aura-color-text-secondary,#7d7e7f)}
+.prototype .profile-payment-remove>span{display:block;width:24px;height:24px;background:currentColor;mask:var(--payment-delete-icon) center/contain no-repeat}
+.prototype .profile-payment-remove:focus-visible{outline:2px solid var(--aura-color-accent-primary,#ff6c53);outline-offset:2px}
+.prototype .payment-apple-media{display:block;position:relative;width:44px;height:44px;overflow:hidden;border-radius:12px;background:#000}
+.prototype .payment-apple-media>img{position:absolute;top:0;left:-27.72%;width:155.44%;max-width:none;height:100%}
+.prototype .profile-payment-empty{min-height:320px;padding:0 16px;gap:0;justify-content:center}
+.prototype .profile-payment-empty>img{width:144px;height:144px;flex:none}
+.prototype .profile-payment-empty>h2{font:700 20px/24px 'PT Root UI',sans-serif;margin:0}
+.prototype .profile-payment-empty>p{margin:4px 0 0;padding:0 16px;font:500 16px/24px 'PT Root UI',sans-serif;color:#2f3337}
+.prototype .profile-payment-empty>.primary{height:52px;min-height:52px;margin-top:40px;width:100%;flex:none}
+.prototype .profile-method-sheet .payment-method-choices{border:0;gap:var(--aura-spacing-16);margin:var(--aura-spacing-8) 0 var(--bottom-content-gap,4px)}
+.prototype .profile-card-sheet.filter-sheet{height:100%;max-height:100%;border-radius:0;padding:0;overflow:hidden}
+.prototype .profile-card-sheet.filter-sheet>[data-profile-card]{display:flex;flex-direction:column;flex:1;min-height:0;gap:0;overflow-y:auto;padding:var(--aura-spacing-8) 0 110px;scroll-padding-bottom:110px;overscroll-behavior:contain}
+.prototype .profile-card-sheet.filter-sheet>[data-profile-card]>section{flex:none}
+.prototype .profile-card-sheet.filter-sheet>[data-profile-card]>section+section{margin-block-start:var(--aura-spacing-8)}
+.prototype .profile-card-sheet.filter-sheet>[data-profile-card]>.flow-error:not(:empty){margin-block:var(--aura-spacing-8)}
+.prototype .profile-card-sheet.filter-sheet>[data-profile-card]>.page-floating-actions{margin-block-start:auto!important}
+.prototype .profile-method-sheet.filter-sheet{height:100%;max-height:100%;border-radius:0;padding:0;overflow:hidden}
+.prototype .profile-method-sheet .payment-method-content{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.prototype .payment-method-choices .payment-method-external{display:block;width:24px;height:24px;background:var(--aura-color-text-secondary,#7d7e7f);mask:url('./assets/icons/external_link_outline_24--8-1169.svg') center/contain no-repeat}
+.prototype .payment-method-choices>button{padding:0;background:white;min-height:44px;width:100%;text-align:left;border-radius:0}
+.prototype .payment-method-choices .app-list-item [data-name="Content"]{box-sizing:border-box;flex:0 0 44px;width:44px;height:44px}
+.prototype .payment-method-choices .app-list-item [data-name="Content"]:not(.list-item-media){padding:10px;border-radius:var(--aura-radius-16);background:#f6f7f8}
+.prototype .payment-method-choices .list-item-trailing>img{width:24px;height:24px}
+.prototype .profile-card-sheet .profile-card-country>img{width:24px;height:24px;rotate:none}
+.prototype .profile-card-sheet .profile-card-input{padding:8px 12px}
+.prototype .profile-card-sheet label.profile-card-input{position:relative}
+.prototype .profile-card-sheet .profile-card-input.has-input-completion{padding-inline-end:48px}
+.prototype .profile-card-sheet .profile-card-input>.aura-input-completion{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);width:24px;height:24px;pointer-events:none;background:var(--aura-color-accent-green);mask:var(--completion-icon) center/24px 24px no-repeat}
+.prototype .profile-card-sheet .profile-card-input>.aura-input-completion[hidden]{display:none}
+.prototype .profile-card-sheet .profile-card-input--with-icon{
+  display:grid;
+  grid-template-columns:24px minmax(0,1fr);
+  grid-template-rows:16px 24px;
+  column-gap:var(--aura-spacing-8);
+  align-content:center;
+  align-items:center;
+}
+.prototype .profile-card-input--with-icon>span:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prototype .profile-card-input--with-icon::before{
+  content:"";
+  grid-area:1 / 1 / 3 / 2;
+  width:24px;
+  height:24px;
+  background:var(--aura-color-text-secondary);
+  mask:var(--card-field-icon) center / contain no-repeat;
+}
+.prototype .profile-card-input--with-icon:has([name=card]){--card-field-icon:url('./assets/icons/payment_card_outline_24--8-1402.svg')}
+.prototype .profile-card-input--with-icon:has([name=expiry]){--card-field-icon:url('./assets/icons/calendar_outline_24--8-2185.svg')}
+.prototype .profile-card-input--with-icon:has([name=cvc]){--card-field-icon:url('./assets/icons/lock_outline_24--8-2206.svg')}
+.prototype .profile-card-sheet .profile-card-input.profile-card-input--with-icon.has-input-completion{padding-inline-end:12px}
+.prototype .profile-card-input--with-icon.has-input-completion input,.prototype .profile-card-input--with-icon.has-input-completion>span:first-child{padding-inline-end:calc(24px + var(--aura-spacing-12))}
+.prototype .profile-card-sheet .profile-card-input.profile-card-input--with-icon>.aura-input-completion{top:50%;bottom:auto;transform:translateY(-50%)}
+.prototype .profile-card-sheet [data-profile-card]>section>h3{
+  margin:0;
+  font:var(--aura-type-title-h4-font-weight) var(--aura-type-title-h4-font-size)/var(--aura-type-title-h4-line-height) var(--aura-type-title-h4-font-family),sans-serif
+}
+.prototype .profile-confirm-sheet .profile-confirm-copy{gap:8px}
+.prototype .profile-confirm-sheet .profile-confirm-copy p{margin:0}
+.prototype .profile-country-picker{position:absolute;inset:0;z-index:4;border-radius:0;padding:0;background:white;min-height:0;max-height:100%;overflow:hidden}
+.prototype .profile-country-picker>.status{position:relative;flex:none;height:52px;min-height:52px;width:100%}
+.prototype .profile-country-picker>header.flow-header{padding:0 16px;margin:0;height:44px;min-height:44px;gap:4px}
+.prototype .profile-country-picker>header h2{flex:1;min-width:0;font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .profile-country-picker>.profile-country-search{margin:12px 16px 0;width:calc(100% - 32px);height:52px;flex:none}
+.prototype .profile-country-picker>.profile-country-chips{margin:8px 16px 0;flex:none;min-height:32px}
+.prototype .profile-country-chips[hidden]{display:none}
+.prototype .profile-country-chips>button{display:flex;align-items:center;gap:4px;border-radius:var(--aura-radius-10,10px);background:var(--aura-color-background-primary-invert,#2f3337);color:var(--aura-color-text-primary-invert,#fff);padding:4px 12px;height:32px;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-country-chips img{width:16px;height:16px}
+.prototype .profile-country-picker>.profile-country-results{margin:0 16px 16px;overflow-y:auto;flex:1;min-height:0}
+.prototype .profile-country-results>label{position:relative;min-height:30px;height:auto;padding:0;margin-bottom:16px;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-country-results .app-list-item>div{padding:3px 2px 3px 0;gap:8px;min-height:30px;background:white}
+.prototype .profile-country-results .app-list-item .list-item-title{font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .profile-country-results .app-list-item [data-name=Layout]{padding:0}
+.prototype .profile-country-results .list-item-trailing{flex:0 0 20px;width:20px;height:20px}
+.prototype .profile-country-results>label:last-child{margin-bottom:0}
+.prototype .profile-country-results input{position:absolute;inset:0;width:20px;height:20px;margin:0;opacity:0;z-index:1;cursor:pointer}
+.prototype .profile-country-check{width:20px;height:20px;flex:none;border:2px solid #c8ccd0;border-radius:4px;background:white}
+.prototype .profile-country-results input:checked+.profile-country-check{border:0;background:center/20px 20px no-repeat url('./assets/figma/94-53/149a5.svg')}
+.prototype .profile-country-results input:focus-visible+.profile-country-check{outline:2px solid #2072eb;outline-offset:2px}
+.prototype .profile-country-footer{flex:none;padding:8px 16px calc(8px + var(--system-bottom,34px));background:white}
+.prototype .profile-country-footer>.primary{height:52px;width:100%;border-radius:16px;font:700 16px/24px 'PT Root UI',sans-serif}
+
+/* Full billing fields requested by the user; preserve the existing input tokens. */
+.prototype .profile-card-sheet{max-height:calc(100% - 52px);scroll-padding-bottom:16px}
+
+.prototype [data-address-field]{position:relative}
+.prototype .profile-address-suggestions{position:absolute;top:calc(100% + 4px);left:-1px;right:-1px;z-index:4;max-height:200px;overflow-y:auto;border:1px solid #c8ccd0;border-radius:16px;background:white;padding:4px;box-shadow:var(--aura-shadow-forbtn)}
+.prototype .profile-address-suggestions[hidden]{display:none}
+.prototype .profile-address-suggestions>button{display:block;width:100%;text-align:left;border-radius:12px;background:white}
+.prototype .profile-address-suggestions>button[aria-selected=true],.prototype .profile-address-suggestions>button:hover{background:#f5f7f9}
+.prototype .profile-address-suggestions .app-list-item>div{padding:8px;min-height:44px;background:transparent}
+.prototype .profile-address-suggestions .list-item-title{font:500 16px/24px 'PT Root UI',sans-serif}

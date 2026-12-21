@@ -1,0 +1,48 @@
+/* Mobile Main full 137:6690. Keep the existing tab bar and search backing. */
+.prototype .home-body>.categories {background:#fff;border-radius:24px;padding:16px;gap:4px}
+.prototype .home-body>.data-block:has(>.collection) {background:#fff;border-radius:24px}
+.prototype .home-body .collection {padding:12px 16px 16px}
+.prototype .home-body .collection:has(>.restaurant) {padding-bottom:var(--restaurant-feed-end-padding)}
+/* The 24px title is centered in the 32px header. */
+.prototype .home-body .collection header {margin-bottom:calc(var(--aura-spacing-16) - var(--aura-spacing-4))}
+.prototype .home-body .collection>.restaurant {margin:0 0 var(--restaurant-list-gap)}
+.prototype .home-body .collection>.restaurant:last-child {margin-bottom:0}
+.prototype .home-body .collection header button {display:flex;align-items:center;gap:8px;padding:8px;font:700 14px/20px 'PT Root UI',sans-serif;color:#2f3337}
+.prototype .home-body .collection header button img {width:20px;height:20px}
+.prototype .home-body>.gift-wrap {padding:20px 0 8px}
+.prototype .home-body .gift {height:214px;background:none;border-radius:24px;isolation:isolate}
+.prototype .home-body .gift::before {content:'';position:absolute;inset:0 0 auto;height:90px;border-radius:24px 24px 0 0;z-index:0}
+.prototype .home-body .gift::after {height:152px;border-radius:24px;z-index:2}
+.prototype .home-body .gift>img {width:211.5px;height:141px;top:-15px;left:50%;transform:translateX(-50%);z-index:1}
+.prototype .home-body .gift>b {position:absolute;inset:auto 0 0;height:152px;display:flex;align-items:center;justify-content:center;padding:48px 32px;z-index:3;font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .home-body .gift-trigger {z-index:4;border-radius:24px}
+.prototype .home-body>.offer-wrap {padding:8px 0}
+.prototype .home-body .offer {min-height:0;border-radius:24px;padding:16px;gap:32px;background:linear-gradient(139.632deg,#57b9ff 3%,#dbf0ff 149%)}
+.prototype .home-body .offer-content {display:grid;gap:var(--aura-spacing-16);min-width:0}
+.prototype .home-body .offer h2 {margin:0;font:700 20px/24px 'PT Root UI',sans-serif;color:#fff}
+.prototype .home-body .offer-stack {position:relative;isolation:isolate;padding-bottom:12px}
+.prototype .home-body .offer-stack::before,.prototype .home-body .offer-stack::after {content:'';position:absolute;left:50%;transform:translateX(-50%);width:100%;height:155px;border-radius:16px;z-index:-1}
+.prototype .home-body .offer-stack::before {max-width:295px;bottom:6px;background:#ebf6ff}
+.prototype .home-body .offer-stack::after {max-width:263px;bottom:0;background:#ccebff;z-index:-2}
+.prototype .home-body .offer-card {display:grid;grid-template-columns:130px minmax(0,1fr);margin:0;min-height:0;border-radius:16px;background:#f5f7f9;box-shadow:none}
+.prototype .home-body .offer-card>.offer-photo {position:relative;padding:0;min-height:0}
+.prototype .home-body .offer-photo>img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:16px 0 0 16px}
+.prototype .home-body .offer-card>.offer-details {display:grid;gap:24px;padding:16px 12px;border-radius:16px;background:#fff;color:#2f3337;font:500 16px/24px 'PT Root UI',sans-serif}
+.prototype .home-body .offer-summary {display:grid;justify-items:start;gap:8px;min-width:0}
+.prototype .home-body .offer-restaurant {width:100%;min-width:0}
+.prototype .home-body .offer-card .offer-count {height:32px;padding:6px 12px;margin:0;border-radius:var(--aura-radius-10,10px);background:#fff1f0;color:#ff6c53;font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .home-body .offer-card p {margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prototype .home-body .offer-card .muted {color:#7d7e7f}
+.prototype .home-body .offer>button {height:52px;border-radius:16px;color:#000106;font:700 16px/20px 'PT Root UI',sans-serif;box-shadow:0 0 8px #0502140a,0 2px 4px #0502140a}
+
+.prototype .home-body .gift::before {background-image:url("data:image/svg+xml;utf8,<svg viewBox='0 0 375 90' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><g transform='matrix(5.8218 11.306 -23.975 2.0241 208.55 55.938)' opacity='1'><rect height='142.71' width='96.887' fill='url(%23grad)' id='quad' shape-rendering='crispEdges'/><use href='%23quad' transform='scale(1 -1)'/><use href='%23quad' transform='scale(-1 1)'/><use href='%23quad' transform='scale(-1 -1)'/></g><defs><linearGradient id='grad' gradientUnits='userSpaceOnUse' x2='5' y2='5'><stop stop-color='rgba(217,214,255,1)' offset='0'/><stop stop-color='rgba(180,173,255,1)' offset='1'/></linearGradient></defs></svg>")}
+.prototype .home-body .gift::after {background-image:url("data:image/svg+xml;utf8,<svg viewBox='0 0 375 152' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><g transform='matrix(0.98396 12.297 -30.339 2.2628 203.35 76)' opacity='1'><rect height='116.41' width='138.11' fill='url(%23grad)' id='quad' shape-rendering='crispEdges'/><use href='%23quad' transform='scale(1 -1)'/><use href='%23quad' transform='scale(-1 1)'/><use href='%23quad' transform='scale(-1 -1)'/></g><defs><linearGradient id='grad' gradientUnits='userSpaceOnUse' x2='5' y2='5'><stop stop-color='rgba(138,128,255,1)' offset='0'/><stop stop-color='rgba(177,171,255,1)' offset='0.5'/><stop stop-color='rgba(217,214,255,1)' offset='1'/></linearGradient></defs></svg>")}
+
+/* User correction 2026-12-07: show the gray recovery card on a white surface. */
+.prototype .home-body>[data-recovery-slot]:not(:empty) {
+  display:flow-root;
+  background:var(--aura-color-background-primary);
+  border-radius:var(--aura-radius-24) var(--aura-radius-24) 0 0;
+}
+/* Home 137:6714: recovery and collections share one white rounded surface. */
+.prototype .home-body>[data-recovery-slot]:not(:empty)+.categories {border-top-left-radius:0;border-top-right-radius:0}

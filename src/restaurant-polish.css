@@ -1,0 +1,196 @@
+/* Restaurant mobile 98:906, plus the shared feed photo carousel. */
+.prototype .modal-host .booking-option-sheet.indicator-only-sheet{padding-bottom:max(34px,env(safe-area-inset-bottom,0px))}
+.prototype .reviews-page>.aura-action-bar{flex:none}
+.prototype .aura-action-bar>.review-list-actions{background:#fff}
+.prototype .review-list-actions .aura-bottom-bar__actions>button{flex:1;height:52px;border-radius:16px;font-weight:700}
+.prototype .reviews-page:has(.review-list-actions)>.hero-bottom{display:none!important}
+/* Explicit restaurant feedback: date shares the status row; photo viewer is white. */
+.prototype .unified-review .review-date{margin-left:auto;flex:none;color:#7d7e7f;font:500 14px/20px 'PT Root UI',sans-serif;white-space:nowrap}
+.prototype .unified-review>header>b{min-width:0}
+.prototype .reviews-summary{flex:none;display:flex;align-items:flex-start;gap:var(--aura-spacing-20);margin:0;padding:16px 16px 12px;background:transparent;border-radius:0;color:var(--aura-color-text-primary)}
+.prototype .reviews-summary .review-summary__score{display:flex;align-items:baseline;gap:4px;margin:0;font:var(--aura-type-title-h1-font-weight) var(--aura-type-title-h1-font-size)/var(--aura-type-title-h1-line-height) var(--aura-type-title-h1-font-family);letter-spacing:var(--aura-type-title-h1-letter-spacing);white-space:nowrap}
+.prototype .reviews-summary .review-summary__score small{color:var(--aura-color-text-secondary);font:500 16px/24px var(--font-sans);letter-spacing:0}
+.prototype .reviews-summary .review-summary__description{display:flex;flex-direction:column;gap:0;min-width:0;height:48px}
+.prototype .reviews-summary .review-summary__description strong{font:700 16px/24px var(--font-sans)}
+.prototype .reviews-summary .review-summary__description p{margin:0;font:500 12px/16px var(--font-sans);color:var(--aura-color-text-secondary)}
+/* Restaurant reviews 111:618, as edited by the user. */
+.prototype .reviews-page .review-filter-chips{padding-bottom:0}
+.prototype .reviews-page .review-filter-chips.top-bar-slot-last{padding-bottom:0!important}
+.prototype .reviews-page :is(.reviews-results,.reviews-results-body) {
+  padding-top:4px;
+  padding-inline:0;
+  gap:var(--aura-spacing-8);
+}
+/* Keep four previews in the full-card variant. The gallery holds the remaining photos. */
+.prototype .full-review .review-photo-row {max-width:calc(4 * 64px + 3 * var(--aura-spacing-8))}
+.prototype .full-review>header{height:24px;min-height:24px;gap:8px;align-items:center}
+.prototype .full-review>header>b{flex:1;padding:0;font:700 16px/24px var(--font-sans)}
+.prototype .full-review .rating{min-width:0;height:20px;min-height:20px;padding:2px 6px;border-radius:6px;font:500 12px/16px var(--font-sans)}
+.prototype .full-review .review-photo-row button{border-radius:12px}
+.prototype .full-review .review-photo-row span{border-radius:8px;background:rgba(0,0,0,.3);font:700 16px/24px var(--font-sans)}
+.prototype .full-review .review-content{gap:12px}
+.prototype .full-review .review-body{display:flex;flex-direction:column;gap:4px;min-width:0}
+.prototype .full-review .review-copy{font:500 14px/20px var(--font-sans)}
+.prototype .full-review .review-expand{height:20px;min-height:20px;margin:0;padding:0;font:700 14px/20px var(--font-sans);color:var(--aura-color-text-primary)!important}
+.prototype .photo-viewer{background:#fff;color:#2f3337}
+.prototype .photo-viewer .indicator,.prototype .phone:has(.photo-viewer)>.screen-home-indicator>.indicator{background:#2f3337}
+.prototype .photo-viewer>header .viewer-photo-pagination{position:absolute;left:50%;transform:translateX(-50%);--aura-color-background-primary:#2f3337}
+.prototype .photo-viewer .aura-photo-pagination__track{opacity:.25}
+.feed-photo-track{display:flex;width:100%;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.feed-photo-slide{flex:0 0 100%;height:100%;scroll-snap-align:start}
+.feed-photo-slide>img{display:block;width:100%;height:100%;object-fit:cover}
+.feed-photo-pagination{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);pointer-events:none}
+.prototype .restaurant-basic-copy{padding:12px 16px 0;gap:12px}
+.restaurant-basic-heading{display:flex;flex-direction:column;gap:0;min-width:0}
+.prototype .restaurant-detail-cuisine{margin:0!important;padding:0;gap:0;min-height:26px}
+.prototype .restaurant-detail-cuisine .app-list-item{width:auto!important;min-width:0;flex:0 1 auto}
+.restaurant-detail-cuisine .app-list-item>div{width:auto!important}
+.restaurant-detail-price{font:500 14px/20px 'PT Root UI',sans-serif;white-space:nowrap;margin-left:4px}
+.prototype .restaurant-basic-copy>.muted{margin:0;line-height:20px}
+.prototype .restaurant-detail-map{margin-top:0;height:131px;border-radius:20px}
+.prototype .restaurant-detail-name .rating{height:24px;min-height:24px;padding:2px 8px;border-radius:8px;font:500 14px/20px 'PT Root UI',sans-serif}
+.prototype .restaurant-detail-cuisine .app-list-item .detail-feature-icon{background:#2f3337}
+.prototype .restaurant-menu{padding:12px 0 16px;border-radius:16px;display:flex;flex-direction:column;gap:12px}
+.prototype .restaurant-menu h2{padding:0 16px;margin:0;font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .restaurant-menu .detail-menu-strip{padding:0 16px;margin:0;gap:4px}
+.prototype .detail-reviews{padding:12px 16px 16px;gap:16px}
+.prototype .detail-review-strip{gap:var(--aura-spacing-8);align-items:flex-start}
+.prototype .detail-review-strip>.full-review{flex:0 0 min(304px,100%);background:var(--aura-color-background-secondary)}
+.prototype .detail-description{padding:12px 16px 8px;gap:8px}
+.prototype .detail-description>p{margin:0;color:#7d7e7f;font:500 14px/20px 'PT Root UI',sans-serif;-webkit-line-clamp:4}
+.prototype .detail-description>[data-description-toggle]{margin-top:-4px;height:32px;min-height:32px;padding:6px 8px!important;color:#2f3337}
+.prototype .detail-description.expanded>p{-webkit-line-clamp:unset;max-height:none}
+.restaurant-scroll-header{position:absolute;inset:0 0 auto;z-index:3;pointer-events:none}
+.restaurant-scroll-header:before{content:'';position:absolute;inset:0;z-index:-1;background:white;border-radius:0 0 24px 24px;opacity:0;box-shadow:0 0 12px #0000000a,0 12px 12px #0000000a}
+.restaurant-scroll-header .restaurant-header-title{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 20px/24px 'PT Root UI',sans-serif;color:#2f3337}
+.restaurant-header-docked .restaurant-scroll-header{padding-bottom:16px}
+.restaurant-header-docked .restaurant-scroll-header:before{opacity:1}
+.restaurant-header-docked .restaurant-detail-toolbar{height:44px;padding:0 16px;gap:4px}
+.restaurant-header-docked .restaurant-detail-toolbar>button,.restaurant-header-docked .restaurant-detail-toolbar>div{flex:none}
+.restaurant-header-docked .restaurant-detail-toolbar>div{gap:0}
+.prototype .restaurant-header-docked .restaurant-scroll-header .restaurant-detail-toolbar button{background:transparent!important}
+.restaurant-header-docked .restaurant-detail-toolbar img{filter:brightness(0);opacity:.85}
+.prototype .restaurant-rating-badge{flex:none;display:inline-flex}
+.prototype .restaurant-rating-badge p{margin:0}
+.detail-map-pin>.map-pin{width:100%}
+.prototype .search-page[data-sheet] > .detail-map-controls{
+  top:calc(45% + var(--search-tab-space) * .45);
+  z-index:4;
+}
+.prototype .search-page[data-selection=single]:not([data-sheet=collapsed]) > .detail-map-controls{
+  top:auto;
+  bottom:calc(var(--map-preview-height,var(--sheet-height)) + var(--aura-spacing-8));
+  transform:none;
+}
+.prototype .search-page[data-sheet=full][data-selection=single]{--sheet-height:min(430px,calc(100% - var(--selected-map-min-height,154px)))}
+@media(max-height:560px){
+  .prototype .detail-map-controls{flex-direction:row}
+}
+.search-page{--map-control-size:52px;--map-control-radius:16px}
+.restaurant-search-toolbar{display:flex;align-items:center;gap:8px}
+.restaurant-search-toolbar > :is(.map-search-input,.map-visit-summary){flex:1;min-width:0}
+.prototype .map-filter-icon{
+  display:grid;
+  place-items:center;
+  width:52px;
+  height:52px;
+  padding:0;
+  border-radius:16px;
+  background:var(--aura-color-background-primary,#fff);
+}
+.prototype .map-filter-icon img{width:24px;height:24px}
+.prototype .map-filter-icon.chosen{
+  background:var(--aura-color-text-primary,#2f3337);
+}
+.prototype .map-filter-icon.chosen img{filter:brightness(0) invert(1)}
+.prototype .review-filter-chips .filter-chip{
+  flex:none;
+  border-radius:var(--aura-radius-10,10px);
+  background:var(--aura-color-background-primary,#fff);
+  color:var(--aura-color-text-primary,#2f3337);
+}
+.prototype .review-filter-chips .chosen{
+  background:var(--aura-color-text-primary,#2f3337);
+  color:var(--aura-color-background-primary,#fff);
+}
+.prototype .filter-chip{display:flex;align-items:center}
+.prototype .review-filter-chips .filter-chip button{background:transparent;color:inherit}
+.prototype .filter-chip.chosen button:first-child{padding-right:0}
+.prototype .filter-chip.chosen button:last-child{width:28px;padding:0}
+.sort-header-action .map-sort-icon{width:24px;height:24px}
+.map-sort-icon,.map-filter-cross{display:block;width:16px;height:16px;background:currentColor}
+.map-sort-icon{mask:url('./assets/icons/sort_outline_24--8-1109.svg') center / contain no-repeat}
+.map-filter-cross{mask:url('./assets/icons/cancel_outline_24--8-2001.svg') center / contain no-repeat}
+.prototype .modal-host .map-quick-filter-sheet{
+  width:100%;
+  max-height:calc(100% - 60px);
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  background:var(--aura-color-background-primary,#fff);
+}
+.prototype .map-quick-filter-sheet :is(.filter-form,.filter-fields,.filter-choice-list){
+  flex:0 1 auto;
+  overscroll-behavior:contain;
+}
+.search-page .map-input-wrap .map-flow-back{flex-basis:var(--map-control-size);height:var(--map-control-size);border-radius:var(--map-control-radius)}
+.search-page .map-input-wrap .map-visit-summary{min-height:var(--map-control-size);border-radius:var(--map-control-radius)}
+.favorite-restaurant-card{display:block;width:100%;height:auto;margin-bottom:8px}
+.favorite-restaurant-card>div{width:100%}
+.prototype .favorite-restaurant-card .restaurant-photo{height:176px;border-radius:16px}
+.prototype .favorite-restaurant-card .heart{right:8px;top:8px}
+.prototype .favorite-restaurant-card .times{margin:0;gap:8px;flex-wrap:wrap}
+.prototype .favorite-restaurant-card .times button{height:32px;padding:6px 12px;border-radius:24px;color:#ff6c53;font:500 16px/24px 'PT Root UI',sans-serif;white-space:nowrap}
+.prototype .favorite-restaurant-card .restaurant-time-chip p{margin:0;font:inherit}
+.prototype .favorites-empty{padding-bottom:24px}
+/* Favorites keeps its padding while the placeholder uses the page background. */
+.prototype .favorites-scroll>:is(.collection-results,.favorites-empty){
+  margin-inline:-16px;
+  padding:16px;
+}
+.prototype .favorites-scroll>.collection-results:has(>.restaurant){
+  background:var(--aura-color-background-primary,#fff);
+  border-radius:var(--aura-radius-24,24px);
+}
+.prototype .favorites-scroll {display:flex;flex-direction:column}
+.prototype .favorites-scroll>.collection-results {flex:0 0 auto}
+.prototype .favorites-scroll>.favorites-empty {flex:1 0 auto}
+.prototype .favorites-scroll>.collection-results{display:flow-root}
+.prototype .favorites-scroll>.collection-results>.restaurant{margin-bottom:var(--restaurant-list-gap)}
+.prototype .favorites-scroll>.collection-results>.restaurant:last-child{margin-bottom:0}
+
+.prototype {--restaurant-feed-end-padding:var(--aura-spacing-20,20px)}
+.prototype .search-page[data-navigation="tab"] .map-result-list:has(>.restaurant){
+  padding-bottom:var(--restaurant-feed-end-padding);
+  margin-bottom:var(--bottom-content-gap,4px);
+}
+.prototype .search-page[data-navigation="flow"] .map-result-list>.restaurant:last-child{margin-bottom:0}
+.prototype .search-page[data-navigation="flow"] .map-result-list:has(>.restaurant){
+  padding-bottom:calc(var(--restaurant-feed-end-padding) + max(34px,env(safe-area-inset-bottom,0px)));
+}
+
+/* The result count operates the map list without a separate drag handle. */
+.prototype .map-list-heading .map-list-toggle{display:block;width:100%;height:auto;min-height:44px;text-align:left;font:inherit;color:inherit;background:transparent;touch-action:none}
+/* The map count's 44px hit target includes 10px below the title line. */
+.prototype .map-sheet:not(.empty-results)>.map-sheet-scroll>.map-list-heading{padding-bottom:10px}
+/* The count and results share one scroll surface in every map list state. */
+.prototype .map-sheet-scroll{flex:1;min-height:0;display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;margin-bottom:var(--map-sheet-underlap,0px)}
+.prototype .map-sheet-scroll>.map-result-list{flex:0 0 auto;overflow:visible}
+.prototype .map-sheet.empty-results>.map-sheet-scroll>.map-result-list{flex:1 0 auto}
+.prototype .map-result-list>.restaurant:not(:last-child){margin-bottom:var(--restaurant-list-gap)}
+.prototype .menu-viewer .menu-page-feed{padding-bottom:0}
+.prototype .menu-pages-surface{display:flex;flex:1 0 auto;flex-direction:column;gap:8px;padding-bottom:8px;border-radius:var(--aura-radius-24,24px);background:var(--aura-color-background-primary,#fff)}
+.prototype .menu-pages-surface>.viewer-image-slot{flex:none;margin:0;overflow:hidden;border-radius:var(--aura-radius-24,24px);background:var(--aura-color-background-primary,#fff)}
+
+.prototype .reviews-page .reviews-summary.aura-top-bar-slot{border-radius:0 0 var(--aura-radius-24,24px) var(--aura-radius-24,24px)}
+.prototype .reviews-page .review-filter-chips.aura-top-bar-slot{gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--aura-color-background-secondary,#f5f7f9);border-radius:0}
+
+.prototype .map-result-list .filter-empty .empty-illustration{width:144px;height:144px}
+.prototype .map-result-list .filter-empty .placeholder-actions{padding-top:40px;width:100%}
+.prototype .map-result-list .filter-empty .placeholder-actions>button:not(.map-reset-view){width:100%;min-height:52px;padding:14px 20px!important;border-radius:16px;background:var(--aura-color-brand-primary,#ff6c53);color:white!important;font:700 16px/24px 'PT Root UI',sans-serif}
+.prototype .search-page[data-sheet="half"] .map-sheet.empty-results{height:auto;max-height:calc(100% - 154px)}
+.prototype .map-sheet.empty-results .map-result-list{flex:1 1 auto;padding-bottom:24px}
+
+
+.prototype .map-preview-limit{position:absolute;height:var(--sheet-height);width:0;visibility:hidden;pointer-events:none}
+.prototype .search-page:not([data-sheet=full]) .map-sheet:not(.empty-results) .map-sheet-scroll{overflow:clip}
