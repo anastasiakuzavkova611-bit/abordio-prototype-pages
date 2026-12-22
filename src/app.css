@@ -434,7 +434,7 @@
 .restaurant-basic-copy{padding:16px 16px 0}
 .restaurant-detail-cuisine{margin-top:0!important}
 .restaurant-menu{padding:16px}
-.detail-review-strip{gap:8px;align-items:flex-start}
+.detail-review-strip{gap:8px;align-items:stretch}
 .unified-review{gap:12px;padding:16px;min-width:0}
 .unified-review header{display:flex;align-items:flex-start;justify-content:flex-start;gap:8px}
 .unified-review header>b{font:700 16px/24px 'PT Root UI',sans-serif;padding-top:4px}
