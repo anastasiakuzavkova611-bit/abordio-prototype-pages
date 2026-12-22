@@ -73,15 +73,15 @@
 .prototype .restaurant-rating-badge{flex:none;display:inline-flex}
 .prototype .restaurant-rating-badge p{margin:0}
 .detail-map-pin>.map-pin{width:100%}
-.prototype .search-page[data-sheet] > .detail-map-controls{
-  top:calc(45% + var(--search-tab-space) * .45);
+.prototype .search-page[data-sheet] > .map-sheet{overflow:visible}
+.prototype .map-sheet > .map-sheet-scroll{border-radius:inherit}
+.prototype .search-page[data-sheet] > .map-sheet > .detail-map-controls{
+  top:auto;
+  bottom:calc(100% + var(--aura-spacing-8));
+  transform:none;
   z-index:4;
 }
-.prototype .search-page[data-selection=single]:not([data-sheet=collapsed]) > .detail-map-controls{
-  top:auto;
-  bottom:calc(var(--map-preview-height,var(--sheet-height)) + var(--aura-spacing-8));
-  transform:none;
-}
+.prototype .search-page[data-sheet=full] .detail-map-controls{visibility:hidden;pointer-events:none;transition:none}
 .prototype .search-page[data-sheet=full][data-selection=single]{--sheet-height:min(430px,calc(100% - var(--selected-map-min-height,154px)))}
 @media(max-height:560px){
   .prototype .detail-map-controls{flex-direction:row}
