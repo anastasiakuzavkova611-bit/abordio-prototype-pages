@@ -54,7 +54,7 @@
 .prototype .restaurant-menu h2{padding:0 16px;margin:0;font:700 20px/24px 'PT Root UI',sans-serif}
 .prototype .restaurant-menu .detail-menu-strip{padding:0 16px;margin:0;gap:4px}
 .prototype .detail-reviews{padding:12px 16px 16px;gap:16px}
-.prototype .detail-review-strip{gap:var(--aura-spacing-8);align-items:flex-start}
+.prototype .detail-review-strip{gap:var(--aura-spacing-8);align-items:stretch}
 .prototype .detail-review-strip>.full-review{flex:0 0 min(304px,100%);background:var(--aura-color-background-secondary)}
 .prototype .detail-description{padding:12px 16px 8px;gap:8px}
 .prototype .detail-description>p{margin:0;color:#7d7e7f;font:500 14px/20px 'PT Root UI',sans-serif;-webkit-line-clamp:4}
