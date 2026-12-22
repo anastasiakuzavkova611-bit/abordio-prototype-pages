@@ -198,4 +198,5 @@
   color:#686a6b;
   font:var(--aura-type-body-reg14-font-weight) var(--aura-type-body-reg14-font-size)/var(--aura-type-body-reg14-line-height) var(--aura-type-body-reg14-font-family);
 }
-}
+
+.prototype .collection-map-screen > .aura-action-bar > .detail-map-controls{top:auto;bottom:calc(100% + var(--aura-spacing-8));transform:none;pointer-events:auto;z-index:5}

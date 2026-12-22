@@ -403,6 +403,7 @@ export function createSearch({screen,host,restaurants,img,card,status,modal,clos
       : `<header class="map-search-header">${status()}<div class="map-input-wrap restaurant-search-toolbar">${back}${restaurantSearchInput(img)}<div class="map-filter-slot"></div></div></header><div class="map-preview-limit" aria-hidden="true"></div><div class="map-sheet">${fullScreenMapControls({img,search:true})}<div class="map-sheet-scroll"><div class="map-list-heading"><h1 class="restaurant-list-heading"><button type="button" class="map-list-toggle" aria-expanded="true"><span class="map-result-count"></span></button></h1></div><div class="map-result-list"></div></div></div>`);
     screen.append(page);query=reservation?.restaurant!=null?restaurants[reservation.restaurant].name:restored?.query||'';selected=restored?.selected??[];selectionScroll=restored?.selectionScroll??0;
     if(scope){
+      page.querySelector(':scope > .aura-action-bar').append(page.querySelector(':scope > .detail-map-controls'));
       page.querySelector('header>button').focus({preventScroll:true});
       page.querySelector('.collection-pin-preview').onclick=()=>scope.onSelect(selected[0]);
     }else bindSearchInputAndSheet();
