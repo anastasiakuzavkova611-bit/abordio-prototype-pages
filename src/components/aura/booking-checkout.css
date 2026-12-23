@@ -334,6 +334,7 @@
 }
 
 .prototype .account-content.booking-details-content{display:flex;flex-direction:column;gap:8px;padding:0}
+.prototype .booking-confirmation-details > .profile-actions {padding:0;margin:0}
 .prototype .booking-details-content .booking-detail-extra{display:flex;flex-direction:column;gap:16px}
 
 .prototype .review-visit-sheet .booking-details-body {padding-inline:0;padding-bottom:var(--system-bottom,34px)}

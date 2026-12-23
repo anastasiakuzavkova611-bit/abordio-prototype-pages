@@ -70,7 +70,7 @@ function confirmationCallButton(phone) {
     : `<button type="button" class="booking-confirmation-action" data-booking-demo-call aria-label="Call restaurant">${icon}</button>`;
 }
 
-export function bookingConfirmationDetails(booking, restaurant, {detail = false, showPhone = true} = {}) {
+export function bookingConfirmationDetails(booking, restaurant, {detail = false, showPhone = true, actions = ''} = {}) {
   const city = booking.city || 'Amsterdam';
   const area = searchDetails[booking.restaurant]?.area;
   const district = city === 'Amsterdam' && area === 'Center' ? 'Centrum' : area;
@@ -101,5 +101,6 @@ export function bookingConfirmationDetails(booking, restaurant, {detail = false,
       ${!detail || bookingStatus(booking) === 'confirmed' ? confirmationFact('Full refund until', bookingDate({at:cancellationDeadline(booking)})) : ''}
       ${detail ? confirmationFact('Deposit status', booking.refundStatus === 'refunded' ? 'Refunded' : booking.refundStatus === 'pending' ? 'Refund requested' : booking.refundStatus === 'not-refundable' ? 'Non-refundable' : 'Paid') : ''}
     </dl>` : ''}
+    ${actions}
   </section>`;
 }
