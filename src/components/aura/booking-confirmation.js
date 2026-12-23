@@ -70,7 +70,7 @@ function confirmationCallButton(phone) {
     : `<button type="button" class="booking-confirmation-action" data-booking-demo-call aria-label="Call restaurant">${icon}</button>`;
 }
 
-export function bookingConfirmationDetails(booking, restaurant, {detail = false} = {}) {
+export function bookingConfirmationDetails(booking, restaurant, {detail = false, showPhone = true} = {}) {
   const city = booking.city || 'Amsterdam';
   const area = searchDetails[booking.restaurant]?.area;
   const district = city === 'Amsterdam' && area === 'Center' ? 'Centrum' : area;
@@ -83,7 +83,7 @@ export function bookingConfirmationDetails(booking, restaurant, {detail = false}
         <p>${escapeHTML(address)}</p>
       </div>
       <div class="booking-confirmation-actions">
-        ${confirmationCallButton(restaurant.bookingPhone)}
+        ${showPhone ? confirmationCallButton(restaurant.bookingPhone) : ''}
         <button type="button" class="booking-confirmation-action" data-booking-map aria-label="Open restaurant map">
           <span aria-hidden="true" style="--booking-contact-icon:url('${mapIcon}')"></span>
         </button>

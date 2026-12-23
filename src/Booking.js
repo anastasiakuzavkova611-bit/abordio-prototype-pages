@@ -244,17 +244,30 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
  function contactError(input){if(!input.value.trim())return `Enter your ${input.name==='first'?'first name':input.name==='last'?'last name':'email'}.`;return input.checkValidity()?'':'Enter a valid email address.';}
  function bindFieldErrors(form,validate){for(const input of form.querySelectorAll('input')){input.addEventListener('input',()=>fieldError(input,''));input.addEventListener('blur',()=>{if(input.value)fieldError(input,validate(input));});}}
  function validateFields(form,validate){let first;for(const input of form.querySelectorAll('input')){const message=validate(input);fieldError(input,message);if(message&&!first)first=input;}first?.focus();return !first;}
- function openBookingDetails(venue){
-  const table=selected;
-  const offer=discount(table);
-  modal(`<h2 id="checkout-details-title">Booking details</h2>
-   <div class="booking-checkout-row">${bookingVenueRow({...venue,offer,chevron:false})}</div>
-   ${offer?`<p>${tableOfferDescription(table,offer)}</p>`:'' }
-   <div class="notice-actions"><button type="button" class="primary" data-change-booking-table>Choose another table</button>
-   <button type="button" class="hero-secondary" data-close-checkout-details>Close</button></div>`,'notice-confirm booking-checkout-sheet');
-  host.querySelector('[role="dialog"]').setAttribute('aria-labelledby','checkout-details-title');
-  host.querySelector('[data-change-booking-table]').onclick=()=>{close();renderPlan();};
-  host.querySelector('[data-close-checkout-details]').onclick=close;
+ function bookingVisit(quote){
+  return {
+   restaurant:details.restaurant,city:details.city,at:at(),duration:BOOKING_DURATION,
+   guests:details.guests,table:selected.id,tableDescription:selected.description,
+   discount:discount(selected),deposit:quote.amount,depositRequired:quote.required,
+   cancellationHours:quote.cancellationHours
+  };
+ }
+ function openBookingDetails(quote){
+  const visit=bookingVisit(quote);
+  const actions=actionBarMarkup({actions:'<button type="button" class="primary" data-change-booking-table>Choose another table</button>'});
+  modal(`${status()}<header class="flow-header">
+    <button type="button" data-close-checkout-details aria-label="Back to your booking">${img('aea7e.svg')}</button>
+    <h1 id="checkout-details-title">Booking details</h1>
+   </header>
+   <div class="booking-details-body">
+    ${bookingConfirmationDetails(visit,restaurants[visit.restaurant],{showPhone:false})}
+    ${visit.discount?`<section class="booking-checkout-section"><p>${tableOfferDescription(selected,visit.discount)}</p></section>`:''}
+   </div>${actions}`,'booking-details-sheet booking-checkout-sheet');
+  const dialog=host.querySelector('.booking-checkout-sheet');
+  dialog.setAttribute('aria-labelledby','checkout-details-title');
+  dialog.querySelector('[data-booking-map]').onclick=()=>onMap(visit,dialog,'Back to booking details');
+  dialog.querySelector('[data-change-booking-table]').onclick=()=>{close();renderPlan();};
+  dialog.querySelector('[data-close-checkout-details]').onclick=close;
  }
  function openContactDetails(trigger,validate=false){
   const fields=[['first','First name','given-name'],['last','Last name','family-name'],['email','Email','email']].map(([key,label,autocomplete])=>`
@@ -342,7 +355,7 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
     </footer>`;
   bindHoldExplanation();
   bindBack(renderPlan);
-  page.querySelector('[data-edit-booking]').onclick=()=>openBookingDetails(venue);
+  page.querySelector('[data-edit-booking]').onclick=()=>openBookingDetails(quote);
   bindDeposit();
   const form=page.querySelector('#booking-contact');
   const contactToggle=form.querySelector('[data-edit-booking-contact]');
@@ -475,7 +488,7 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
  saveDraft();
  busy=true;
  const p=policy(),paid=Boolean(paymentMethod);
- const payload={restaurant:details.restaurant,city:details.city,at:at(),guests:details.guests,table:selected.id,tableDescription:selected.description,duration:BOOKING_DURATION,discount:discount(selected),contact,deposit:p.amount,depositRequired:p.required,cancellationHours:p.cancellationHours,paid,holdUntil,...(paymentMethod?{paymentMethod}:{})};
+ const payload={...bookingVisit(p),contact,paid,holdUntil,...(paymentMethod?{paymentMethod}:{})};
  if(paid)rememberPaymentChoice();
  if(recovery){try{if(!recovery.get().deadline)recovery.hold(p);recovery.submit(payload);renderRecovery('payment_pending');setTimeout(()=>{busy=false;if(page&&navigator.onLine)checkRecovery()},1000);}catch(error){busy=false;if(error.message==='storage'){storageWarning();page.querySelector('[data-storage-warning]')?.scrollIntoView({block:'center'});}else renderRecovery('expired')}return}
  try{const b=state.addBooking(payload);busy=false;renderSuccess(b)}catch(error){busy=false;if(error.message==='conflict')conflict();else{renderContact();toast('Could not confirm the booking. Please try again.','error')}}}
