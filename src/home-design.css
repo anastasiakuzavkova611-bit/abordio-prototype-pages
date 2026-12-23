@@ -4,7 +4,7 @@
 .prototype .home-body .collection {padding:12px 16px 16px}
 .prototype .home-body .collection:has(>.restaurant) {padding-bottom:var(--restaurant-feed-end-padding)}
 /* The 24px title is centered in the 32px header. */
-.prototype .home-body .collection header {margin-bottom:calc(var(--aura-spacing-16) - var(--aura-spacing-4))}
+.prototype .home-body .collection header {margin-bottom:calc(var(--restaurant-heading-gap) - var(--aura-spacing-4))}
 .prototype .home-body .collection>.restaurant {margin:0 0 var(--restaurant-list-gap)}
 .prototype .home-body .collection>.restaurant:last-child {margin-bottom:0}
 .prototype .home-body .collection header button {display:flex;align-items:center;gap:8px;padding:8px;font:700 14px/20px 'PT Root UI',sans-serif;color:#2f3337}

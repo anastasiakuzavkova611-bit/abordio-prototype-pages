@@ -7,7 +7,10 @@
 }
 .catalog .aura-restaurant-card {width:361px}
 .aura-restaurant-card.restaurant {max-width:none;height:auto;padding-bottom:0}
-.prototype {--restaurant-list-gap:var(--aura-spacing-32,32px)}
+.prototype {
+  --restaurant-list-gap:var(--aura-spacing-32,32px);
+  --restaurant-heading-gap:28px;
+}
 .prototype :is(.collection,.collection-results,.map-result-list)>.aura-restaurant-card.restaurant:not(:last-child){margin-bottom:var(--restaurant-list-gap)}
 .prototype .collection-list .collection-results:has(>.restaurant){gap:var(--restaurant-list-gap)}
 .prototype .collection-list .collection-results>.aura-restaurant-card.restaurant{margin-bottom:0}

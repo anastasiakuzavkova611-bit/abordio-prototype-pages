@@ -829,7 +829,7 @@
 .prototype .booking-details-body .booking-select:has([data-book-custom-time]) {position:relative}
 
 /* Profile mobile 101:15469 and 103:21918: live review form and profile tabs. */
-.prototype .review-compose-venue {padding:var(--aura-spacing-16,16px);background:#fff;border-radius:16px}
+.prototype .review-compose .review-compose-venue {padding:var(--aura-spacing-16,16px);background:#fff;border-radius:16px;flex-shrink:0}
 .prototype .review-compose-venue .app-list-item {display:block}
 .prototype .review-compose-venue .app-list-item>div {padding:0;width:100%!important}
 .prototype .review-compose .review-ratings span {font:700 20px/24px 'PT Root UI',sans-serif}

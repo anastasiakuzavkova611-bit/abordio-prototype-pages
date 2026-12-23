@@ -104,6 +104,7 @@
 }
 .prototype .collection-list:has(>.collection-results>.filter-empty) {gap:var(--aura-spacing-20)}
 .prototype .collection-list h2 {margin:0}
+.prototype .collection-list:has(>.collection-results>.restaurant) {row-gap:var(--restaurant-heading-gap)}
 .prototype .collection-list .collection-results {display:grid;gap:8px}
 .prototype .collection-list .collection-results:has(>.restaurant) {padding-bottom:var(--restaurant-feed-end-padding)}
 .prototype :is(.collection-page,.collection-map-screen) > .aura-action-bar {
