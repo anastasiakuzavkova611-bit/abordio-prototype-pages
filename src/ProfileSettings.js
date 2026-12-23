@@ -1,3 +1,4 @@
+import {choiceSearch,bindChoiceSearch} from './components/aura/choice-search.js';
 import { selectedRadioIcon } from './components/aura/selection-controls.js'
 import {addActionLabel} from './components/aura/add-action.js'
 import {createPaymentMethodEditor} from './payment-method-editor.js'
@@ -35,7 +36,7 @@ export function createProfileSettings({img,header,modal,close,host,state,status,
   ]
   return header('Settings')+`<div class="account-content settings-content">${sections.map(([title,rows])=>`<section class="profile-content-surface"><h2>${title}</h2><div class="profile-settings-rows">${rows}</div></section>`).join('')}${state.user?'<div class="profile-actions settings-inline-actions"><button class="hero-secondary" data-profile-logout>Log out</button><button class="profile-text-action" data-profile-delete>Delete the account</button></div>':''}</div>`
  }
- function language(){const selected=json('profile-settings',{}).language;return header('Language')+`<form class="account-content profile-language" data-profile-language><div class="profile-content-surface profile-language-options">${profileLanguages.map(language=>`<label><span>${language}</span><input type="radio" name="language" value="${language}" ${selected===language?'checked':''}><span class="profile-radio">${art('edda8.svg')}${selectedRadioIcon()}</span></label>`).join('')}</div><button class="primary" disabled>Save</button></form>`}
+ function language(){const selected=json('profile-settings',{}).language;return header('Language')+`<form class="account-content profile-language" data-profile-language><div class="profile-content-surface">${choiceSearch(img,'languages')}<div class="profile-language-options">${profileLanguages.map(language=>`<label data-choice-label><span>${language}</span><input type="radio" name="language" value="${language}" ${selected===language?'checked':''}><span class="profile-radio">${art('edda8.svg')}${selectedRadioIcon()}</span></label>`).join('')}</div></div><button class="primary" disabled>Save</button></form>`}
  function payment(){
   const profile=paymentProfile();
   const methods=profile.methods.filter(method=>method.type==='card'||method.type===wallet.type);
@@ -50,6 +51,7 @@ export function createProfileSettings({img,header,modal,close,host,state,status,
   page.querySelectorAll('[data-profile-toggle]').forEach(input=>input.onchange=()=>{savePreferences(input.dataset.kind,{[input.dataset.profileToggle]:input.checked});state.notify()})
   const languageForm=page.querySelector('[data-profile-language]')
   if(languageForm){
+   bindChoiceSearch(languageForm)
    const initial=json('profile-settings',{}).language
    const selected=()=>languageForm.querySelector('[name=language]:checked')?.value
    bindProfileChanges(languageForm,()=>!!selected()&&selected()!==initial)

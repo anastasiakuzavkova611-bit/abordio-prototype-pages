@@ -1,3 +1,4 @@
+import {choiceSearch,bindChoiceSearch} from './components/aura/choice-search.js';
 import {restaurantSearchInput,bindRestaurantSearchInput} from './components/aura/restaurant-search-input.js';
 import {collectionMapListBar,restaurantMapPinPreview} from './components/aura/collection-page.js';
 import {fullScreenMapChrome,fullScreenMapControls} from './components/aura/full-screen-map.js';
@@ -153,7 +154,7 @@ export function createSearch({screen,host,restaurants,img,card,status,modal,clos
       const choices=[...box.querySelectorAll('[data-option]')].map(option=>option.dataset.option).filter(Boolean);
       const initialSelection=new Set(filterSelection(input.value));
       const selected=new Set(initialSelection);
-      const body=`<label class="filter-choice-search">${img('72111.svg')}<input type="search" aria-label="Search ${label}" placeholder="Search"></label><div class="filter-choice-list">${choices.map(value=>`<label data-choice-label>${listItem({title:value,size:'S',leading:false,instance:'filter-choice',trailingHTML:`<input type="checkbox" value="${value}" ${selected.has(value)?'checked':''}>`})}</label>`).join('')}</div>`;
+      const body=`${choiceSearch(img,label)}<div class="filter-choice-list">${choices.map(value=>`<label data-choice-label>${listItem({title:value,size:'S',leading:false,instance:'filter-choice',trailingHTML:`<input type="checkbox" value="${value}" ${selected.has(value)?'checked':''}>`})}</label>`).join('')}</div>`;
       const {overlay,dismiss}=openChoicePage(box.querySelector('button'),label,body);
       const paint=()=>{
         overlay.querySelectorAll('[data-choice-label] input').forEach(i=>i.checked=selected.has(i.value));
@@ -163,7 +164,7 @@ export function createSearch({screen,host,restaurants,img,card,status,modal,clos
       };
       overlay.querySelectorAll('[data-choice-label] input').forEach(i=>i.onchange=()=>{if(i.checked)selected.add(i.value);else selected.delete(i.value);paint()});
       overlay.querySelector('[data-choice-reset]').onclick=()=>{selected.clear();paint()};
-      overlay.querySelector('input[type=search]').oninput=e=>overlay.querySelectorAll('[data-choice-label]').forEach(row=>row.hidden=!row.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase()));
+      bindChoiceSearch(overlay);
       overlay.querySelector('[data-choice-apply]').onclick=()=>{
         input.value=[...selected].join('|');syncSelects();update();dismiss();
       };
