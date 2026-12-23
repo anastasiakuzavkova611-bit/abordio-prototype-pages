@@ -468,7 +468,7 @@ export function createSearch({screen,host,restaurants,img,card,status,modal,clos
           map.on('click',()=>{expandSelectedGroup();clearSelection();setSheet('collapsed')});
         }
         resizeObserver=new ResizeObserver(()=>{if(map){map.invalidateSize({pan:false});refresh()}});resizeObserver.observe(page.querySelector('.restaurant-map'));
-        if(restored){map.setView(restored.center,restored.zoom,{animate:false});refresh();restoreScroll(page,restored.scroll)}else refresh(true);
+        if(restored){map.setView(restored.center,restored.zoom,{animate:false});refresh();restoreScroll(page,restored.scroll)}else{const sheetMode=page.dataset.sheet;const scroll=captureScroll(page);refresh(true);if(sheetMode==='full'){setSheet(sheetMode);restoreScroll(page,scroll)}}
       }catch{if(page)page.querySelector('.map-message').hidden=false}
     }
     page.querySelector('[data-map-retry]').onclick=()=>{if(map){map.eachLayer(layer=>{if(layer.redraw)layer.redraw()})}else initialize()};
