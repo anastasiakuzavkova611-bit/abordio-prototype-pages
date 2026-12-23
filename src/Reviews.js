@@ -117,13 +117,12 @@ export function createReviews({onMap,screen,status,img,restaurants,state,toast,e
      <button type="button" aria-label="Back from booking details" data-close-review-booking>${img('aea7e.svg')}</button>
      <h1 id="review-booking-title">Booking details</h1>
     </header>
-    <div class="booking-details-body">${bookingConfirmationDetails(visit,restaurant,{detail:true})}</div>
+    <div class="booking-details-body">${bookingConfirmationDetails(visit,restaurant,{detail:true,showPhone:false})}</div>
     <div class="hero-bottom"><div class="indicator"></div></div>`,'booking-details-sheet review-visit-sheet');
    const dialog=host.querySelector('[role=dialog]');
    dialog.setAttribute('aria-labelledby','review-booking-title');
    dialog.querySelector('[data-close-review-booking]').onclick=close;
    dialog.querySelector('[data-booking-map]').onclick=()=>onMap(visit,dialog);
-   dialog.querySelector('[data-booking-demo-call]')?.addEventListener('click',()=>toast('This restaurant uses a demo phone number.','info'));
   });
  }
  function renderCompose(){
