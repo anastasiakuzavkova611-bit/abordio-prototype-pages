@@ -53,9 +53,9 @@
 .map-search-header{position:absolute;inset:0 0 auto;z-index:2;pointer-events:none}.map-search-header>.status{width:100%}.map-input-wrap{padding:0 16px;pointer-events:auto}.map-search-input{background:white;display:flex;align-items:center;gap:12px;border-radius:16px;padding:12px;height:52px}.map-search-input>img{width:24px;height:24px;flex-shrink:0}.map-search-input label{flex:1;min-width:0}.map-search-input label>span{display:none;font-size:12px;line-height:16px;color:#7d7e7f}.map-search-input.has-value label>span,.map-search-input:focus-within label>span{display:block}.map-search-input input{width:100%;border:0;outline:0;color:#2f3337;padding:0;background:none;font:500 16px/24px 'PT Root UI',sans-serif}.map-search-input:focus-within input::placeholder{color:transparent}.map-search-input input::placeholder{color:#7d7e7f}.map-clear{width:24px;height:24px;flex-shrink:0}.map-clear img{width:24px;height:24px}.map-clear[hidden]{display:none}
 .collection-filters button.chosen{background:#2f3337;color:white}.collection-filters button.chosen img{filter:brightness(0) invert(1)}
 .map-sheet{position:absolute;bottom:0;left:0;right:0;height:var(--map-preview-height,var(--sheet-height));border-radius:24px 24px 0 0;background:white;z-index:3;display:flex;flex-direction:column;overflow:hidden}
-.map-list-heading{padding:8px 16px 16px;display:flex;gap:4px;align-items:center;flex-shrink:0}
+.map-list-heading{padding:12px 16px 16px;display:flex;gap:4px;align-items:center;flex-shrink:0}
 .restaurant-list-heading{font:var(--aura-type-title-h4-font-weight) var(--aura-type-title-h4-font-size)/var(--aura-type-title-h4-line-height) var(--aura-type-title-h4-font-family)}
-.search-page[data-sheet="collapsed"] .map-sheet.empty-results .map-list-heading{padding-top:8px}.search-page[data-sheet="collapsed"] [data-map-collapse]{display:none}.search-page[data-sheet="collapsed"] .map-sheet.empty-results .map-result-list{visibility:hidden}.map-result-list{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:0 16px 16px;scrollbar-width:none}.map-result-list .restaurant-info{padding-left:0;padding-right:0}.map-result-list .restaurant{flex-shrink:0}.map-result-list .restaurant:last-child{margin-bottom:16px}
+.search-page[data-sheet="collapsed"] .map-sheet.empty-results .map-list-heading{padding-top:12px}.search-page[data-sheet="collapsed"] [data-map-collapse]{display:none}.search-page[data-sheet="collapsed"] .map-sheet.empty-results .map-result-list{visibility:hidden}.map-result-list{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:0 16px 16px;scrollbar-width:none}.map-result-list .restaurant-info{padding-left:0;padding-right:0}.map-result-list .restaurant{flex-shrink:0}.map-result-list .restaurant:last-child{margin-bottom:16px}
 .map-controls{position:absolute;right:16px;bottom:calc(var(--map-preview-height,var(--sheet-height)) + 18px);z-index:2;display:flex;flex-direction:column;gap:8px}.map-controls button{width:44px;height:44px;border-radius:var(--aura-radius-16,16px);background:white;box-shadow:0 2px 8px #0001;font:500 24px/32px 'PT Root UI',sans-serif}.map-controls [data-map-locate]{width:52px;height:52px;margin-top:4px;display:grid;place-items:center}.map-controls img{width:24px;height:24px}
 .restaurant-map .leaflet-control-attribution{font:500 10px/14px 'PT Root UI',sans-serif;white-space:nowrap;background:#ffffffdc}.restaurant-map .leaflet-bottom{bottom:24px}.restaurant-map .leaflet-control-attribution a{color:#2f3337}
 .restaurant-map .restaurant-map-marker{border:0;background:none}
@@ -645,7 +645,7 @@
 .mobile-mode .hero-photo .home-nav{height:auto;padding-top:max(8px,env(safe-area-inset-top))}
 .mobile-mode .pinned-header .search-button{opacity:var(--header-reveal,0)}
 .mobile-mode .search-page[data-sheet="half"]{--sheet-height:44%}
-.mobile-mode .map-list-heading{padding-top:4px;padding-bottom:12px}
+.mobile-mode .map-list-heading{padding-top:8px;padding-bottom:12px}
 .mobile-mode .flow-empty>img{width:144px;height:144px;object-fit:contain}
 
 /* B2C Mobile source lock — all account and nested states follow the current
