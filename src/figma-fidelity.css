@@ -850,7 +850,7 @@
 .prototype .review-compose .review-compose-venue {padding:var(--aura-spacing-16,16px);background:#fff;border-radius:16px;flex-shrink:0}
 .prototype .review-compose-venue .app-list-item {display:block}
 .prototype .review-compose-venue .app-list-item>div {padding:0;width:100%!important}
-.prototype .review-compose .review-ratings span {font:700 20px/24px 'PT Root UI',sans-serif}
+.prototype .review-compose .review-ratings span {font:700 16px/24px 'PT Root UI',sans-serif}
 .prototype .review-compose .review-rating-scale {font:500 14px/20px 'PT Root UI',sans-serif;margin-top:12px}
 .prototype .review-compose textarea {height:119px;min-height:119px;scrollbar-gutter:auto}
 .prototype .review-upload-heading {gap:4px}
