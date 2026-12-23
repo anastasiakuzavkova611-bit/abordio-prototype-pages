@@ -8,7 +8,7 @@ import {bindReviewCards} from './review-card.js';
 import {bindReviewOpen} from './review-actions.js';
 import {filterBookings} from './booking-filters.js';
 import {sortHeaderAction,sortOptionsMarkup} from './components/aura/sort-controls.js';
-import {escapeHTML as esc,bookingStatus,statusLabel,bookingDate,canCancel,cancellationDeadline,cancellationCopy,refundAmount,refundCopy,json,persist} from './product-state.js';
+import {escapeHTML as esc,bookingStatus,statusLabel,bookingDate,canCancel,cancellationDeadline,cancellationCopy,refundAmount,json,persist} from './product-state.js';
 import {captureScroll,restoreScroll} from './scroll-memory.js';
 import {accountField,authSocial,authFooter,authLanding,emailVerificationCaption} from './account-presentation.js';
 import {listItem,profileListIcon} from './components/aura/list-item.js';
@@ -62,7 +62,6 @@ export function createAccount({screen,status,img,restaurants,state,toast,modal,c
   const status=bookingStatus(b);
   const cancellable=canCancel(b)&&b.replacement?.status!=='pending';
   const extra=`${replacementCard(b)}${b.contact?.occasions?.length?`<div class="booking-comment-summary"><b>Wishes for the visit</b><p>${esc(b.contact.occasions.join(', '))}</p></div>`:''}${b.contact?.comment?.trim()?`<div class="booking-comment-summary"><b>Your comment</b><p>${esc(b.contact.comment)}</p></div>`:''}
-   ${status==='cancelled'?`<p class="booking-policy">This booking was cancelled. Your table is no longer reserved. ${refundCopy(b)}</p>`:status==='missed'?'<p class="booking-policy">This booking is no longer active.</p>':''}
    ${status==='confirmed'&&!cancellable&&b.replacement?.status!=='pending'?'<p class="flow-caption">This booking has already started.</p>':''}`.trim();
   const actions=`<div class="profile-actions">
    <button class="primary" data-restaurant-open="${b.restaurant}">${status==='cancelled'?'Book again':'View restaurant'}</button>
