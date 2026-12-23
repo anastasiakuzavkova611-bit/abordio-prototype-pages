@@ -1,6 +1,6 @@
 .prototype .notice-thread-scroll{padding:8px 16px max(34px,env(safe-area-inset-bottom,0px));overflow-anchor:none}
 .prototype .notice-thread,.prototype .notice-day{display:flex;flex-direction:column;gap:16px;min-width:0}
-.prototype .notice-day-label{align-self:center;color:var(--aura-color-text-secondary);font:500 14px/20px 'PT Root UI',sans-serif;padding:8px 0}
+.prototype .notice-day-label{align-self:flex-start;color:var(--aura-color-text-secondary);font:500 14px/20px 'PT Root UI',sans-serif;padding:8px 0}
 .prototype .notice-message{position:relative;flex:none;align-self:flex-start;width:calc(100% - var(--aura-spacing-16,16px));min-width:0;border-radius:var(--aura-radius-16,16px) var(--aura-radius-16,16px) var(--aura-radius-16,16px) 0;background:var(--aura-color-background-primary);overflow:hidden}
 .prototype .notice-message-media{display:block;width:100%;aspect-ratio:2/1;object-fit:cover}
 .prototype .notice-message .notice-detail-card{padding:16px 16px 8px;gap:12px;border-radius:0;background:transparent}
