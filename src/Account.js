@@ -63,11 +63,11 @@ export function createAccount({screen,status,img,restaurants,state,toast,modal,c
   const cancellable=canCancel(b)&&b.replacement?.status!=='pending';
   const extra=`${replacementCard(b)}${b.contact?.occasions?.length?`<div class="booking-comment-summary"><b>Wishes for the visit</b><p>${esc(b.contact.occasions.join(', '))}</p></div>`:''}${b.contact?.comment?.trim()?`<div class="booking-comment-summary"><b>Your comment</b><p>${esc(b.contact.comment)}</p></div>`:''}
    ${status==='confirmed'&&!cancellable&&b.replacement?.status!=='pending'?'<p class="flow-caption">This booking has already started.</p>':''}`.trim();
-  const actions=`<div class="profile-actions">
+  const actions=`
    <button class="primary" data-restaurant-open="${b.restaurant}">${status==='cancelled'?'Book again':'View restaurant'}</button>
    ${status==='completed'&&!state.review(b.restaurant)?`<button class="hero-secondary" data-review-open="${b.restaurant}">Leave a review</button>`:''}
    ${cancellable?'<button class="hero-secondary" data-cancel>Cancel booking</button>':''}
-  </div>`;
+  `;
   body=header('Booking details')+`<div class="account-content booking-details-content">
    ${bookingConfirmationDetails(b,restaurants[b.restaurant],{detail:true,actions})}
    ${extra?`<section class="booking-detail-card"><div class="booking-detail-extra">${extra}</div></section>`:''}

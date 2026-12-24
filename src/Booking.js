@@ -254,15 +254,15 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
  }
  function openBookingDetails(quote){
   const visit=bookingVisit(quote);
-  const actions=actionBarMarkup({actions:'<button type="button" class="primary" data-change-booking-table>Choose another table</button>'});
+  const actions='<button type="button" class="primary" data-change-booking-table>Choose another table</button>';
   modal(`${status()}<header class="flow-header">
     <button type="button" data-close-checkout-details aria-label="Back to your booking">${img('aea7e.svg')}</button>
     <h1 id="checkout-details-title">Booking details</h1>
    </header>
    <div class="booking-details-body">
-    ${bookingConfirmationDetails(visit,restaurants[visit.restaurant],{showPhone:false})}
+    ${bookingConfirmationDetails(visit,restaurants[visit.restaurant],{showPhone:false,actions})}
     ${visit.discount?`<section class="booking-checkout-section"><p>${tableOfferDescription(selected,visit.discount)}</p></section>`:''}
-   </div>${actions}`,'booking-details-sheet booking-checkout-sheet');
+   </div><div class="hero-bottom"><div class="indicator"></div></div>`,'booking-details-sheet booking-checkout-sheet');
   const dialog=host.querySelector('.booking-checkout-sheet');
   dialog.setAttribute('aria-labelledby','checkout-details-title');
   dialog.querySelector('[data-booking-map]').onclick=()=>onMap(visit,dialog,'Back to booking details');

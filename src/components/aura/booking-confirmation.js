@@ -101,6 +101,6 @@ export function bookingConfirmationDetails(booking, restaurant, {detail = false,
       ${!detail || bookingStatus(booking) === 'confirmed' ? confirmationFact('Full refund until', bookingDate({at:cancellationDeadline(booking)})) : ''}
       ${detail ? confirmationFact('Deposit status', booking.refundStatus === 'refunded' ? 'Refunded' : booking.refundStatus === 'pending' ? 'Refund requested' : booking.refundStatus === 'not-refundable' ? 'Non-refundable' : 'Paid') : ''}
     </dl>` : ''}
-    ${actions}
+    ${actions ? `<div class="profile-actions">${actions}</div>` : ''}
   </section>`;
 }

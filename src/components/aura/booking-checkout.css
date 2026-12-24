@@ -59,8 +59,8 @@
 .prototype .booking-checkout-discount { position: absolute; right: -4px; bottom: -4px; width: 20px; height: 20px; }
 .prototype .booking-checkout-row .list-item-caption { overflow-wrap: anywhere; }
 .prototype .booking-checkout-fields { display: grid; gap: var(--aura-spacing-12); }
-.prototype :is(.booking-contact-sheet,.booking-checkout-sheet) .booking-details-body { padding-inline: 0; }
-.prototype :is(.booking-contact-sheet,.booking-checkout-sheet) .aura-bottom-bar__actions > button {
+.prototype .booking-contact-sheet .booking-details-body { padding-inline: 0; }
+.prototype .booking-contact-sheet .aura-bottom-bar__actions > button {
   width: 100%;
   height: 52px;
   min-height: 52px;
@@ -337,5 +337,5 @@
 .prototype .booking-confirmation-details > .profile-actions {padding:0;margin:0}
 .prototype .booking-details-content .booking-detail-extra{display:flex;flex-direction:column;gap:16px}
 
-.prototype .review-visit-sheet .booking-details-body {padding-inline:0;padding-bottom:var(--system-bottom,34px)}
+.prototype :is(.booking-checkout-sheet,.review-visit-sheet) .booking-details-body {padding-inline:0;padding-bottom:var(--system-bottom,34px)}
 .prototype .review-visit-sheet .booking-outcome-details {flex:none}
