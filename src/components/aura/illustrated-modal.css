@@ -1,0 +1,61 @@
+/* Aura Modal / Illustration. The promotional banner has its own layout. */
+.prototype .modal-host .aura-illustrated-modal {
+  padding: 0 16px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  max-height: calc(100% - 52px);
+  text-align: left;
+  color: var(--aura-color-text-primary);
+  background: var(--aura-color-background-primary);
+}
+.prototype .aura-illustrated-modal.standard-sheet > .filter-handle {
+  margin: 8px auto 32px;
+}
+.prototype .aura-modal-illustration {
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 32px;
+  object-fit: contain;
+}
+.prototype .aura-illustrated-modal .aura-sheet-title {
+  margin: 0;
+  text-align: center;
+  font: 700 24px/32px 'PT Root UI',sans-serif;
+}
+.prototype .aura-illustrated-modal > p,
+.prototype .aura-illustrated-modal .profile-confirm-copy p {
+  margin: 0;
+  text-align: center;
+  font: 500 16px/24px 'PT Root UI',sans-serif;
+}
+.prototype .aura-illustrated-modal > h2 + p {margin-top: 8px}
+.prototype .aura-illustrated-modal > p + p {margin-top: 24px}
+.prototype .aura-illustrated-modal > .deposit-notice {
+  margin: 24px 0 0;
+  padding: 16px;
+  gap: 16px;
+}
+.prototype .aura-illustrated-modal > .deposit-notice p {margin: 0}
+.prototype .aura-illustrated-modal .aura-deposit-hero h2 {margin-bottom: 20px}
+.prototype .aura-illustrated-modal > .profile-deposit-explanation {padding-top: 16px}
+.prototype .aura-illustrated-modal > .review-action-list {margin: 12px 0 0}
+.prototype .modal-host .aura-illustrated-modal.indicator-only-sheet {
+  padding-bottom: var(--system-bottom,34px);
+}
+/* 24 + 16 px above the first action. Keep the existing sticky Aura bar. */
+.prototype .modal-host .aura-illustrated-modal > :is(.notice-actions,footer) {
+  margin: 24px -16px 0;
+  flex-direction: column;
+  gap: 8px;
+}
+.prototype .aura-illustrated-modal .aura-bottom-bar__actions {
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 16px 8px;
+}
+.prototype .aura-illustrated-modal .aura-bottom-bar__actions > button {
+  flex: none;
+  width: 100%;
+}
+.prototype .aura-illustrated-modal > .page-action-host ~ .modal-home-space {display:none}

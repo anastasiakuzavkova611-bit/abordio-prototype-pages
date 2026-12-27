@@ -122,7 +122,7 @@ export function trackBottomGaps(root) {
     }
 
     for (const panel of root.querySelectorAll(actionPanels)) {
-      if (!isVisible(panel) || panel.closest('.collection-map-screen')) continue
+      if (!isVisible(panel) || panel.closest('.collection-map-screen,.aura-illustrated-modal')) continue
       const content = previousContent(panel)
       if (!content) continue
       const parent = panel.parentElement

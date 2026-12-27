@@ -6,16 +6,6 @@
 .prototype .standard-sheet.payment-expired-sheet > h2 {
   font:700 20px/24px 'PT Root UI',sans-serif;
 }
-.prototype .payment-expired-sheet > p {
-  margin:12px 0 24px;
-}
-.prototype .payment-expired-sheet .notice-actions,
-.prototype .payment-expired-sheet .aura-bottom-bar__actions {
-  flex-direction:row;
-  gap:8px;
-  padding-inline:0;
-}
-.prototype .payment-expired-sheet [data-expired-home] {order:-1;}
 .prototype .booking-checkout > .booking-contact { gap: var(--aura-spacing-8); }
 .prototype .flow-header > .booking-hold-timer { flex:none; margin-left:var(--aura-spacing-8); }
 .prototype .booking-hold-timer p { margin:0; font:inherit; white-space:nowrap; }

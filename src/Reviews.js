@@ -44,7 +44,7 @@ export function createReviews({onMap,screen,status,img,restaurants,state,toast,e
   const onReturn=done;
   const leave=()=>{destroy();onReturn()};
   if(!busy&&!uploadErrors.length&&!reviewHasChanges(draft,originalReview)){leave();return}
-  modal(`<div class="profile-confirm-copy"><h2 id="discard-review-title">Discard changes?</h2><p>Your review has not been saved.</p></div><div class="notice-actions"><button type="button" class="primary" data-review-keep>Keep editing</button><button type="button" class="hero-secondary" data-review-discard>Discard changes</button></div>`,'profile-confirm-sheet');
+  modal(`<div class="profile-confirm-copy"><h2 id="discard-review-title">Discard changes?</h2><p>Your review has not been saved.</p></div><div class="notice-actions"><button type="button" class="primary" data-review-keep>Keep editing</button><button type="button" class="hero-secondary" data-review-discard>Discard changes</button></div>`,'profile-confirm-sheet','discard-review');
   const dialog=host.querySelector('[role=dialog]');
   dialog.setAttribute('aria-labelledby','discard-review-title');
   dialog.querySelector('[data-review-keep]').onclick=close;
@@ -176,13 +176,13 @@ export function createReviews({onMap,screen,status,img,restaurants,state,toast,e
   const viewKey=accountId(state.user)+':'+id;
   const action=listItem({title:'Delete review',chevron:false,instance:'review-delete-action',
    leadingHTML:'<span class="review-delete-icon" aria-hidden="true"></span>'});
-  modal(`<h2 id="review-actions-title">Review actions</h2><ul class="review-action-list"><li><button type="button" class="shared-list-owner danger" data-delete-review>${action}</button></li></ul>`,'notice-confirm review-actions-sheet');
+  modal(`<h2 id="review-actions-title">Review actions</h2><ul class="review-action-list"><li><button type="button" class="shared-list-owner danger" data-delete-review>${action}</button></li></ul>`,'notice-confirm review-actions-sheet','review-actions');
   host.querySelector('[role=dialog]').setAttribute('aria-labelledby','review-actions-title');
   host.querySelector('[data-delete-review]').onclick=()=>{
    close();
    remove(id,()=>{detailViews.delete(viewKey);onDelete()});
   };
  }
- function remove(id,onDone=()=>{}){modal(`<h2 id="review-delete-title">Delete your review?</h2><p>Your rating, text and photos will be removed.</p><div class="notice-actions"><button class="primary" data-keep-review>Keep review</button><button class="hero-secondary danger" data-confirm-delete>Delete review</button></div>`,'notice-confirm');host.querySelector('[role=dialog]').setAttribute('aria-labelledby','review-delete-title');host.querySelector('[data-keep-review]').onclick=close;host.querySelector('[data-confirm-delete]').onclick=()=>{try{state.deleteReview(id)}catch{toast('Your review could not be deleted. Please try again.','error');return}close();onDone();toast('Review deleted','success')};}
+ function remove(id,onDone=()=>{}){modal(`<h2 id="review-delete-title">Delete your review?</h2><p>Your rating, text and photos will be removed.</p><div class="notice-actions"><button class="primary" data-keep-review>Keep review</button><button class="hero-secondary" data-confirm-delete>Delete review</button></div>`,'notice-confirm','delete-review');host.querySelector('[role=dialog]').setAttribute('aria-labelledby','review-delete-title');host.querySelector('[data-keep-review]').onclick=close;host.querySelector('[data-confirm-delete]').onclick=()=>{try{state.deleteReview(id)}catch{toast('Your review could not be deleted. Please try again.','error');return}close();onDone();toast('Review deleted','success')};}
  return {list,compose,detail,destroy,back,photo,showReviewActions,get isOpen(){return !!page}};
 }

@@ -54,7 +54,7 @@ export function createPaymentMethodEditor({img,modal,close,host,status,onSaved,t
   const requestLeave=()=>{
    if(![...form.querySelectorAll('input')].some(input=>input.value.trim())&&country===initialCountry){leave();return}
    const focus=document.activeElement,position=captureScroll(cardSheet);cardSheet.inert=true;
-   modal(`<div class="profile-confirm-copy"><h2 id="discard-card-title">Discard changes?</h2><p>Your card details have not been saved.</p></div><div class="notice-actions"><button type="button" class="primary" data-card-keep>Keep editing</button><button type="button" class="hero-secondary" data-card-discard>Discard changes</button></div>`,'profile-confirm-sheet');
+   modal(`<div class="profile-confirm-copy"><h2 id="discard-card-title">Discard changes?</h2><p>Your card details have not been saved.</p></div><div class="notice-actions"><button type="button" class="primary" data-card-keep>Keep editing</button><button type="button" class="hero-secondary" data-card-discard>Discard changes</button></div>`,'profile-confirm-sheet','discard-card');
    const confirm=host.firstElementChild;confirm.querySelector('[role=dialog]').setAttribute('aria-labelledby','discard-card-title');
    const keep=()=>{host.replaceChildren(cardShade);cardSheet.inert=false;restoreScroll(cardSheet,position);if(focus?.isConnected)focus.focus({preventScroll:true})};
    confirm.querySelector('[data-card-keep]').onclick=keep;

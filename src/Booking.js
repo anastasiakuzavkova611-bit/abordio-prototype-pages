@@ -41,7 +41,7 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
   holdUntil=held?.deadline||depositPaymentDeadline(holdUntil);
   paymentUntil=quote.required?holdUntil:0;
  }
- function bindHoldExplanation(){page.querySelector('[data-hold-explanation]')?.addEventListener('click',()=>{modal(bookingHoldExplanation(),'notice-confirm booking-hold-explanation');host.querySelector('[data-close-hold-explanation]').onclick=close;});}
+ function bindHoldExplanation(){page.querySelector('[data-hold-explanation]')?.addEventListener('click',()=>{modal(bookingHoldExplanation(),'notice-confirm booking-hold-explanation','hold');host.querySelector('[data-close-hold-explanation]').onclick=close;});}
  function planHold(){
   if(selected&&Number.isFinite(at())&&at()>Date.now()){saveDraft();holdTable(policy());}
   page.querySelector('[data-hold-explanation]')?.remove();
@@ -52,7 +52,7 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
  const dateText=()=>new Date(at()).toLocaleDateString('en-GB',{timeZone:'Europe/Amsterdam',day:'numeric',month:'short'});
  const endText=()=>new Date(at()+BOOKING_DURATION).toLocaleTimeString('en-GB',{timeZone:'Europe/Amsterdam',hour:'2-digit',minute:'2-digit'});
  const terms=()=>`${policy().required?`Cancel at least ${policy().cancellationHours} hours before your booking for a full deposit refund. Later cancellations are non-refundable.`:'You can cancel before your booking starts.'}`;
- function depositDetails(){modal(depositExplanation(policy()),'notice-confirm deposit-details-sheet');host.querySelector('[role="dialog"]').setAttribute('aria-labelledby','deposit-explanation-title');host.querySelector('[data-close-deposit]').onclick=close;}
+ function depositDetails(){modal(depositExplanation(policy()),'notice-confirm deposit-details-sheet','deposit');host.querySelector('[role="dialog"]').setAttribute('aria-labelledby','deposit-explanation-title');host.querySelector('[data-close-deposit]').onclick=close;}
 
  function bindDeposit(){page.querySelector('[data-deposit-details]')?.addEventListener('click',depositDetails);}
 
@@ -86,7 +86,7 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
  if(holdExpired())disableExpiredAction();
  page.querySelector('[data-continue-booking]').onclick=()=>{if(!selected||!available(selected))return;if(['expired','past'].includes(recovery?.phase())){renderRecovery(recovery.phase());return}rememberPlanView();saveDraft();ensureLogin(()=>{if(!page)return;if(!available(selected)){conflict();return}if(!policy().required){if(['expired','past'].includes(recovery?.phase())){renderRecovery(recovery.phase());return}const d=recovery?.hold(policy());holdUntil=d?.deadline||Date.now()+HOLD_DURATION;}renderContact()})};}
  function tableOfferDescription(t,offer){return `Book Table ${t.id} for ${dateText()} at ${esc(details.time)} to get ${offer}% off food. This offer applies to this table at the selected date and time. Drinks are excluded.`;}
- function tableDetails(t){const canSelect=available(t),offer=visibleDiscount(t);modal(`<div class="filter-handle"></div><h2>Table ${t.id}${offer?` · ${offer}% off food`:''}</h2><p>${t.seats} seats</p>${offer?`<p>${tableOfferDescription(t,offer)}</p>`:''}${!canSelect?`<p>This table is too small for your group.</p>`:''}<div class="notice-actions"><button class="primary" data-table-select ${canSelect?'':'disabled'}>Select table</button></div>`,'notice-confirm');host.querySelector('[data-table-select]').onclick=()=>{selectTable(t);close()};}
+ function tableDetails(t){const canSelect=available(t),offer=visibleDiscount(t);modal(`<div class="filter-handle"></div><h2>Table ${t.id}${offer?` · ${offer}% off food`:''}</h2><p>${t.seats} seats</p>${offer?`<p>${tableOfferDescription(t,offer)}</p>`:''}${!canSelect?`<p>This table is too small for your group.</p>`:''}<div class="notice-actions"><button class="primary" data-table-select ${canSelect?'':'disabled'}>Select table</button></div>`,'notice-confirm',offer?'table-offer':null);host.querySelector('[data-table-select]').onclick=()=>{selectTable(t);close()};}
  function selectTable(table){
   if(table&&!available(table))return;
   if(holdExpired())clearExpiredSelection();
@@ -169,7 +169,7 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
   const deadline=recovery?.get()?.deadline||paymentUntil||holdUntil;
   if(notifiedExpiry===deadline||host.querySelector('[role="dialog"]'))return;
   notifiedExpiry=deadline;
-  modal(`<h2 id="payment-expired-title">Table hold expired</h2><p id="payment-expired-copy">Your table has been released. Choose another table to continue.</p><div class="notice-actions"><button class="primary" data-expired-check>Check availability</button><button class="hero-secondary" data-expired-home>Back to Home</button></div>`,'notice-confirm payment-expired-sheet');
+  modal(`<h2 id="payment-expired-title">Table hold expired</h2><p id="payment-expired-copy">Your table has been released. Choose another table to continue.</p><div class="notice-actions"><button class="primary" data-expired-check>Check availability</button><button class="hero-secondary" data-expired-home>Back to Home</button></div>`,'notice-confirm payment-expired-sheet','expired');
   const dialog=host.querySelector('.payment-expired-sheet');
   dialog.setAttribute('aria-labelledby','payment-expired-title');dialog.setAttribute('aria-describedby','payment-expired-copy');
   host.querySelector('[data-expired-check]').onclick=()=>{

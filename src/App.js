@@ -1,3 +1,4 @@
+import {illustrateModal} from './components/aura/illustrated-modal.js';
 import {locationPermissionMarkup} from './components/aura/location-permission.js';
 import {centerSheetTitle} from './components/aura/sheet-title.js';
 import {platformServices} from './platform-services.js';
@@ -246,7 +247,7 @@ export function createApp(root) {
     scroll.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(updateHeader)}},{passive:true});window.addEventListener('resize',()=>{if(scroll.isConnected)updateHeader()});updateHeader();loadCards();notificationsUI.sync();renderRecoveryCard();
   }
   function close(){host.innerHTML='';screen.inert=false;previousFocus?.focus({preventScroll:true});}
-  function modal(html,cls='sheet'){
+  function modal(html,cls='sheet',illustration){
     previousFocus=document.activeElement;screen.inert=true;
     host.innerHTML=`<div class="shade" data-dismiss="true"><section class="${cls}" role="dialog" aria-modal="true">${html}</section></div>`;
     const dialog=host.querySelector('[role=dialog]');
@@ -264,6 +265,7 @@ export function createApp(root) {
         });
       });
     }
+    if(illustration)illustrateModal(dialog,illustration);
     centerSheetTitle(dialog);
     dialog.classList.toggle('indicator-only-sheet',dialog.classList.contains('standard-sheet')&&!dialog.querySelector('.notice-actions,.hero-time-actions,form>.primary,.payment-method-choices,.discount-content>button,footer,:scope>button.primary,:scope>button.hero-secondary'));
     if(dialog.classList.contains('indicator-only-sheet')){
