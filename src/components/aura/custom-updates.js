@@ -50,10 +50,17 @@ const placeholderAssets = {
 }
 const placeholderIcon = ({ state = 'Sign in required' } = {}) => shell(
   placeholderIds[state] || placeholderIds['Sign in required'],
-  image(placeholderAssets[state] || placeholderAssets['Sign in required'],'width:144px;height:144px;object-fit:contain'),
-  'width:144px;height:144px'
+  image(placeholderAssets[state] || placeholderAssets['Sign in required'],'width:120px;height:120px;object-fit:contain'),
+  'width:120px;height:120px'
 )
-const placeholder = () => shell('582:161', [placeholderIcon(),h('h2',{style:'margin:8px 0 4px;font-size:20px;line-height:24px;text-align:center'},'Your plans, in one place'),h('p',{style:'margin:0;color:#7d7e7f;text-align:center'},'Log in to manage your bookings')], 'width:375px;height:384px;display:flex;flex-direction:column;align-items:center;justify-content:center')
+const placeholder = () => shell('582:161', [
+  placeholderIcon({state:'No results found'}),
+  h('h2',{style:'margin:32px 16px 4px;font-size:24px;line-height:32px;text-align:center'},"We're not here yet"),
+  h('p',{style:'margin:0 16px;font-size:16px;line-height:24px;text-align:center'},'But we’re constantly adding new locations. Maybe you’ll be able to book a spot here soon'),
+  h('div',{style:'display:grid;gap:12px;padding-top:40px;width:100%'},...['Primary','Secondary'].map(type =>
+    Button({iconLeft:false,iconRight:false,size:'L',state:'Default',type,label:'Btn name'})
+  ))
+], 'width:375px;display:flex;flex-direction:column;align-items:center;color:#2f3337')
 const toast = Toast
 
 const bottomBarTabs = [

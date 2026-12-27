@@ -19,8 +19,7 @@
 .prototype .payment-apple-media{display:block;position:relative;width:44px;height:44px;overflow:hidden;border-radius:12px;background:#000}
 .prototype .payment-apple-media>img{position:absolute;top:0;left:-27.72%;width:155.44%;max-width:none;height:100%}
 .prototype .profile-payment-empty{min-height:320px;padding:0 16px;gap:0;justify-content:center}
-.prototype .profile-payment-empty>img{width:144px;height:144px;flex:none}
-.prototype .profile-payment-empty>h2{font:700 20px/24px 'PT Root UI',sans-serif;margin:0}
+.prototype .profile-payment-empty>h2{font:700 20px/24px 'PT Root UI',sans-serif;margin:var(--empty-text-gap) 0 0}
 .prototype .profile-payment-empty>p{margin:4px 0 0;padding:0 16px;font:500 16px/24px 'PT Root UI',sans-serif;color:#2f3337}
 .prototype .profile-payment-empty>.primary{height:52px;min-height:52px;margin-top:40px;width:100%;flex:none}
 .prototype .profile-method-sheet .payment-method-choices{border:0;gap:var(--aura-spacing-16);margin:var(--aura-spacing-8) 0 var(--bottom-content-gap,4px)}

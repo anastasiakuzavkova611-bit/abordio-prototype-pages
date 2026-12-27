@@ -4457,7 +4457,7 @@
         "parentId": "582:84",
         "parentType": "PAGE",
         "width": 375,
-        "height": 384,
+        "height": 392,
         "variants": null,
         "properties": null
       },
@@ -4490,8 +4490,8 @@
         "type": "COMPONENT",
         "parentId": "586:183",
         "parentType": "COMPONENT_SET",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "variants": {
           "State": "Something went wrong"
         },
@@ -4503,8 +4503,8 @@
         "type": "COMPONENT",
         "parentId": "586:183",
         "parentType": "COMPONENT_SET",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "variants": {
           "State": "Sign in required"
         },
@@ -4516,8 +4516,8 @@
         "type": "COMPONENT",
         "parentId": "586:183",
         "parentType": "COMPONENT_SET",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "variants": {
           "State": "Empty"
         },
@@ -4529,8 +4529,8 @@
         "type": "COMPONENT",
         "parentId": "586:183",
         "parentType": "COMPONENT_SET",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "variants": {
           "State": "No internet connection"
         },
@@ -4542,8 +4542,8 @@
         "type": "COMPONENT",
         "parentId": "586:183",
         "parentType": "COMPONENT_SET",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "variants": {
           "State": "No results found"
         },

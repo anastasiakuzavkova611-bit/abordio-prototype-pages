@@ -5,6 +5,13 @@ import {prepareAddActions} from './components/aura/add-action.js'
 export function prepareMobileScreen(canvas,meta){
  const screen=canvas.firstElementChild
  screen.classList.add('fm-screen')
+ // Aura 582:161. Leave raw reference mode and unrelated icons untouched.
+ for(const icon of screen.querySelectorAll('[data-name="Placeholder"] > :is([data-name="Icon"],[data-fm-component="Icon"],[data-fm-component="Icon1"])')){
+   const copy=icon.nextElementSibling
+   if(copy?.dataset.name!=='Text')continue
+   Object.assign(icon.style,{width:'120px',height:'120px',flexShrink:'0'})
+   copy.style.marginTop='32px'
+ }
  Object.assign(screen.style,{width:'375px',height:'100%',overflow:'hidden'})
  const canvasBox=canvas.getBoundingClientRect(),ratio=canvasBox.width/375||1
  const bars=[...screen.querySelectorAll('[data-name="Tab Bar" i]')].filter(n=>[...n.querySelectorAll('p')].some(p=>p.textContent.trim()==='Home'))

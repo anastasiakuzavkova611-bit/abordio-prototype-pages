@@ -185,7 +185,6 @@
 .prototype .reviews-page .reviews-summary.aura-top-bar-slot{border-radius:0 0 var(--aura-radius-24,24px) var(--aura-radius-24,24px)}
 .prototype .reviews-page .review-filter-chips.aura-top-bar-slot{gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--aura-color-background-secondary,#f5f7f9);border-radius:0}
 
-.prototype .map-result-list .filter-empty .empty-illustration{width:144px;height:144px}
 .prototype .map-result-list .filter-empty .placeholder-actions{padding-top:40px;width:100%}
 .prototype .map-result-list .filter-empty .placeholder-actions>button:not(.map-reset-view){width:100%;min-height:52px;padding:14px 20px!important;border-radius:16px;background:var(--aura-color-brand-primary,#ff6c53);color:white!important;font:700 16px/24px 'PT Root UI',sans-serif}
 .prototype .search-page[data-sheet="half"] .map-sheet.empty-results{height:auto;max-height:calc(100% - 154px)}

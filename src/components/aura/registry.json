@@ -5312,7 +5312,7 @@
         "id": "582:161",
         "name": "Placeholder",
         "width": 375,
-        "height": 384,
+        "height": 392,
         "props": {},
         "override": null
       }
@@ -5342,8 +5342,8 @@
       {
         "id": "586:182",
         "name": "State=Something went wrong",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "props": {
           "state": "Something went wrong"
         },
@@ -5352,8 +5352,8 @@
       {
         "id": "586:181",
         "name": "State=Sign in required",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "props": {
           "state": "Sign in required"
         },
@@ -5362,8 +5362,8 @@
       {
         "id": "586:180",
         "name": "State=Empty",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "props": {
           "state": "Empty"
         },
@@ -5372,8 +5372,8 @@
       {
         "id": "586:179",
         "name": "State=No internet connection",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "props": {
           "state": "No internet connection"
         },
@@ -5382,8 +5382,8 @@
       {
         "id": "586:178",
         "name": "State=No results found",
-        "width": 144,
-        "height": 144,
+        "width": 120,
+        "height": 120,
         "props": {
           "state": "No results found"
         },
