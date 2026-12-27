@@ -617,7 +617,8 @@
 .prototype .city-sheet.standard-sheet>.filter-handle {margin-bottom:16px}
 .prototype .standard-sheet>h2{margin-top:0;text-align:left;font:700 24px/32px 'PT Root UI',sans-serif}
 .prototype .hero-time-sheet.standard-sheet>.filter-handle {margin-bottom:12px}
-.prototype .discount-sheet.standard-sheet {background:white}
+.prototype .discount-sheet.standard-sheet {position:relative;background:white}
+.prototype .discount-sheet.standard-sheet>.filter-handle {position:absolute;top:8px;left:calc(50% - 25px);z-index:1;margin:0;background:white}
 .prototype .discount-sheet.standard-sheet .discount-art {border-radius:0}
 .prototype :has(>.indicator:only-child) {background:transparent!important}
 .prototype :is(.hero-bottom,.notice-bottom,.collection-home-indicator,.modal-home-space) {background:transparent!important}
