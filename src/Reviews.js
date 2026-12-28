@@ -2,13 +2,13 @@ import { selectedRadioIcon } from './components/aura/selection-controls.js'
 import {reviewVisits,reviewCanSave,reviewHasChanges,saveReviewAndReturn,isReviewPending} from './review-flow.js';
 import {sampleReviews,reviewCard,bindReviewCards} from './review-card.js';
 import {AuraButton} from './components/aura/index.js';
-import {listItem} from './components/aura/list-item.js';
 import {reviewBookingRow} from './components/aura/review-booking-row.js';
 import {bookingConfirmationDetails} from './components/aura/booking-confirmation.js';
 import {reviewEntry} from './components/aura/review-entry.js';
 import {reviewSummary} from './components/aura/review-summary.js';
 import {filterChipMarkup} from './components/aura/filter-chip.js';
 import {bindReviewOpen,bindReviewOwnerActions,reviewModeration,reviewOwnerActions} from './review-actions.js';
+import {createReviewActionsMenu} from './components/aura/review-actions-menu.js';
 import {accountId,escapeHTML as esc} from './product-state.js';
 import {captureScroll,restoreScroll} from './scroll-memory.js';
 const reviewOptions={
@@ -18,6 +18,7 @@ const reviewOptions={
 export function createReviews({onMap,screen,status,img,restaurants,state,toast,ensureLogin,modal,close,host}){
  let page,prior,origin,current,mode,done,filter={photos:false,rating:'all',sort:'recent'},draft,originalReview,underModeration,busy=false,uploadErrors=[];const positions=new Map();
  const detailViews=new Map();
+ const actionsMenu=createReviewActionsMenu(screen);
  let activeDetailView;
  const sample=id=>sampleReviews(restaurants,id);
  function ownReview(id){const review=state.review(id);return review?{...review,own:true}:null}
@@ -26,6 +27,7 @@ export function createReviews({onMap,screen,status,img,restaurants,state,toast,e
  function shell(title,actions=''){return `${status()}<header class="flow-header"><button data-review-back aria-label="Back from reviews">${img('aea7e.svg')}</button><h1>${title}</h1>${actions}</header>`}
  function mount(){if(page)destroy();prior=[...screen.children].map(n=>[n,n.inert]);prior.forEach(([n])=>n.inert=true);origin=document.activeElement;page=document.createElement('section');page.className='reviews-page';page.setAttribute('aria-label','Reviews');screen.append(page)}
  function destroy(){
+  actionsMenu.close();
   if(!page)return;
   const scroll=captureScroll(page);
   if(mode==='detail'){
@@ -174,14 +176,10 @@ export function createReviews({onMap,screen,status,img,restaurants,state,toast,e
  function showReviewActions(id,onDelete=()=>{}){
   if(!state.review(id))return;
   const viewKey=accountId(state.user)+':'+id;
-  const action=listItem({title:'Delete review',chevron:false,instance:'review-delete-action',
-   leadingHTML:'<span class="review-delete-icon" aria-hidden="true"></span>'});
-  modal(`<h2 id="review-actions-title">Review actions</h2><ul class="review-action-list"><li><button type="button" class="shared-list-owner danger" data-delete-review>${action}</button></li></ul>`,'notice-confirm review-actions-sheet','review-actions');
-  host.querySelector('[role=dialog]').setAttribute('aria-labelledby','review-actions-title');
-  host.querySelector('[data-delete-review]').onclick=()=>{
-   close();
+  const anchor=document.activeElement?.closest('[data-review-actions]');
+  actionsMenu.open(anchor,()=>{
    remove(id,()=>{detailViews.delete(viewKey);onDelete()});
-  };
+  });
  }
  function remove(id,onDone=()=>{}){modal(`<h2 id="review-delete-title">Delete your review?</h2><p>Your rating, text and photos will be removed.</p><div class="notice-actions"><button class="primary" data-keep-review>Keep review</button><button class="hero-secondary" data-confirm-delete>Delete review</button></div>`,'notice-confirm','delete-review');host.querySelector('[role=dialog]').setAttribute('aria-labelledby','review-delete-title');host.querySelector('[data-keep-review]').onclick=close;host.querySelector('[data-confirm-delete]').onclick=()=>{try{state.deleteReview(id)}catch{toast('Your review could not be deleted. Please try again.','error');return}close();onDone();toast('Review deleted','success')};}
  return {list,compose,detail,destroy,back,photo,showReviewActions,get isOpen(){return !!page}};

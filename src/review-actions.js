@@ -13,7 +13,7 @@ export function reviewModeration(review) {
 }
 
 export function reviewOwnerActions() {
- return `<div class="review-owner-actions">${reviewEntry({editing:true,attribute:'data-edit-review'})}<button type="button" class="review-owner-menu" data-review-actions aria-label="Review actions" aria-haspopup="dialog"><span aria-hidden="true">•••</span></button></div>`
+ return `<div class="review-owner-actions">${reviewEntry({editing:true,attribute:'data-edit-review'})}<button type="button" class="review-owner-menu" data-review-actions aria-label="Review actions" aria-haspopup="menu" aria-expanded="false"><span aria-hidden="true">•••</span></button></div>`
 }
 
 export function bindReviewOwnerActions(root,{edit,more}) {
