@@ -9,11 +9,11 @@
 .prototype .home-body .collection>.restaurant:last-child {margin-bottom:0}
 .prototype .home-body .collection header button {display:flex;align-items:center;gap:8px;padding:8px;font:700 14px/20px 'PT Root UI',sans-serif;color:#2f3337}
 .prototype .home-body .collection header button img {width:20px;height:20px}
-.prototype .home-body>.gift-wrap {padding:32px 0 8px}
+.prototype .home-body>.gift-wrap {padding:60px 0 8px}
 .prototype .home-body .gift {height:214px;background:none;border-radius:24px;isolation:isolate}
 .prototype .home-body .gift::before {content:'';position:absolute;inset:0 0 auto;height:90px;border-radius:24px 24px 0 0;z-index:0}
 .prototype .home-body .gift::after {height:152px;border-radius:24px;z-index:2}
-.prototype .home-body .gift>img {top:-37px;left:50%;transform:translateX(-50%);z-index:1}
+.prototype .home-body .gift>img {width:160px;height:160px;top:-69px;left:50%;transform:translateX(-50%);z-index:1}
 .prototype .home-body .gift>b {position:absolute;inset:auto 0 0;height:152px;display:flex;align-items:center;justify-content:center;padding:48px 32px;z-index:3;font:700 20px/24px 'PT Root UI',sans-serif}
 .prototype .home-body .gift-trigger {z-index:4;border-radius:24px}
 .prototype .home-body>.offer-wrap {padding:8px 0}
