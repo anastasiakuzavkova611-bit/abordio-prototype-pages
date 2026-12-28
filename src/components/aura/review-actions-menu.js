@@ -32,11 +32,12 @@ export function createReviewActionsMenu(screen) {
    else if(e.key==='Tab')close(true);
   };
   const dismiss=()=>close();
+  const scrolled=e=>{if(e.target===screen||e.target instanceof Element&&e.target.contains(anchor))close();};
   const observer=new MutationObserver(()=>{if(!anchor.isConnected||anchor.closest('[inert],[hidden]'))close();});
   observer.observe(screen,{childList:true,subtree:true,attributes:true,attributeFilter:['inert','hidden']});
   document.addEventListener('pointerdown',outside,true);document.addEventListener('keydown',key,true);
-  screen.addEventListener('scroll',dismiss,true);window.addEventListener('resize',dismiss);
-  active={anchor,menu,cleanup:()=>{observer.disconnect();document.removeEventListener('pointerdown',outside,true);document.removeEventListener('keydown',key,true);screen.removeEventListener('scroll',dismiss,true);window.removeEventListener('resize',dismiss);}};
+  screen.addEventListener('scroll',scrolled,true);window.addEventListener('resize',dismiss);
+  active={anchor,menu,cleanup:()=>{observer.disconnect();document.removeEventListener('pointerdown',outside,true);document.removeEventListener('keydown',key,true);screen.removeEventListener('scroll',scrolled,true);window.removeEventListener('resize',dismiss);}};
   item.onclick=()=>{close(true);onDelete();};
   item.focus({preventScroll:true});
  }
