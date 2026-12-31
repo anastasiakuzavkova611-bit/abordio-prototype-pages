@@ -223,19 +223,11 @@
   font: 500 14px/20px 'PT Root UI', sans-serif;
 }
 .prototype .booking-outcome-mark {
-  display: grid;
-  width: var(--aura-spacing-56);
-  height: var(--aura-spacing-56);
-  place-items: center;
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--booking-outcome-accent) 12%, var(--aura-color-background-primary));
-}
-.prototype .booking-outcome-mark::before {
-  content: '';
-  width: var(--aura-spacing-40);
-  height: var(--aura-spacing-40);
-  background: var(--booking-outcome-accent);
-  mask: var(--booking-outcome-icon) center / contain no-repeat;
+  display: block;
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: var(--aura-spacing-24);
 }
 .prototype .booking-outcome-timer {
   display: flex;
