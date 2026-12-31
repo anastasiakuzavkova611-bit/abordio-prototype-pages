@@ -1,3 +1,4 @@
+import {infoBadge} from './info-badge.js';
 import {bookingHoldTimer} from './booking-hold-timer.js';
 import {BOOKING_DURATION} from '../../booking-model.js';
 import {bookingDate, bookingStatus, statusLabel, cancellationDeadline, escapeHTML} from '../../product-state.js';
@@ -69,7 +70,7 @@ function confirmationCallButton(phone) {
     : `<button type="button" class="booking-confirmation-action" data-booking-demo-call aria-label="Call restaurant">${icon}</button>`;
 }
 
-export function bookingConfirmationDetails(booking, restaurant, {detail = false, showPhone = true, actions = ''} = {}) {
+export function bookingConfirmationDetails(booking, restaurant, {detail = false, showPhone = true, statusBadge = false, actions = ''} = {}) {
   const city = booking.city || 'Amsterdam';
   const area = searchDetails[booking.restaurant]?.area;
   const district = city === 'Amsterdam' && area === 'Center' ? 'Centrum' : area;
@@ -92,7 +93,7 @@ export function bookingConfirmationDetails(booking, restaurant, {detail = false,
       ${confirmationFact('Date &amp; time', visitTime(booking))}
       ${confirmationFact('Guests', booking.guests)}
       ${confirmationFact('Table', table)}
-      ${detail ? `<div><dt>Status</dt><dd><span class="semantic-status ${bookingStatus(booking)}">${statusLabel(booking)}</span></dd></div>` : ''}
+      ${detail ? `<div><dt>Status</dt><dd>${statusBadge ? infoBadge(statusLabel(booking)) : `<span class="semantic-status ${bookingStatus(booking)}">${statusLabel(booking)}</span>`}</dd></div>` : ''}
       ${detail && booking.discount > 0 ? confirmationFact('Discount', `${booking.discount}%`) : ''}
     </dl>
     ${booking.deposit > 0 ? `<dl class="booking-confirmation-facts booking-confirmation-deposit">
