@@ -9,6 +9,11 @@
 .prototype .booking-checkout > .booking-contact { gap: var(--aura-spacing-8); }
 .prototype .flow-header > .booking-hold-timer { flex:none; margin-left:var(--aura-spacing-8); }
 .prototype .booking-hold-timer p { margin:0; font:inherit; white-space:nowrap; }
+.prototype .booking-button-countdown {
+  font:500 14px/20px 'PT Root UI',sans-serif;
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
 .prototype .booking-checkout-section {
   display: grid;
   gap: var(--aura-spacing-16);

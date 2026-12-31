@@ -1,4 +1,4 @@
-import {bookingHoldTimer,bookingHoldExplanation} from './components/aura/booking-hold-timer.js';
+import {bookingButtonCountdown} from './components/aura/booking-button-countdown.js';
 import {depositExplanation} from './components/aura/deposit-explanation.js';
 import {createComponent} from './components/aura/index.js';
 import {floorTableShape} from './components/aura/floor-table-shape.js';
@@ -41,11 +41,11 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
   holdUntil=held?.deadline||depositPaymentDeadline(holdUntil);
   paymentUntil=quote.required?holdUntil:0;
  }
- function bindHoldExplanation(){page.querySelector('[data-hold-explanation]')?.addEventListener('click',()=>{modal(bookingHoldExplanation(),'notice-confirm booking-hold-explanation','hold');host.querySelector('[data-close-hold-explanation]').onclick=close;});}
  function planHold(){
   if(selected&&Number.isFinite(at())&&at()>Date.now()){saveDraft();holdTable(policy());}
-  page.querySelector('[data-hold-explanation]')?.remove();
-  if(selected&&holdUntil){page.querySelector('.flow-header').insertAdjacentHTML('beforeend',bookingHoldTimer(paymentTime()));bindHoldExplanation();}
+  const action=page.querySelector('[data-continue-booking]');
+  action?.querySelector('[data-hold-countdown]')?.remove();
+  if(action&&selected&&holdUntil)action.insertAdjacentHTML('beforeend',bookingButtonCountdown(paymentTime()));
  }
  const title=(t,action='')=>`${status()}<header class="flow-header"><button data-book-back aria-label="Back from booking">${img('aea7e.svg')}</button>${t?`<h1>${t}</h1>`:''}${action}</header>`;
  const bottom=()=>'<div class="hero-bottom"><div class="indicator"></div></div>';
@@ -319,7 +319,7 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
   const visit=`${dateText()} · ${details.time}–${endText()} · ${details.guests} guest${details.guests===1?'':'s'} · Table ${selected.id}`;
   const venue={name:restaurant.name,visit,offer,imageUrl:new URL('./assets/prototype/'+restaurant.photo,import.meta.url).href};
   const wishes=bookingWishChips(state.bookings);
-  page.innerHTML=title('Your booking',bookingHoldTimer(paymentTime()))+`
+  page.innerHTML=title('Your booking')+`
     <div class="booking-flow-scroll booking-checkout">
       <section class="booking-checkout-section">
         <h2>Booking details</h2>
@@ -351,9 +351,8 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
         <button type="button" data-deposit-details aria-label="About your deposit">Deposit ${img('bb50a.svg')}</button>
         <strong>€${quote.amount}</strong>
       </div>`:''}
-      <button form="booking-contact" class="primary" ${checkoutExpired?'disabled':''}>${quote.required?'Continue to payment':'Confirm booking'}</button>${bottom()}
+      <button form="booking-contact" class="primary" ${checkoutExpired?'disabled':''}>${quote.required?'Continue to payment':'Confirm booking'}${bookingButtonCountdown(paymentTime())}</button>${bottom()}
     </footer>`;
-  bindHoldExplanation();
   bindBack(renderPlan);
   page.querySelector('[data-edit-booking]').onclick=()=>openBookingDetails(quote);
   bindDeposit();
@@ -460,12 +459,11 @@ export function createBooking({screen,status,img,restaurants,state,toast,ensureL
   if(bookingTermsChanged(observedQuote,quote)){showChangedTerms();return}
   page.innerHTML=status()+`
     <div class="booking-flow-scroll booking-outcome-scroll">
-      ${bookingOutcomeStatus('declined',{timer:paymentTime()})}
+      ${bookingOutcomeStatus('declined')}
     </div>
     <footer class="booking-plan-footer">
-      <button type="button" class="primary" data-pay-deposit>Pay €${quote.amount} deposit</button>${bottom()}
+      <button type="button" class="primary" data-pay-deposit>Pay €${quote.amount} deposit${bookingButtonCountdown(paymentTime())}</button>${bottom()}
     </footer>`;
-  bindHoldExplanation();
   bindBack(renderContact,'[data-booking-outcome-close]');
   page.querySelector('[data-pay-deposit]').onclick=event=>{
    const trigger=event.currentTarget;
